@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-11-28T12:29:23.387Z",
-  "edition": "Updated 14:29 SAST — Sat, 28 Nov",
+  "generatedAt": "2026-11-28T20:38:18.604Z",
+  "edition": "Updated 22:38 SAST — Sat, 28 Nov",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "World Championship: Game 4 ends in a draw",
+          "link": "https://en.chessbase.com/post/world-championship-2026-live",
+          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-11-28T14:45:00.000Z"
+        },
         {
           "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
           "link": "https://en.chessbase.com/post/london-chess-classic-2026-3",
@@ -15,9 +23,9 @@
           "publishedAt": "2026-11-28T12:30:00.000Z"
         },
         {
-          "title": "How To Watch FIDE World Championship 2026 Game 4",
+          "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
           "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-          "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov resumes after the rest day with game four on Saturday, November 28, at 9 a.m. ET / 15:00…",
+          "summary": "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was…",
           "image": null,
           "source": "Chess.com",
           "publishedAt": "2026-11-28T11:30:00.000Z"
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-11-28T02:00:00.000Z"
-        },
-        {
-          "title": "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record",
-          "link": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
-          "summary": "GM Alireza Firouzja powered to a 6-1 lead in his Speed Chess Championship XI match against GM Vladislav Artemiev and then eased to an 11-7 victory to book a spot in the Quarterfinals against GM Javokhir Sindarov or GM…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-28T01:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-          "summary": "Tarantulas, scorpions and more found in luggage at Peru airport",
+          "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+          "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+          "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T12:21:52.000Z"
+          "publishedAt": "2026-11-28T19:17:10.000Z"
         },
         {
-          "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+          "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+          "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-11-28T18:48:52.000Z"
+        },
+        {
+          "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+          "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+          "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-11-28T18:27:22.000Z"
+        },
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+          "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-11-28T18:06:10.000Z"
+        },
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
           "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
           "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-11-28T12:15:45.000Z"
-        },
-        {
-          "title": "Manchester United vs Brentford LIVE: Premier League",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
-          "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T12:06:46.000Z"
-        },
-        {
-          "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
-          "link": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
-          "summary": "India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps' first innings 356.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T11:54:40.000Z"
-        },
-        {
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-11-28T11:35:34.000Z"
+          "publishedAt": "2026-11-28T18:01:05.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Blitzboks blank Aussies to bounce back",
-          "link": "https://www.sarugbymag.co.za/blitzboks-blank-aussies-to-bounce-back/",
-          "summary": "The Blitzboks responded to their defeat to Argentina with a dominant win over Australia at the Dubai Sevens on Saturday. The post Blitzboks blank Aussies to bounce back appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Blitzboks-Australia-28-Nov-2026-e1795865387624.jpg",
+          "title": "Rennie delighted to get the job done",
+          "link": "https://www.sarugbymag.co.za/rennie-delighted-get-job-done/",
+          "summary": "Head coach Dave Rennie hailed the All Blacks for bouncing back with a 26-8 victory over England at Twickenham on Saturday. The post Rennie delighted to get the job done appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/2307271008-e1795895954547.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T11:38:27.000Z"
+          "publishedAt": "2026-11-28T20:07:08.000Z"
         },
         {
-          "title": "Springboks team: Pieter-Steph du Toit replacement confirmed as back-row reshuffled",
-          "link": "https://www.planetrugby.com/news/springboks-team-pieter-steph-du-toit-replacement-confirmed-as-back-row-reshuffled",
-          "summary": "The Springboks have finally confirmed Pieter-Steph du Toit's replacement, after he withdrew from the Nations Championship final earlier this week.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28091837/Pieter-Steph-du-Toit-replacement-confirmed-120x120.jpg",
+          "title": "Latest World Rugby rankings: All Blacks jump after emphatic win, Springboks aim to reclaim top spot",
+          "link": "https://www.planetrugby.com/news/latest-world-rugby-rankings-all-blacks-jump-after-emphatic-win-springboks-aim-to-reclaim-top-spot",
+          "summary": "The latest World Rugby rankings after the All Blacks' win over England.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28193638/Latest-World-Rugby-rankings-and-All-Blacks-Richie-Mounga-and-Cam-Roigard-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-11-28T09:23:12.000Z"
+          "publishedAt": "2026-11-28T19:37:45.000Z"
         },
         {
-          "title": "Boks rejig loose trio for final",
-          "link": "https://www.sarugbymag.co.za/boks-rejig-loose-trio-for-final/",
-          "summary": "Coach Rassie Erasmus has made three changes to the Springbok match 23 for Sunday’s Nations Championship decider against France at Twickenham. The post Boks rejig loose trio for final appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2650536-e1794763753569.jpg",
+          "title": "All Blacks avenge Twickers hammering",
+          "link": "https://www.sarugbymag.co.za/blacks-avenge-twickers-hammering/",
+          "summary": "The All Blacks beat England to avenge a heavy defeat at Twickenham a week earlier in Saturday's second-place Nations Championship final in London. The post All Blacks avenge Twickers hammering appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/2307265322-e1795890492737.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T09:03:37.000Z"
+          "publishedAt": "2026-11-28T18:36:44.000Z"
         },
         {
-          "title": "Stranners: Teams have worked Boks out",
-          "link": "https://www.sarugbymag.co.za/stranners-teams-worked-boks/",
-          "summary": "Joel Stransky says the Springboks must look at themselves rather than blame fatigue as they prepare for Sunday’s Nations Championship final against France. The post Stranners: Teams have worked Boks out appeared first…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2650397-e1795849837483.jpg",
+          "title": "Rassie locks in his loosies for World Cup",
+          "link": "https://www.sarugbymag.co.za/rassie-locks-loosies-world-cup/",
+          "summary": "The Springboks' back-row composition and reserves for next year’s bid for a Webb Ellis Cup three-peat in Australia are starting to take shape, writes DEVIN HERMANUS. The post Rassie locks in his loosies for World Cup…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Cameron-Hanekom-Pieter-Steph-du-Toit-Franco-Mostert-Eben-Etzebeth-21-November-2026-Dan-Clohessy-Gallo-Images-e1795598379511.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T08:55:39.000Z"
+          "publishedAt": "2026-11-28T16:40:38.000Z"
         },
         {
-          "title": "Disappointment for Blitzboks in Dubai opener",
-          "link": "https://www.sarugbymag.co.za/disappointment-blitzboks-dubai-opener/",
-          "summary": "The Blitzboks' SVNS Series title defence began with a loss to Group A rivals Argentina at The Sevens Stadium on Saturday. The post Disappointment for Blitzboks in Dubai opener appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/2306688467-e1795862309280.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T08:43:14.000Z"
+          "title": "Schalk Burger takes dim view of Rassie Erasmus-led ‘distractions’ which ‘doesn’t benefit’ Springboks",
+          "link": "https://www.planetrugby.com/news/schalk-burger-takes-dim-view-of-rassie-erasmus-led-distractions-which-doesnt-benefit-springboks",
+          "summary": "The Springboks legend believes the Rassie Erasmus fallout has hampered South Africa.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/05/21092144/Springboks-head-coach-Rassie-Erasmus-and-an-inset-of-legendary-flanker-Schalk-Burger-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-11-28T16:27:28.000Z"
         }
       ]
     },
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-11-28T12:29:23.458Z",
+    "generatedAt": "2026-11-28T20:38:18.646Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 1h 31m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
