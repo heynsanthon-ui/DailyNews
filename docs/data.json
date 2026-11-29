@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-29T12:43:52.377Z",
-  "edition": "Updated 14:43 SAST — Sun, 29 Nov",
+  "generatedAt": "2026-11-29T21:00:16.790Z",
+  "edition": "Updated 23:00 SAST — Sun, 29 Nov",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
-          "link": "https://en.chessbase.com/post/world-championship-2026-4",
-          "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek…",
+          "title": "World Championship: Sindarov wins game 5 to take the lead",
+          "link": "https://en.chessbase.com/post/world-championship-2026-live",
+          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-11-29T10:50:00.000Z"
+          "publishedAt": "2026-11-29T14:45:00.000Z"
         },
         {
-          "title": "How To Watch FIDE World Championship 2026 Game 5",
+          "title": "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh",
           "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-          "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game five on Sunday, November 29, at 9 a.m. ET / 15:00 CET / 7:30 p.m.…",
+          "summary": "Challenger GM Javokhir Sindarov has taken the lead 3-2 against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece…",
           "image": null,
           "source": "Chess.com",
           "publishedAt": "2026-11-29T07:00:00.000Z"
@@ -31,20 +31,20 @@
           "publishedAt": "2026-11-29T07:00:00.000Z"
         },
         {
+          "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
+          "link": "https://en.chessbase.com/post/world-championship-2026-4",
+          "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-11-29T06:50:00.000Z"
+        },
+        {
           "title": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
           "link": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
           "summary": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce…",
           "image": null,
           "source": "Chess.com",
           "publishedAt": "2026-11-29T05:55:00.000Z"
-        },
-        {
-          "title": "Daniel King analyses game 4 of the World Championship match",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
-          "summary": "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis.",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-11-29T02:27:52.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-          "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-          "summary": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
+          "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+          "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+          "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-29T12:16:59.000Z"
+          "publishedAt": "2026-11-29T20:17:47.000Z"
         },
         {
-          "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-          "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
+          "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+          "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+          "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-29T12:15:03.000Z"
+          "publishedAt": "2026-11-29T20:16:24.000Z"
         },
         {
-          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-          "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-          "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+          "title": "Is AIPAC losing power in the US?",
+          "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+          "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-29T12:05:31.000Z"
+          "publishedAt": "2026-11-29T20:00:00.000Z"
         },
         {
-          "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-          "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
+          "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+          "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+          "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-29T11:44:09.000Z"
+          "publishedAt": "2026-11-29T19:34:45.000Z"
         },
         {
-          "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-          "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-          "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
+          "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+          "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-29T11:37:11.000Z"
+          "publishedAt": "2026-11-29T19:34:45.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Blitzboks fail to reach Dubai final",
-          "link": "https://www.sarugbymag.co.za/blitzboks-fail-reach-dubai-final/",
-          "summary": "The Blitzboks were knocked out of the Dubai Sevens title race at The Sevens Stadium after a narrow defeat to Fiji on Sunday. The post Blitzboks fail to reach Dubai final appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/zf_261129_00133_M16_FIJ_RSA-e1795950657451.jpg",
+          "title": "Bok coach: We must be more street smart",
+          "link": "https://www.sarugbymag.co.za/bok-coach-must-street-smart/",
+          "summary": "While questioning the Springboks’ savvy in Sunday’s final in London, Felix Jones highlighted their narrow defeats this year and struggles in their last World Cup cycle. The post Bok coach: We must be more street smart…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2658932-e1795983397637.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-29T11:00:11.000Z"
+          "publishedAt": "2026-11-29T20:44:55.000Z"
         },
         {
-          "title": "Watch: ‘It’s been a miserable bloody season’",
-          "link": "https://www.sarugbymag.co.za/watch-miserable-bloody-season/",
-          "summary": "New Zealand radio personality Mark Watson reacts to Dave Rennie's comments following the All Blacks' final match of 2026. The post Watch: ‘It’s been a miserable bloody season’ appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Mark-Watson-Dave-Rennie-29-Nov-2026-e1795941295726.jpg",
+          "title": "Watch: Dupont mocks ‘crying’ Boks",
+          "link": "https://www.sarugbymag.co.za/watch-dupont-mocks-crying-boks/",
+          "summary": "France captain Antoine Dupont made a point of rubbing it in after the Springboks' heartbreaking defeat in the Nations Championship final. The post Watch: Dupont mocks ‘crying’ Boks appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Antoine-Dupont-crying-Springboks-e1795984544965.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-29T08:35:33.000Z"
+          "publishedAt": "2026-11-29T20:35:59.000Z"
         },
         {
-          "title": "Springboks legend: Why ‘organiser’ Manie Libbok is the right call over ‘individualistic’ Sacha Feinberg-Mngomezulu",
-          "link": "https://www.planetrugby.com/news/springboks-legend-why-organiser-manie-libbok-is-the-right-call-over-individualistic-sacha-feinberg-mngomezulu",
-          "summary": "Springboks have made the big call to shift Sacha Feinberg-Mngomezulu after his Nations Championship struggles.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28171130/Sacha-Feinberg-Mngomezulu-and-Manie-Libbok-1-120x120.jpg",
+          "title": "Springboks v France: Five takeaways as Les Bleus ‘fight like the Résistance’ to win Nations Championship",
+          "link": "https://www.planetrugby.com/news/springboks-v-france-five-takeaways-as-les-bleus-fight-like-the-resistance-to-win-nations-championship",
+          "summary": "Following France's breathtaking 40-34 victory over South Africa at Allianz Stadium, here are our five takeaways from the Nations Championship Final.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/29201301/France-celebrate-Nations-Championship-win-over-Springboks-Alamy-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-11-29T08:09:59.000Z"
+          "publishedAt": "2026-11-29T20:15:46.000Z"
         },
         {
-          "title": "Schalk Burger: Springboks will be ‘quietly comfortable’ for France final after being ‘completely dominant’ in key areas",
-          "link": "https://www.planetrugby.com/news/schalk-burger-springboks-will-be-quietly-comfortable-for-france-final-after-being-completely-dominant-in-key-areas",
-          "summary": "Schalk Burger is confident the Springboks will come out on top in the rematch.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28212744/France-v-Springboks-and-Schalk-Burger-1-120x120.jpg",
+          "title": "Springboks player ratings: Sacha Feinberg-Mngomezulu and replacements shine in heartbreaking defeat to France",
+          "link": "https://www.planetrugby.com/news/springboks-player-ratings-sacha-feinberg-mngomezulu-and-replacements-shine-in-heartbreaking-defeat-to-france",
+          "summary": "How South Africa's players rated in their Nations Championship grand final defeat against France at Allianz Stadium, Twickenham on Sunday.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/29194223/Eben-Etzebeth-and-Sacha-Feinberg-Mngomezulu-pic-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-11-29T07:18:33.000Z"
+          "publishedAt": "2026-11-29T19:52:31.000Z"
         },
         {
-          "title": "Barney backs Boks to win when it matters",
-          "link": "https://www.sarugbymag.co.za/barney-backs-boks-win-matters/",
-          "summary": "John Smit is confident the Springboks can avoid a third defeat on the trot by beating France on Sunday to lift the Nations Championship trophy. The post Barney backs Boks to win when it matters appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2613180-e1795931806676.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-29T06:14:39.000Z"
+          "title": "France player ratings: Antoine Dupont ‘incredible’ but prop’s ‘flying elbow’ almost costs the game",
+          "link": "https://www.planetrugby.com/news/france-player-ratings-antoine-dupont-incredible-but-props-flying-elbow-almost-costs-the-game",
+          "summary": "France tore the Springboks apart 40-34 in the Nations Championship final at the Allianz Stadium, Twickenham, on Sunday.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/29192454/france-player-ratings-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-11-29T19:42:36.000Z"
         }
       ]
     },
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-11-29T12:43:52.446Z",
+    "generatedAt": "2026-11-29T21:00:16.857Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 1h 16m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
