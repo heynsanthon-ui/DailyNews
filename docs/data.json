@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-11-28T20:38:18.604Z",
-  "edition": "Updated 22:38 SAST — Sat, 28 Nov",
+  "generatedAt": "2026-11-29T12:43:52.377Z",
+  "edition": "Updated 14:43 SAST — Sun, 29 Nov",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship: Game 4 ends in a draw",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "title": "World Championship Game 4: A Petroff, cool opening ideas, a draw",
+          "link": "https://en.chessbase.com/post/world-championship-2026-4",
+          "summary": "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-11-28T14:45:00.000Z"
+          "publishedAt": "2026-11-29T10:50:00.000Z"
         },
         {
-          "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
-          "link": "https://en.chessbase.com/post/london-chess-classic-2026-3",
-          "summary": "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-11-28T12:30:00.000Z"
-        },
-        {
-          "title": "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise",
-          "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-          "summary": "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was…",
+          "title": "How To Watch FIDE World Championship 2026 Game 5",
+          "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
+          "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game five on Sunday, November 29, at 9 a.m. ET / 15:00 CET / 7:30 p.m.…",
           "image": null,
           "source": "Chess.com",
-          "publishedAt": "2026-11-28T11:30:00.000Z"
+          "publishedAt": "2026-11-29T07:00:00.000Z"
         },
         {
-          "title": "Nakamura Wins A Crucial Freestyle Friday",
-          "link": "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
-          "summary": "GM Hikaru Nakamura turned up at the Freestyle Friday on November 27 and won the event with a 10/11 score after saving himself from many tough situations, while GM Sina Movahed, IM Sergey Sklokin-Bagiyan, and FM Artin…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-28T11:16:37.000Z"
-        },
-        {
-          "title": "Switzerland's rich chess tournament history",
-          "link": "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
-          "summary": "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also…",
+          "title": "Review: \"The Kan Sicilian - Wait, Watch, Strike\" by Mihail Marin",
+          "link": "https://en.chessbase.com/post/review-the-kan-sicilian-wait-watch-and-strike-by-mihail-marin",
+          "summary": "Fresh ideas in the Kan Sicilian: In his new video course, GM Mihail Marin presents a flexible and dynamic Sicilian repertoire with numerous new ideas and in-depth analysis. Christian Höthe reviews the course, which runs…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-11-28T02:00:00.000Z"
+          "publishedAt": "2026-11-29T07:00:00.000Z"
+        },
+        {
+          "title": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+          "link": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
+          "summary": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-11-29T05:55:00.000Z"
+        },
+        {
+          "title": "Daniel King analyses game 4 of the World Championship match",
+          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
+          "summary": "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis.",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-11-29T02:27:52.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-          "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-          "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
+          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+          "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+          "summary": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T19:17:10.000Z"
+          "publishedAt": "2026-11-29T12:16:59.000Z"
         },
         {
-          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-          "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-          "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+          "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+          "summary": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T18:48:52.000Z"
+          "publishedAt": "2026-11-29T12:15:03.000Z"
         },
         {
-          "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-          "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-          "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+          "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T18:27:22.000Z"
+          "publishedAt": "2026-11-29T12:05:31.000Z"
         },
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-          "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+          "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
+          "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-28T18:06:10.000Z"
+          "publishedAt": "2026-11-29T11:44:09.000Z"
         },
         {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-11-28T18:01:05.000Z"
+          "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+          "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+          "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-11-29T11:37:11.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Rennie delighted to get the job done",
-          "link": "https://www.sarugbymag.co.za/rennie-delighted-get-job-done/",
-          "summary": "Head coach Dave Rennie hailed the All Blacks for bouncing back with a 26-8 victory over England at Twickenham on Saturday. The post Rennie delighted to get the job done appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/2307271008-e1795895954547.jpg",
+          "title": "Blitzboks fail to reach Dubai final",
+          "link": "https://www.sarugbymag.co.za/blitzboks-fail-reach-dubai-final/",
+          "summary": "The Blitzboks were knocked out of the Dubai Sevens title race at The Sevens Stadium after a narrow defeat to Fiji on Sunday. The post Blitzboks fail to reach Dubai final appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/zf_261129_00133_M16_FIJ_RSA-e1795950657451.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T20:07:08.000Z"
+          "publishedAt": "2026-11-29T11:00:11.000Z"
         },
         {
-          "title": "Latest World Rugby rankings: All Blacks jump after emphatic win, Springboks aim to reclaim top spot",
-          "link": "https://www.planetrugby.com/news/latest-world-rugby-rankings-all-blacks-jump-after-emphatic-win-springboks-aim-to-reclaim-top-spot",
-          "summary": "The latest World Rugby rankings after the All Blacks' win over England.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28193638/Latest-World-Rugby-rankings-and-All-Blacks-Richie-Mounga-and-Cam-Roigard-1-120x120.jpg",
+          "title": "Watch: ‘It’s been a miserable bloody season’",
+          "link": "https://www.sarugbymag.co.za/watch-miserable-bloody-season/",
+          "summary": "New Zealand radio personality Mark Watson reacts to Dave Rennie's comments following the All Blacks' final match of 2026. The post Watch: ‘It’s been a miserable bloody season’ appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Mark-Watson-Dave-Rennie-29-Nov-2026-e1795941295726.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-11-29T08:35:33.000Z"
+        },
+        {
+          "title": "Springboks legend: Why ‘organiser’ Manie Libbok is the right call over ‘individualistic’ Sacha Feinberg-Mngomezulu",
+          "link": "https://www.planetrugby.com/news/springboks-legend-why-organiser-manie-libbok-is-the-right-call-over-individualistic-sacha-feinberg-mngomezulu",
+          "summary": "Springboks have made the big call to shift Sacha Feinberg-Mngomezulu after his Nations Championship struggles.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28171130/Sacha-Feinberg-Mngomezulu-and-Manie-Libbok-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-11-28T19:37:45.000Z"
+          "publishedAt": "2026-11-29T08:09:59.000Z"
         },
         {
-          "title": "All Blacks avenge Twickers hammering",
-          "link": "https://www.sarugbymag.co.za/blacks-avenge-twickers-hammering/",
-          "summary": "The All Blacks beat England to avenge a heavy defeat at Twickenham a week earlier in Saturday's second-place Nations Championship final in London. The post All Blacks avenge Twickers hammering appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/2307265322-e1795890492737.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T18:36:44.000Z"
-        },
-        {
-          "title": "Rassie locks in his loosies for World Cup",
-          "link": "https://www.sarugbymag.co.za/rassie-locks-loosies-world-cup/",
-          "summary": "The Springboks' back-row composition and reserves for next year’s bid for a Webb Ellis Cup three-peat in Australia are starting to take shape, writes DEVIN HERMANUS. The post Rassie locks in his loosies for World Cup…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Cameron-Hanekom-Pieter-Steph-du-Toit-Franco-Mostert-Eben-Etzebeth-21-November-2026-Dan-Clohessy-Gallo-Images-e1795598379511.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-28T16:40:38.000Z"
-        },
-        {
-          "title": "Schalk Burger takes dim view of Rassie Erasmus-led ‘distractions’ which ‘doesn’t benefit’ Springboks",
-          "link": "https://www.planetrugby.com/news/schalk-burger-takes-dim-view-of-rassie-erasmus-led-distractions-which-doesnt-benefit-springboks",
-          "summary": "The Springboks legend believes the Rassie Erasmus fallout has hampered South Africa.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/05/21092144/Springboks-head-coach-Rassie-Erasmus-and-an-inset-of-legendary-flanker-Schalk-Burger-1-120x120.jpg",
+          "title": "Schalk Burger: Springboks will be ‘quietly comfortable’ for France final after being ‘completely dominant’ in key areas",
+          "link": "https://www.planetrugby.com/news/schalk-burger-springboks-will-be-quietly-comfortable-for-france-final-after-being-completely-dominant-in-key-areas",
+          "summary": "Schalk Burger is confident the Springboks will come out on top in the rematch.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/28212744/France-v-Springboks-and-Schalk-Burger-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-11-28T16:27:28.000Z"
+          "publishedAt": "2026-11-29T07:18:33.000Z"
+        },
+        {
+          "title": "Barney backs Boks to win when it matters",
+          "link": "https://www.sarugbymag.co.za/barney-backs-boks-win-matters/",
+          "summary": "John Smit is confident the Springboks can avoid a third defeat on the trot by beating France on Sunday to lift the Nations Championship trophy. The post Barney backs Boks to win when it matters appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2613180-e1795931806676.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-11-29T06:14:39.000Z"
         }
       ]
     },
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-11-28T20:38:18.646Z",
+    "generatedAt": "2026-11-29T12:43:52.446Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 1h 16m"
     },
     "forecast": [
-      {
-        "date": "2026-11-28",
-        "day": "Sat",
-        "dayOfMonth": 28,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-11-29",
         "day": "Sun",
         "dayOfMonth": 29,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-11-30",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-01",
         "day": "Tue",
         "dayOfMonth": 1,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-02",
         "day": "Wed",
         "dayOfMonth": 2,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-03",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-05",
+        "day": "Sat",
+        "dayOfMonth": 5,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Tue 1, 09:00–12:00"
+        "etr": "Wed 2, 09:00–12:00"
       }
     ],
     "reliability": {
