@@ -1,18 +1,42 @@
 {
-  "generatedAt": "2026-11-30T14:39:25.590Z",
-  "edition": "Updated 16:39 SAST — Mon, 30 Nov",
+  "generatedAt": "2026-12-01T06:14:26.179Z",
+  "edition": "Updated 08:14 SAST — Tue, 01 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship: Gukesh v. Sindarov - Game 6 Live!",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
+          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
+          "summary": "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-11-30T14:45:00.000Z"
+          "publishedAt": "2026-12-01T01:23:35.000Z"
+        },
+        {
+          "title": "World Championship Game 6: Echoes of Kasparov as Sindarov wins brilliantly",
+          "link": "https://en.chessbase.com/post/world-championship-2026-6",
+          "summary": "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-11-30T22:40:00.000Z"
+        },
+        {
+          "title": "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead",
+          "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+          "summary": "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026 on Monday with the black pieces. Directly…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-11-30T17:59:00.000Z"
+        },
+        {
+          "title": "Aronian, Yip Lead London Chess Classic After Round 5",
+          "link": "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
+          "summary": "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He's trailed by half a point by defending champion…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-11-30T17:58:00.000Z"
         },
         {
           "title": "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "Chess.com",
           "publishedAt": "2026-11-30T13:49:12.000Z"
-        },
-        {
-          "title": "ChessBase 27: The Opening Catalog",
-          "link": "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
-          "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-11-30T11:54:35.000Z"
-        },
-        {
-          "title": "How To Watch FIDE World Championship 2026 Game 6",
-          "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-          "summary": "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST.…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-30T07:00:00.000Z"
-        },
-        {
-          "title": "Daniel King goes over the first decisive game of the match in Geneva",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
-          "summary": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis.",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-11-30T02:35:56.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
-          "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
-          "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
+          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+          "link": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-30T13:57:58.000Z"
+          "publishedAt": "2026-12-01T05:15:15.000Z"
         },
         {
-          "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
-          "link": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
-          "summary": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-11-30T13:44:06.000Z"
+          "title": "Greens become official opposition in Australian state for first time",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
+          "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbd4/live/2b98d3e0-ed3d-11f1-8158-3d5de1193667.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-01T05:03:43.000Z"
         },
         {
-          "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
-          "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
-          "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
+          "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+          "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-30T13:33:30.000Z"
+          "publishedAt": "2026-12-01T04:51:49.000Z"
         },
         {
-          "title": "French court rejects Sarkozy’s appeal in Libya financing case",
-          "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-          "summary": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
+          "title": "Court rejects Sarkozy appeal in Libya financing case",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
+          "summary": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-30T13:32:07.000Z"
+          "publishedAt": "2026-12-01T04:47:22.000Z"
         },
         {
-          "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-          "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-          "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.",
+          "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+          "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+          "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-11-30T13:22:22.000Z"
+          "publishedAt": "2026-12-01T04:02:53.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Pead feeds his dream of facing Dupont",
-          "link": "https://www.sarugbymag.co.za/pead-feeds-dream-facing-dupont/",
-          "summary": "Scrumhalf Haashim Pead unpacks the “tough process” of his move from the Lions, and how playing back home with the Stormers can help him step up to Test level. The post Pead feeds his dream of facing Dupont appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2630448-e1796044600700.jpg",
+          "title": "Swys: Boks didn’t need a Bomb Squad",
+          "link": "https://www.sarugbymag.co.za/swys-boks-didnt-need-a-bomb-squad/",
+          "summary": "Swys de Bruin believes Springbok coach Rassie Erasmus should have started his first-choice front row in the Nations Championship final. The post Swys: Boks didn’t need a Bomb Squad appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Malcolm-Marx-29-November-2026-Juan-Jose-Gasparini-Gallo-Images-e1796101268277.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-30T14:26:23.000Z"
+          "publishedAt": "2026-12-01T05:07:19.000Z"
         },
         {
-          "title": "Springboks v France: Five reasons it’s time to call détente on rugby’s bitterest rivalry",
-          "link": "https://www.planetrugby.com/news/springboks-v-france-five-reasons-its-time-to-call-detente-on-rugbys-bitterest-rivalry",
-          "summary": "Five reasons both sets of supporters should be celebrating the best fixture in world rugby.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/30140040/Antoine-Dupont-and-an-inset-of-Eben-Etzebeth-and-Charles-Ollivon-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-11-30T14:03:21.000Z"
-        },
-        {
-          "title": "State of the Nation: Arrogance and Rassie’s sideshow defines poor November as Springboks lose sight of ‘main thing’",
-          "link": "https://www.planetrugby.com/news/state-of-the-nation-arrogance-and-rassies-sideshow-defines-poor-november-as-springboks-lose-sight-of-main-thing",
-          "summary": "Following the conclusion of the Nations Championship, we update you on the state of the participating nations, starting with the beaten finalists - Rassie Erasmus' Springboks.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/30130709/Springboks-captain-Siya-Kolisi-and-an-inset-of-a-fan-holding-up-a-large-photo-of-South-Africa-head-coach-Rassie-Erasmus-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-11-30T13:18:23.000Z"
-        },
-        {
-          "title": "Nations Championship Team of the Week: France dominate as Florian Verhaeghe crowned after Twickenham epic",
-          "link": "https://www.planetrugby.com/news/nations-championship-team-of-the-week-france-dominate-as-florian-verhaeghe-crowned-after-twickenham-epic",
-          "summary": "Following a Nations Champoinship finals weekend at Allianz Stadium that ended with France beating the Springboks 40-34 in one of the great finals, here's our Team of the Week.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/30124016/France-lock-Florian-Verhaeghe-and-Argentina-fly-half-Tomas-Albornoz-Alamy-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-11-30T12:46:24.000Z"
-        },
-        {
-          "title": "Stormers mum on Kolbe’s comeback",
-          "link": "https://www.sarugbymag.co.za/stormers-mum-kolbes-comeback/",
-          "summary": "The Stormers have no new injury concerns ahead of the URC's resumption, although they will have to assess their returning Springboks from the Nations Championship. The post Stormers mum on Kolbe’s comeback appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2630134-e1796046761516.jpg",
+          "title": "Time for Bok shake-up",
+          "link": "https://www.sarugbymag.co.za/time-bok-shake/",
+          "summary": "The Nations Championship exposed some hard truths about the Springboks that Rassie Erasmus must confront if they are to retain the World Cup next year, writes CLINTON VAN DER BERG. The post Time for Bok shake-up…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Springboks-huddle-29-November-2026-Juan-Jose-Gasparini-Gallo-Images-e1796046303810.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-11-30T12:39:43.000Z"
+          "publishedAt": "2026-12-01T04:00:34.000Z"
+        },
+        {
+          "title": "Dupont denies mocking Boks",
+          "link": "https://www.sarugbymag.co.za/dupont-denies-mocking-boks/",
+          "summary": "France captain Antoine Dupont insists his controversial post-match celebrations at Twickenham on Sunday were not directed at the Springboks. The post Dupont denies mocking Boks appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Antoine-Dupont-crying-Springboks-e1795984544965.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-01T03:55:45.000Z"
+        },
+        {
+          "title": "Still playing at 35? Your weekly plan",
+          "link": "https://www.sarugbymag.co.za/still-playing-at-35-your-weekly-plan/",
+          "summary": "Your legs still want Saturday, but your body wants a bit more respect on Sunday. Here's how to train, eat, sleep and recover so the years keep adding up on the field. The post Still playing at 35? Your weekly plan…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Still-playing-at-35-jackmac34-Pixaba.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-01T03:30:58.000Z"
+        },
+        {
+          "title": "All Blacks legend suggests the Springboks ‘do not respect’ France as rivalry is ‘great for the game’",
+          "link": "https://www.planetrugby.com/news/all-blacks-legend-suggests-the-springboks-do-not-respect-france-as-rivalry-is-great-for-the-game",
+          "summary": "The Springboks have not reacted well to their defeats to France in the Nations Championship.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/30145846/Springboks-v-France-scuffle-and-Kieran-Read-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-11-30T15:19:38.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Bangladesh look for repeat of 2022 to end winless streak",
+          "link": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
+          "summary": "South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/413700/413768.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-01T01:49:20.000Z"
+        },
         {
           "title": "Marco Jansen retires from IPL at the age of 26",
           "link": "https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS",
@@ -159,14 +167,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/405000/405023.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-11-30T10:02:37.000Z"
-        },
-        {
-          "title": "Bangladesh look for repeat of 2022 to end winless streak",
-          "link": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
-          "summary": "South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/413700/413768.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-11-30T09:52:34.000Z"
         },
         {
           "title": "Tryon's stunning onslaught takes Melbourne Renegades into WBBL finals",
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-11-30T14:39:25.647Z",
+    "generatedAt": "2026-12-01T06:14:26.250Z",
     "status": {
-      "level": "active",
-      "label": "🔴 Planned Maintenance In Progress"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 7h 46m"
     },
     "forecast": [
-      {
-        "date": "2026-11-30",
-        "day": "Mon",
-        "dayOfMonth": 30,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-01",
         "day": "Tue",
         "dayOfMonth": 1,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-02",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-03",
         "day": "Thu",
         "dayOfMonth": 3,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-04",
         "day": "Fri",
         "dayOfMonth": 4,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-05",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-07",
+        "day": "Mon",
+        "dayOfMonth": 7,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Thu 3, 09:00–12:00"
+        "etr": "Fri 4, 09:00–12:00"
       }
     ],
     "reliability": {
@@ -1743,32 +1743,32 @@
       "avgOutageDurationHours": 4.3,
       "monthly": [
         {
-          "month": "Jun",
+          "month": "Jul",
           "unplannedHours": 5,
           "scheduledHours": 3
         },
         {
-          "month": "Jul",
+          "month": "Aug",
           "unplannedHours": 2,
           "scheduledHours": 4
         },
         {
-          "month": "Aug",
+          "month": "Sep",
           "unplannedHours": 8,
           "scheduledHours": 2
         },
         {
-          "month": "Sep",
+          "month": "Oct",
           "unplannedHours": 3,
           "scheduledHours": 5
         },
         {
-          "month": "Oct",
+          "month": "Nov",
           "unplannedHours": 6,
           "scheduledHours": 3
         },
         {
-          "month": "Nov",
+          "month": "Dec",
           "unplannedHours": 4,
           "scheduledHours": 4
         }
