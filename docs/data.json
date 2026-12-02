@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-01T06:14:26.179Z",
-  "edition": "Updated 08:14 SAST — Tue, 01 Dec",
+  "generatedAt": "2026-12-02T03:43:01.658Z",
+  "edition": "Morning Edition — Wed, 02 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "The Sicilian Dragon: A brief history",
+          "link": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
+          "summary": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-01T23:50:00.000Z"
+        },
+        {
+          "title": "London Chess Classic - Round 6 live",
+          "link": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
+          "summary": "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-01T16:50:00.000Z"
+        },
         {
           "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
           "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
@@ -23,28 +39,12 @@
           "publishedAt": "2026-11-30T22:40:00.000Z"
         },
         {
-          "title": "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead",
-          "link": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-          "summary": "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026 on Monday with the black pieces. Directly…",
+          "title": "ChessBase 27: The Opening Catalog",
+          "link": "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
+          "summary": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very…",
           "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-30T17:59:00.000Z"
-        },
-        {
-          "title": "Aronian, Yip Lead London Chess Classic After Round 5",
-          "link": "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
-          "summary": "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He's trailed by half a point by defending champion…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-30T17:58:00.000Z"
-        },
-        {
-          "title": "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles",
-          "link": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
-          "summary": "Fifteen-year-old GM Ethan Vaz won the 2026 World Junior Championship in Caracas, Venezuela, and broke a 38-year-old record to become the youngest World Junior Champion in history. 19-year-old IM Savitha Shri took the…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-11-30T13:49:12.000Z"
+          "source": "ChessBase",
+          "publishedAt": "2026-11-30T11:54:35.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
-          "link": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-          "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
+          "title": "Trump praises Azerbaijani rug featuring his face",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
+          "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-01T05:15:15.000Z"
+          "publishedAt": "2026-12-02T03:09:44.000Z"
         },
         {
-          "title": "Greens become official opposition in Australian state for first time",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss",
-          "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbd4/live/2b98d3e0-ed3d-11f1-8158-3d5de1193667.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-01T05:03:43.000Z"
-        },
-        {
-          "title": "Former Syrian general arrested for ties to 2013 chemical attack",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-          "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+          "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
+          "link": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
+          "summary": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-01T04:51:49.000Z"
+          "publishedAt": "2026-12-02T02:52:13.000Z"
         },
         {
-          "title": "Court rejects Sarkozy appeal in Libya financing case",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss",
-          "summary": "A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.",
+          "title": "US business leaders pay tribute to legendary investor Warren Buffett",
+          "link": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
+          "summary": "Bill Gates and Tim Cook lead tributes to 'Oracle of Omaha'.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-01T04:47:22.000Z"
+          "publishedAt": "2026-12-02T02:30:39.000Z"
         },
         {
-          "title": "Anthropic unveils method to theoretically break post-quantum encryption",
-          "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
-          "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+          "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+          "link": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+          "summary": "Officials have blamed 'malicious actors' using AI-enabled tools, but further details have yet to be released.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-01T04:02:53.000Z"
+          "publishedAt": "2026-12-02T02:29:22.000Z"
+        },
+        {
+          "title": "Lebanese soldier killed during Hezbollah protests",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+          "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-02T01:53:44.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Swys: Boks didn’t need a Bomb Squad",
-          "link": "https://www.sarugbymag.co.za/swys-boks-didnt-need-a-bomb-squad/",
-          "summary": "Swys de Bruin believes Springbok coach Rassie Erasmus should have started his first-choice front row in the Nations Championship final. The post Swys: Boks didn’t need a Bomb Squad appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Malcolm-Marx-29-November-2026-Juan-Jose-Gasparini-Gallo-Images-e1796101268277.jpg",
+          "title": "Keo & Zels: Win or lose, our blood is green and gold",
+          "link": "https://www.sarugbymag.co.za/keo-zels-win-lose-blood-green-gold/",
+          "summary": "The boys are disappointed with the results but have no doubt the Boks are still the best team in the world. The post Keo & Zels: Win or lose, our blood is green and gold appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-7.50.09-PM.jpeg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-01T05:07:19.000Z"
+          "publishedAt": "2026-12-01T19:41:55.000Z"
         },
         {
-          "title": "Time for Bok shake-up",
-          "link": "https://www.sarugbymag.co.za/time-bok-shake/",
-          "summary": "The Nations Championship exposed some hard truths about the Springboks that Rassie Erasmus must confront if they are to retain the World Cup next year, writes CLINTON VAN DER BERG. The post Time for Bok shake-up…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Springboks-huddle-29-November-2026-Juan-Jose-Gasparini-Gallo-Images-e1796046303810.jpg",
+          "title": "Sharks brace for ‘bone-on-bone’ battle",
+          "link": "https://www.sarugbymag.co.za/mongalo-ready-bone-bone-battle/",
+          "summary": "Coach Joey Mongalo expects another physical contest against the Stormers on Saturday, with the former URC champions' game-breakers set to test the Sharks' defence. The post Sharks brace for ‘bone-on-bone’ battle…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2630377-e1796136239598.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-01T04:00:34.000Z"
+          "publishedAt": "2026-12-01T14:47:28.000Z"
         },
         {
-          "title": "Dupont denies mocking Boks",
-          "link": "https://www.sarugbymag.co.za/dupont-denies-mocking-boks/",
-          "summary": "France captain Antoine Dupont insists his controversial post-match celebrations at Twickenham on Sunday were not directed at the Springboks. The post Dupont denies mocking Boks appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Antoine-Dupont-crying-Springboks-e1795984544965.jpg",
+          "title": "Marcell: Hungry Lions will test Bulls",
+          "link": "https://www.sarugbymag.co.za/marcell-hungry-lions-will-test-bulls/",
+          "summary": "Captain Marcell Coetzee says the Bulls' big victory over the Lions in October will count for little when the teams meet in Saturday's URC match at Ellis Park. The post Marcell: Hungry Lions will test Bulls appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Marcell-Coetzee-27-Nov-2026-Vodacom-Bulls-e1796133347353.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-01T03:55:45.000Z"
+          "publishedAt": "2026-12-01T13:59:52.000Z"
         },
         {
-          "title": "Still playing at 35? Your weekly plan",
-          "link": "https://www.sarugbymag.co.za/still-playing-at-35-your-weekly-plan/",
-          "summary": "Your legs still want Saturday, but your body wants a bit more respect on Sunday. Here's how to train, eat, sleep and recover so the years keep adding up on the field. The post Still playing at 35? Your weekly plan…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Still-playing-at-35-jackmac34-Pixaba.jpg",
+          "title": "Sharks coy on Boks’ derby duty",
+          "link": "https://www.sarugbymag.co.za/sharks-coy-boks-derby-duty/",
+          "summary": "Assistant coach Joey Mongalo is keeping the focus on the Sharks' tour momentum, rather than the returning Springboks, ahead of Saturday's rematch with the Stormers. The post Sharks coy on Boks’ derby duty appeared first…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2645579-e1796132540712.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-01T03:30:58.000Z"
+          "publishedAt": "2026-12-01T13:46:10.000Z"
         },
         {
-          "title": "All Blacks legend suggests the Springboks ‘do not respect’ France as rivalry is ‘great for the game’",
-          "link": "https://www.planetrugby.com/news/all-blacks-legend-suggests-the-springboks-do-not-respect-france-as-rivalry-is-great-for-the-game",
-          "summary": "The Springboks have not reacted well to their defeats to France in the Nations Championship.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/11/30145846/Springboks-v-France-scuffle-and-Kieran-Read-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-11-30T15:19:38.000Z"
+          "title": "Lions keen to get Krappie back",
+          "link": "https://www.sarugbymag.co.za/lions-keen-get-krappie-back/",
+          "summary": "Lions coach Ivan van Rooyen hopes Morné van den Berg will be available for Saturday's URC clash against the Bulls at Ellis Park. The post Lions keen to get Krappie back appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/TL_2629930-e1793281286353.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-01T13:45:39.000Z"
         }
       ]
     },
@@ -145,44 +145,44 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Bangladesh look for repeat of 2022 to end winless streak",
-          "link": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
-          "summary": "South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/413700/413768.jpg",
+          "title": "Duan Jansen's four-for sets up comfortable opening win for South Africa",
+          "link": "https://www.cricinfo.com/ci/content/story/1565267.html?ex_cid=OTC-RSS",
+          "summary": "Half-centuries from Lhuan-dre Pretorius, Quinton de Kock and Tony de Zorzi powered South Africa to their 246-run target in just 36.5 overs",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426003.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-01T01:49:20.000Z"
+          "publishedAt": "2026-12-02T03:19:27.000Z"
         },
         {
-          "title": "Marco Jansen retires from IPL at the age of 26",
-          "link": "https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS",
-          "summary": "The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/401200/401233.png",
+          "title": "Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is",
+          "link": "https://www.cricinfo.com/ci/content/story/1565302.html?ex_cid=OTC-RSS",
+          "summary": "Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/375000/375077.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-11-30T12:02:11.000Z"
+          "publishedAt": "2026-12-01T17:06:54.000Z"
         },
         {
-          "title": "'Very scattered' - Richardson on memories of 2018 ball-tampering saga",
-          "link": "https://www.cricinfo.com/ci/content/story/1564754.html?ex_cid=OTC-RSS",
-          "summary": "The fast bowler says he was \"naive\" during the 2018 tour of South Africa when the sandpaper scandal erupted",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/405000/405023.jpg",
+          "title": "Rickelton: People see players as 'robots' who can 'rock up and turn it on'",
+          "link": "https://www.cricinfo.com/ci/content/story/1565299.html?ex_cid=OTC-RSS",
+          "summary": "South Africa's wicketkeeper Rickelton and SA20 league commissioner Graeme Smith weigh in on Jansen's shock IPL retirement",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426006.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-11-30T10:02:37.000Z"
+          "publishedAt": "2026-12-01T15:19:08.000Z"
         },
         {
-          "title": "Tryon's stunning onslaught takes Melbourne Renegades into WBBL finals",
-          "link": "https://www.cricinfo.com/ci/content/story/1564528.html?ex_cid=OTC-RSS",
-          "summary": "The South Africa allrounder plundered 56 off 17 balls in the thrilling rain-affected contest",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425862.jpg",
+          "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
+          "link": "https://www.cricinfo.com/ci/content/story/1564893.html?ex_cid=OTC-RSS",
+          "summary": "While South Africa are comfortably placed at the top, Australia, New Zealand and India have series against one another in the next few months",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425806.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-11-28T11:15:00.000Z"
+          "publishedAt": "2026-12-01T13:36:30.000Z"
         },
         {
-          "title": "CSA 4-day match in Newlands abandoned due to dangerous pitch",
-          "link": "https://www.cricinfo.com/ci/content/story/1564474.html?ex_cid=OTC-RSS",
-          "summary": "The game between Western Province and Titans was abandoned on the second morning after 14 wickets fell on the opening day",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/324100/324124.jpg",
+          "title": "Bangladesh opt to bat in ODI series opener against South Africa",
+          "link": "https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS",
+          "summary": "Bangladesh have three quicks in their XI, including two left-armers in Mustafizur Rahman and Shoriful Islam, while South Africa welcome Lungi Ngidi back to their XI",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/425900/425969.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-11-27T18:19:50.000Z"
+          "publishedAt": "2026-12-01T08:01:46.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-01T06:14:26.250Z",
+    "generatedAt": "2026-12-02T03:43:01.704Z",
     "status": {
       "level": "planned",
-      "label": "🟡 Planned Maintenance In 7h 46m"
+      "label": "🟡 Planned Maintenance In 10h 17m"
     },
     "forecast": [
-      {
-        "date": "2026-12-01",
-        "day": "Tue",
-        "dayOfMonth": 1,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-02",
         "day": "Wed",
         "dayOfMonth": 2,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-03",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-04",
         "day": "Fri",
         "dayOfMonth": 4,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-05",
         "day": "Sat",
         "dayOfMonth": 5,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-06",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-08",
+        "day": "Tue",
+        "dayOfMonth": 8,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Fri 4, 09:00–12:00"
+        "etr": "Sat 5, 09:00–12:00"
       }
     ],
     "reliability": {
