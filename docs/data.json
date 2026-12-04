@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-04T15:26:54.236Z",
-  "edition": "Updated 17:26 SAST — Fri, 04 Dec",
+  "generatedAt": "2026-12-04T22:49:34.614Z",
+  "edition": "Morning Edition — Sat, 05 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship: Sindarov v. Gukesh - Game 9 Live!",
+          "title": "Daniel King analyses game 9 of the match in Geneva",
+          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+          "summary": "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-04T22:04:46.000Z"
+        },
+        {
+          "title": "World Championship: Game nine, a double-edged battle, ends in a draw",
           "link": "https://en.chessbase.com/post/world-championship-2026-live",
           "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
           "image": null,
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-02T23:50:00.000Z"
-        },
-        {
-          "title": "Remembering Vlastimil Hort",
-          "link": "https://en.chessbase.com/post/remembering-vlastimil-hort",
-          "summary": "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlpán won the rapid tournament, but some of the most memorable prizes came…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-02T12:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T15:08:12.000Z"
+          "publishedAt": "2026-12-04T22:26:29.000Z"
         },
         {
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-          "summary": "Economists had expected the economy to add 90,000 in the month.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T14:59:42.000Z"
+          "publishedAt": "2026-12-04T21:55:57.000Z"
         },
         {
-          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-          "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-          "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-04T14:55:25.000Z"
+          "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+          "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T21:50:58.000Z"
         },
         {
-          "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-          "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-          "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-04T14:52:51.000Z"
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T21:35:44.000Z"
         },
         {
-          "title": "What we know about deadly accident at Russian nuclear centre",
-          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1228/live/b56fba20-efea-11f1-99b6-a35a62fa4264.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-04T14:19:25.000Z"
+          "title": "Daughter of Uzbekistan’s president elected governing party leader",
+          "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+          "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-04T21:33:05.000Z"
         }
       ]
     },
@@ -98,6 +98,22 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Ruhan read what Sharks had to say",
+          "link": "https://www.sarugbymag.co.za/ruhan-read-sharks-say/",
+          "summary": "Stormers skipper Ruhan Nel reckons the Sharks have made their intentions clear and expects another epic URC encounter when the coastal rivals lock horns on Saturday. The post Ruhan read what Sharks had to say appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2630384-e1796402421999.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-04T16:57:12.000Z"
+        },
+        {
+          "title": "‘Mfundo deserved his chance sooner’",
+          "link": "https://www.sarugbymag.co.za/mfundo-deserved-chance-sooner/",
+          "summary": "Head coach John Dobson and captain Ruhan Nel are excited to see the \"gifted\" Mfundo Ndhlovu get his opportunity on the wing for the Stormers in Saturday's URC clash. The post ‘Mfundo deserved his chance sooner’ appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2604811-e1796395853236.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-04T15:48:36.000Z"
+        },
         {
           "title": "Ruben Love reveals death threats from Springboks fans and what he learned from the tour",
           "link": "https://www.planetrugby.com/news/ruben-love-reveals-death-threats-from-springboks-fans-and-what-he-learned-from-the-tour",
@@ -121,22 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643196-e1796388313312.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-04T13:10:35.000Z"
-        },
-        {
-          "title": "Christie craves another Cape Town crown",
-          "link": "https://www.sarugbymag.co.za/christie-craves-another-cape-town-crown/",
-          "summary": "Christie Grobbelaar is hoping for a repeat performance by the Blitzboks at this weekend’s Cape Town Sevens. The post Christie craves another Cape Town crown appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Christie-Grobbelaar-7-December-2025-Grant-Pitcher-Gallo-Images-e1796389609362.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T13:10:15.000Z"
-        },
-        {
-          "title": "Superbru: Sharks or Stormers?",
-          "link": "https://www.sarugbymag.co.za/superbru-sharks-or-stormers-2/",
-          "summary": "The SA Rugby magazine team is split over who will win Saturday’s coastal derby in Durban, while most are backing an away win in the Jukskei derby. The post Superbru: Sharks or Stormers? appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jurenzo-Julius-10-October-2026-Ashley-Vlotman-Gallo-Images-e1796387488858.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T12:32:41.000Z"
         }
       ]
     },
@@ -145,44 +145,44 @@
       "title": "Proteas",
       "articles": [
         {
+          "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+          "link": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+          "summary": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426093.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T20:04:10.000Z"
+        },
+        {
+          "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
+          "link": "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
+          "summary": "\"Looks like he has a side strain,\" Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/418300/418303.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T18:03:35.000Z"
+        },
+        {
+          "title": "Women's Test between South Africa and India in Gqeberha to have DRS",
+          "link": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
+          "summary": "This is the first time a women's Test in South Africa will have DRS",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/384100/384181.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T16:05:25.000Z"
+        },
+        {
+          "title": "Trott to take over as Bangladesh coach after South Africa tour",
+          "link": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
+          "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/397200/397245.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T15:39:13.000Z"
+        },
+        {
           "title": "Bangladesh bowl, South Africa make three changes in windy Gqeberha",
           "link": "https://www.cricinfo.com/ci/content/story/1565634.html?ex_cid=OTC-RSS",
           "summary": "South Africa have rotated in Mokoena, Nortje and Hermann while Bangladesh brought in Khaled",
           "image": "http://p.imgci.com/db/PICTURES/CMS/423200/423254.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-04T12:25:34.000Z"
-        },
-        {
-          "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
-          "link": "https://www.cricinfo.com/ci/content/story/1565627.html?ex_cid=OTC-RSS",
-          "summary": "South Africa will be led by regular captain Temba Bavuma, who was forced out of their most recent fixture against Bangladesh with a calf strain",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/402800/402861.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-04T10:34:29.000Z"
-        },
-        {
-          "title": "'Can't just go from tournament to tournament anymore' - Kapp puts South Africa first",
-          "link": "https://www.cricinfo.com/ci/content/story/1565593.html?ex_cid=OTC-RSS",
-          "summary": "After skipping the WBBL, the South Africa allrounder is keen \"to do well\" and make a strong impact across South Africa's home summer",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/407700/407761.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-03T15:49:08.000Z"
-        },
-        {
-          "title": "Yasir: 'This is the sort of time when we need to stick together as one unit'",
-          "link": "https://www.cricinfo.com/ci/content/story/1565591.html?ex_cid=OTC-RSS",
-          "summary": "\"We lost the last two series, but we have the belief that if we can play to our strengths and stick to a process, we can beat South Africa\"",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426007.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-03T14:46:59.000Z"
-        },
-        {
-          "title": "Super South Africa look to continue hot streak",
-          "link": "https://www.cricinfo.com/ci/content/story/1565549.html?ex_cid=OTC-RSS",
-          "summary": "Bangladesh must win in Gqeberha to keep the series alive",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/425900/425970.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-03T14:28:42.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-04T15:26:54.291Z",
+    "generatedAt": "2026-12-04T22:49:34.684Z",
     "status": {
-      "level": "active",
-      "label": "🔴 Planned Maintenance In Progress"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
