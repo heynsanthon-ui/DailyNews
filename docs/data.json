@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-04T04:51:37.586Z",
-  "edition": "Morning Edition — Fri, 04 Dec",
+  "generatedAt": "2026-12-04T15:26:54.236Z",
+  "edition": "Updated 17:26 SAST — Fri, 04 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship Game 8: Gukesh tries 1.c4, Sindarov holds with ease",
-          "link": "https://en.chessbase.com/post/world-championship-2026-8",
-          "summary": "Javokhir Sindarov comfortably held a 41-move draw with the black pieces in game eight of the World Chess Championship in Geneva. Gukesh Dommaraju tried a setup with 2.b3 in the English Opening and castled queenside in…",
+          "title": "World Championship: Sindarov v. Gukesh - Game 9 Live!",
+          "link": "https://en.chessbase.com/post/world-championship-2026-live",
+          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-04T05:20:00.000Z"
+          "publishedAt": "2026-12-04T14:45:00.000Z"
         },
         {
           "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
@@ -20,7 +20,7 @@
           "summary": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-03T19:51:08.000Z"
+          "publishedAt": "2026-12-04T08:23:34.000Z"
         },
         {
           "title": "Daniel King analyses Game 7",
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
-          "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T04:38:48.000Z"
+          "publishedAt": "2026-12-04T15:08:12.000Z"
         },
         {
-          "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
-          "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T04:36:06.000Z"
-        },
-        {
-          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-          "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T04:22:31.000Z"
+          "publishedAt": "2026-12-04T14:59:42.000Z"
         },
         {
-          "title": "AI enables mass surveillance and profiling of the public, study warns",
-          "link": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-          "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T04:20:32.000Z"
+          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+          "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+          "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-04T14:55:25.000Z"
         },
         {
-          "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-          "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-          "summary": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T03:50:26.000Z"
+          "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+          "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+          "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-04T14:52:51.000Z"
+        },
+        {
+          "title": "What we know about deadly accident at Russian nuclear centre",
+          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1228/live/b56fba20-efea-11f1-99b6-a35a62fa4264.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-04T14:19:25.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Boks deserve a proper off-season",
-          "link": "https://www.sarugbymag.co.za/boks-deserve-proper-off-season/",
-          "summary": "South African rugby's decision-makers must address the human cost of competing across two hemispheres, writes @mark_keohane The post Boks deserve a proper off-season appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-lying-down-29-November-2026-Juan-Jose-Gasparini-Gallo-Images-e1796272399772.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T04:39:48.000Z"
+          "title": "Ruben Love reveals death threats from Springboks fans and what he learned from the tour",
+          "link": "https://www.planetrugby.com/news/ruben-love-reveals-death-threats-from-springboks-fans-and-what-he-learned-from-the-tour",
+          "summary": "Ruben Love has revealed that South African fans issued death threats to him during Rugby's Greatest Rivalry.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/04142916/All-Blacks-fly-half-Ruben-Love-and-an-inset-of-Springboks-Rugby-fans-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-04T14:32:03.000Z"
         },
         {
-          "title": "Rugby fuel for school and club players",
-          "link": "https://www.sarugbymag.co.za/rugby-fuel-for-school-and-club-players/",
-          "summary": "Your legs can only run on what you put in the tank. Here's what to eat before training, on match day and after the final whistle, with SA meals for the 1st XV and the Saturday club side. The post Rugby fuel for school…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/win-the-game-at-the-table-rugby-fuel-for-school-and-club-players.jpg",
+          "title": "Dobbo backs homeboys to do the business",
+          "link": "https://www.sarugbymag.co.za/dobbo-backs-homeboys-business/",
+          "summary": "John Dobson says the Stormers deliberately built around locally based players, rather than rushing Boks returning from Test duty into action for Saturday's URC coastal derby. The post Dobbo backs homeboys to do the…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2659633-e1796393474518.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T03:30:14.000Z"
+          "publishedAt": "2026-12-04T14:29:04.000Z"
         },
         {
-          "title": "Blitzboks tackle law challenge",
-          "link": "https://www.sarugbymag.co.za/blitzboks-tackle-law-challenge/",
-          "summary": "Blitzboks head coach Philip Snyman and captain Impi Visser reflect on adjusting to World Rugby's tackle-safety crackdown in sevens. The post Blitzboks tackle law challenge appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/2207479066-e1796318031496.jpg",
+          "title": "Quadruple Bok blow for Stormers",
+          "link": "https://www.sarugbymag.co.za/quadruple-bok-blow-stormers/",
+          "summary": "Two Springbok double World Cup winners have become the latest long-term injury casualties for the Stormers. The post Quadruple Bok blow for Stormers appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643196-e1796388313312.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-03T17:14:51.000Z"
+          "publishedAt": "2026-12-04T13:10:35.000Z"
         },
         {
-          "title": "Faf in R41.5-million legal battle",
-          "link": "https://www.sarugbymag.co.za/faf-r41-5-million-legal-battle/",
-          "summary": "Faf de Klerk, his family and two business partners are embroiled in a legal battle to recover millions invested in a trust facing sequestration. The post Faf in R41.5-million legal battle appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/TL_2600070-e1786445635615.jpg",
+          "title": "Christie craves another Cape Town crown",
+          "link": "https://www.sarugbymag.co.za/christie-craves-another-cape-town-crown/",
+          "summary": "Christie Grobbelaar is hoping for a repeat performance by the Blitzboks at this weekend’s Cape Town Sevens. The post Christie craves another Cape Town crown appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Christie-Grobbelaar-7-December-2025-Grant-Pitcher-Gallo-Images-e1796389609362.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-03T17:11:43.000Z"
+          "publishedAt": "2026-12-04T13:10:15.000Z"
         },
         {
-          "title": "Pietersen reminded of ‘deadly’ Pead",
-          "link": "https://www.sarugbymag.co.za/pietersen-reminded-deadly-pead/",
-          "summary": "The Sharks are on high alert for the danger posed by Stormers halfbacks Haashim Pead and Yaqeen Ahmed in Saturday's coastal derby. The post Pietersen reminded of ‘deadly’ Pead appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2639586-e1796325792164.jpg",
+          "title": "Superbru: Sharks or Stormers?",
+          "link": "https://www.sarugbymag.co.za/superbru-sharks-or-stormers-2/",
+          "summary": "The SA Rugby magazine team is split over who will win Saturday’s coastal derby in Durban, while most are backing an away win in the Jukskei derby. The post Superbru: Sharks or Stormers? appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jurenzo-Julius-10-October-2026-Ashley-Vlotman-Gallo-Images-e1796387488858.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-03T16:11:02.000Z"
+          "publishedAt": "2026-12-04T12:32:41.000Z"
         }
       ]
     },
@@ -144,6 +144,22 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Bangladesh bowl, South Africa make three changes in windy Gqeberha",
+          "link": "https://www.cricinfo.com/ci/content/story/1565634.html?ex_cid=OTC-RSS",
+          "summary": "South Africa have rotated in Mokoena, Nortje and Hermann while Bangladesh brought in Khaled",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/423200/423254.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T12:25:34.000Z"
+        },
+        {
+          "title": "SA recall Pretorius, Bedingham for England Tests; Bavuma, Ngidi also back",
+          "link": "https://www.cricinfo.com/ci/content/story/1565627.html?ex_cid=OTC-RSS",
+          "summary": "South Africa will be led by regular captain Temba Bavuma, who was forced out of their most recent fixture against Bangladesh with a calf strain",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/402800/402861.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-04T10:34:29.000Z"
+        },
         {
           "title": "'Can't just go from tournament to tournament anymore' - Kapp puts South Africa first",
           "link": "https://www.cricinfo.com/ci/content/story/1565593.html?ex_cid=OTC-RSS",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/425900/425970.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-03T14:28:42.000Z"
-        },
-        {
-          "title": "De Bruyn steps down as Netherlands women's head coach four months into the role",
-          "link": "https://www.cricinfo.com/ci/content/story/1565514.html?ex_cid=OTC-RSS",
-          "summary": "The former South Africa wicketkeeper-batter took over from Neil McRae in August this year.",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/419000/419043.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-02T17:59:27.000Z"
-        },
-        {
-          "title": "Duan Jansen's four-for sets up comfortable opening win for South Africa",
-          "link": "https://www.cricinfo.com/ci/content/story/1565267.html?ex_cid=OTC-RSS",
-          "summary": "Half-centuries from Lhuan-dre Pretorius, Quinton de Kock and Tony de Zorzi powered South Africa to their 246-run target in just 36.5 overs",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426003.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-02T03:19:27.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-04T04:51:37.638Z",
+    "generatedAt": "2026-12-04T15:26:54.291Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 9h 8m"
+      "level": "active",
+      "label": "🔴 Planned Maintenance In Progress"
     },
     "forecast": [
       {
