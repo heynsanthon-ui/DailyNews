@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-04T22:49:34.614Z",
-  "edition": "Morning Edition — Sat, 05 Dec",
+  "generatedAt": "2026-12-05T12:43:57.947Z",
+  "edition": "Updated 14:43 SAST — Sat, 05 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "Daniel King analyses game 9 of the match in Geneva",
+          "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
+          "link": "https://en.chessbase.com/post/world-championship-2026-9",
+          "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black,…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-05T12:30:00.000Z"
+        },
+        {
+          "title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
           "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
-          "summary": "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video…",
+          "summary": "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-04T22:04:46.000Z"
-        },
-        {
-          "title": "World Championship: Game nine, a double-edged battle, ends in a draw",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-04T14:45:00.000Z"
         },
         {
           "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T22:26:29.000Z"
+          "publishedAt": "2026-12-05T12:28:39.000Z"
         },
         {
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
+          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+          "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-04T21:55:57.000Z"
+          "publishedAt": "2026-12-05T12:07:15.000Z"
         },
         {
-          "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-          "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "title": "‘The public needs to know which voting records are AI’",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
+          "summary": "‘The public needs to know which voting records are AI’",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T21:50:58.000Z"
+          "publishedAt": "2026-12-05T12:06:30.000Z"
         },
         {
-          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+          "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T21:35:44.000Z"
+          "publishedAt": "2026-12-05T11:55:42.000Z"
         },
         {
-          "title": "Daughter of Uzbekistan’s president elected governing party leader",
-          "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-          "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+          "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
+          "summary": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-04T21:33:05.000Z"
+          "publishedAt": "2026-12-05T11:54:55.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Ruhan read what Sharks had to say",
-          "link": "https://www.sarugbymag.co.za/ruhan-read-sharks-say/",
-          "summary": "Stormers skipper Ruhan Nel reckons the Sharks have made their intentions clear and expects another epic URC encounter when the coastal rivals lock horns on Saturday. The post Ruhan read what Sharks had to say appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2630384-e1796402421999.jpg",
+          "title": "LIVE: Lions vs Bulls",
+          "link": "https://www.sarugbymag.co.za/live-lions-vs-bulls-7/",
+          "summary": "Follow the live action as the Lions clash with the Bulls at Ellis Park. #URC The post LIVE: Lions vs Bulls appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lions-vs-Bulls-LIVE.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T16:57:12.000Z"
+          "publishedAt": "2026-12-05T12:05:43.000Z"
         },
         {
-          "title": "‘Mfundo deserved his chance sooner’",
-          "link": "https://www.sarugbymag.co.za/mfundo-deserved-chance-sooner/",
-          "summary": "Head coach John Dobson and captain Ruhan Nel are excited to see the \"gifted\" Mfundo Ndhlovu get his opportunity on the wing for the Stormers in Saturday's URC clash. The post ‘Mfundo deserved his chance sooner’ appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2604811-e1796395853236.jpg",
+          "title": "Blitzboks outlast Aussies in opener",
+          "link": "https://www.sarugbymag.co.za/blitzboks-outlast-aussies-in-opener/",
+          "summary": "The Blitzboks kicked off their Cape Town Sevens campaign with a hard-fought victory against Australia on Saturday. The post Blitzboks outlast Aussies in opener appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ricardo-Duarttee-5-December-2026-Ashley-Vlotman-Gallo-Images-e1796473302557.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T15:48:36.000Z"
+          "publishedAt": "2026-12-05T11:45:04.000Z"
         },
         {
-          "title": "Ruben Love reveals death threats from Springboks fans and what he learned from the tour",
-          "link": "https://www.planetrugby.com/news/ruben-love-reveals-death-threats-from-springboks-fans-and-what-he-learned-from-the-tour",
-          "summary": "Ruben Love has revealed that South African fans issued death threats to him during Rugby's Greatest Rivalry.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/04142916/All-Blacks-fly-half-Ruben-Love-and-an-inset-of-Springboks-Rugby-fans-1-120x120.jpg",
+          "title": "Nigel Owens: Ox Nché should have been red-carded and another Springbok was ‘lucky’",
+          "link": "https://www.planetrugby.com/news/nigel-owens-ox-nche-should-have-been-red-carded-as-another-springbok-was-lucky",
+          "summary": "Nigel Owens believes that Ox Nché's ruck entry should have been upgraded to a 20-minute red card.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/04150332/Lood-de-Jager-and-Ox-Nches-ruck-entries-and-an-inset-of-Nigel-Owens-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-04T14:32:03.000Z"
+          "publishedAt": "2026-12-05T11:12:17.000Z"
         },
         {
-          "title": "Dobbo backs homeboys to do the business",
-          "link": "https://www.sarugbymag.co.za/dobbo-backs-homeboys-business/",
-          "summary": "John Dobson says the Stormers deliberately built around locally based players, rather than rushing Boks returning from Test duty into action for Saturday's URC coastal derby. The post Dobbo backs homeboys to do the…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2659633-e1796393474518.jpg",
+          "title": "LIVE: Cape Town Sevens",
+          "link": "https://www.sarugbymag.co.za/live-cape-town-sevens-7/",
+          "summary": "Follow the live action as the Blitzboks face Australia in their pool opener at the Cape Town Sevens. #HSBCSVNSCPT The post LIVE: Cape Town Sevens appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Blitzboks-Cape-Town-SVNS-LIVE-DAY-ONE.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T14:29:04.000Z"
+          "publishedAt": "2026-12-05T11:00:08.000Z"
         },
         {
-          "title": "Quadruple Bok blow for Stormers",
-          "link": "https://www.sarugbymag.co.za/quadruple-bok-blow-stormers/",
-          "summary": "Two Springbok double World Cup winners have become the latest long-term injury casualties for the Stormers. The post Quadruple Bok blow for Stormers appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643196-e1796388313312.jpg",
+          "title": "Champions Cup set for radical change",
+          "link": "https://www.sarugbymag.co.za/champions-cup-set-for-radical-change/",
+          "summary": "The Investec Champions Cup could undergo a big overhaul in 2030. The post Champions Cup set for radical change appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-17-October-2026-Ashley-Vlotman-Gallo-Images-e1796448519715.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-04T13:10:35.000Z"
+          "publishedAt": "2026-12-05T05:30:29.000Z"
         }
       ]
     },
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-04T22:49:34.684Z",
+    "generatedAt": "2026-12-05T12:43:58.015Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 1h 16m"
     },
     "forecast": [
-      {
-        "date": "2026-12-04",
-        "day": "Fri",
-        "dayOfMonth": 4,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-05",
         "day": "Sat",
         "dayOfMonth": 5,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-06",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-07",
         "day": "Mon",
         "dayOfMonth": 7,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-08",
         "day": "Tue",
         "dayOfMonth": 8,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-09",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-11",
+        "day": "Fri",
+        "dayOfMonth": 11,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Mon 7, 09:00–12:00"
+        "etr": "Tue 8, 09:00–12:00"
       }
     ],
     "reliability": {
