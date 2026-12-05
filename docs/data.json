@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-05T12:43:57.947Z",
-  "edition": "Updated 14:43 SAST — Sat, 05 Dec",
+  "generatedAt": "2026-12-05T20:58:23.738Z",
+  "edition": "Updated 22:58 SAST — Sat, 05 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
+          "link": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
+          "summary": "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & Lógica Educativa\" claimed the title with six wins in as many matches, fielding a…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-05T18:30:00.000Z"
+        },
+        {
+          "title": "ChessBase on site: All about the new products at the World Championship stand in Geneva",
+          "link": "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
+          "summary": "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-05T16:40:00.000Z"
+        },
         {
           "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
           "link": "https://en.chessbase.com/post/world-championship-2026-9",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-04T08:23:34.000Z"
-        },
-        {
-          "title": "Daniel King analyses Game 7",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
-          "summary": "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis.",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-03T02:18:51.000Z"
-        },
-        {
-          "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
-          "link": "https://en.chessbase.com/post/world-championship-2026-7",
-          "summary": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-02T23:50:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-05T12:28:39.000Z"
+          "publishedAt": "2026-12-05T20:56:05.000Z"
         },
         {
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+          "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T20:34:40.000Z"
+        },
+        {
+          "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+          "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T20:34:22.000Z"
+        },
+        {
+          "title": "Hezbollah supporters block roads in protest over disarmament",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+          "summary": "Hezbollah supporters block roads in protest over disarmament",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-05T20:31:14.000Z"
+        },
+        {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
           "source": "BBC News",
-          "publishedAt": "2026-12-05T12:07:15.000Z"
-        },
-        {
-          "title": "‘The public needs to know which voting records are AI’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-          "summary": "‘The public needs to know which voting records are AI’",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T12:06:30.000Z"
-        },
-        {
-          "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
-          "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-          "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T11:55:42.000Z"
-        },
-        {
-          "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
-          "summary": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T11:54:55.000Z"
+          "publishedAt": "2026-12-05T20:30:55.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "LIVE: Lions vs Bulls",
-          "link": "https://www.sarugbymag.co.za/live-lions-vs-bulls-7/",
-          "summary": "Follow the live action as the Lions clash with the Bulls at Ellis Park. #URC The post LIVE: Lions vs Bulls appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lions-vs-Bulls-LIVE.jpg",
+          "title": "‘Unreal’, ‘special’ Siyaya wows coaches",
+          "link": "https://www.sarugbymag.co.za/unreal-special-siyaya-wows-coaches/",
+          "summary": "JP Pietersen and John Dobson both marvelled at Zekhethelo Siyaya’s talent after another blistering Man of the Match performance for the Sharks. The post ‘Unreal’, ‘special’ Siyaya wows coaches appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660853-e1796499163355.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T12:05:43.000Z"
+          "publishedAt": "2026-12-05T19:52:24.000Z"
         },
         {
-          "title": "Blitzboks outlast Aussies in opener",
-          "link": "https://www.sarugbymag.co.za/blitzboks-outlast-aussies-in-opener/",
-          "summary": "The Blitzboks kicked off their Cape Town Sevens campaign with a hard-fought victory against Australia on Saturday. The post Blitzboks outlast Aussies in opener appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ricardo-Duarttee-5-December-2026-Ashley-Vlotman-Gallo-Images-e1796473302557.jpg",
+          "title": "Dobbo: Sharks deserved to win",
+          "link": "https://www.sarugbymag.co.za/dobbo-sharks-deserved-win/",
+          "summary": "Stormers coach John Dobson and captain Ruhan Nel hailed the Sharks' all-round performance and improvement after they claimed bragging rights in Saturday's derby. The post Dobbo: Sharks deserved to win appeared first on…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661214-e1796498246714.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T11:45:04.000Z"
+          "publishedAt": "2026-12-05T19:35:12.000Z"
         },
         {
-          "title": "Nigel Owens: Ox Nché should have been red-carded and another Springbok was ‘lucky’",
-          "link": "https://www.planetrugby.com/news/nigel-owens-ox-nche-should-have-been-red-carded-as-another-springbok-was-lucky",
-          "summary": "Nigel Owens believes that Ox Nché's ruck entry should have been upgraded to a 20-minute red card.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/04150332/Lood-de-Jager-and-Ox-Nches-ruck-entries-and-an-inset-of-Nigel-Owens-1-120x120.jpg",
+          "title": "Stormers’ wing crisis deepens",
+          "link": "https://www.sarugbymag.co.za/stormers-wing-crisis-deepens/",
+          "summary": "The Stormers suffered another injury setback out wide on Saturday, but director of rugby John Dobson is reluctant to rush Springbok star Cheslin Kolbe back into action. The post Stormers’ wing crisis deepens appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661242-e1796495990502.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-05T19:00:46.000Z"
+        },
+        {
+          "title": "Blitzboks surge into semis",
+          "link": "https://www.sarugbymag.co.za/blitzboks-surge-semis-2/",
+          "summary": "The Cape Town Sevens semi-final line-up was confirmed after the Blitzboks smashed Spain in their final pool match on Saturday night. The post Blitzboks surge into semis appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Grant-de-Jager-5-December-2026-Ashley-Vlotman-Gallo-Images-e1796497354877.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-05T18:55:18.000Z"
+        },
+        {
+          "title": "Stormers player ratings: Springboks call-up lacks ‘killer-edge’ as set-piece ‘deprives’ Dobson’s men",
+          "link": "https://www.planetrugby.com/news/stormers-player-ratings-springboks-call-up-lacks-killer-edge-as-set-piece-deprives-dobsons-men",
+          "summary": "Following the Stormers' 38-24 defeat to the Sharks, here's how we rated John Dobson's side in the United Rugby Championship clash in Durban.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/05184643/Stormers-fly-half-Yaqeen-Ahmed-and-an-inset-of-Neethling-Fouche-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-05T11:12:17.000Z"
-        },
-        {
-          "title": "LIVE: Cape Town Sevens",
-          "link": "https://www.sarugbymag.co.za/live-cape-town-sevens-7/",
-          "summary": "Follow the live action as the Blitzboks face Australia in their pool opener at the Cape Town Sevens. #HSBCSVNSCPT The post LIVE: Cape Town Sevens appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Blitzboks-Cape-Town-SVNS-LIVE-DAY-ONE.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T11:00:08.000Z"
-        },
-        {
-          "title": "Champions Cup set for radical change",
-          "link": "https://www.sarugbymag.co.za/champions-cup-set-for-radical-change/",
-          "summary": "The Investec Champions Cup could undergo a big overhaul in 2030. The post Champions Cup set for radical change appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-17-October-2026-Ashley-Vlotman-Gallo-Images-e1796448519715.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T05:30:29.000Z"
+          "publishedAt": "2026-12-05T18:53:37.000Z"
         }
       ]
     },
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-05T12:43:58.015Z",
+    "generatedAt": "2026-12-05T20:58:23.793Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 1h 16m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
