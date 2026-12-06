@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-05T20:58:23.738Z",
-  "edition": "Updated 22:58 SAST — Sat, 05 Dec",
+  "generatedAt": "2026-12-06T12:42:08.944Z",
+  "edition": "Updated 14:42 SAST — Sun, 06 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Ask ChessBase on the Mac",
+          "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+          "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-06T08:00:00.000Z"
+        },
+        {
+          "title": "Abdusattorov and Svane clinch titles at London Chess Classic",
+          "link": "https://en.chessbase.com/post/london-chess-classic-2026-9",
+          "summary": "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-06T03:35:00.000Z"
+        },
         {
           "title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
           "link": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-05T12:30:00.000Z"
-        },
-        {
-          "title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
-          "summary": "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-04T22:04:46.000Z"
-        },
-        {
-          "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-          "summary": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-04T08:23:34.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-05T20:56:05.000Z"
+          "publishedAt": "2026-12-06T12:17:02.000Z"
         },
         {
-          "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-          "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T20:34:40.000Z"
-        },
-        {
-          "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-          "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T20:34:22.000Z"
-        },
-        {
-          "title": "Hezbollah supporters block roads in protest over disarmament",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-          "summary": "Hezbollah supporters block roads in protest over disarmament",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-05T20:31:14.000Z"
-        },
-        {
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+          "title": "Chicago Med star Marlyne Barrett dies aged 48",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+          "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-05T20:30:55.000Z"
+          "publishedAt": "2026-12-06T12:09:52.000Z"
+        },
+        {
+          "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+          "summary": "New Yorkers demand justice after Chinese chef dies from subway attack",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T11:50:04.000Z"
+        },
+        {
+          "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+          "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+          "summary": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T11:33:05.000Z"
+        },
+        {
+          "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+          "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+          "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T10:52:20.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "‘Unreal’, ‘special’ Siyaya wows coaches",
-          "link": "https://www.sarugbymag.co.za/unreal-special-siyaya-wows-coaches/",
-          "summary": "JP Pietersen and John Dobson both marvelled at Zekhethelo Siyaya’s talent after another blistering Man of the Match performance for the Sharks. The post ‘Unreal’, ‘special’ Siyaya wows coaches appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660853-e1796499163355.jpg",
+          "title": "Blitzboks survive Fijian fightback to reach final",
+          "link": "https://www.sarugbymag.co.za/blitzboks-survive-fijian-fightback-to-reach-final/",
+          "summary": "Quewin Nortjé scored two tries as the Blitzboks edged Fiji on Sunday to reach a third consecutive Cape Town Sevens final. The post Blitzboks survive Fijian fightback to reach final appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Quewin-Nortje-6-December-2026-Ashley-Vlotman-Gallo-Images-e1796557614849.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T19:52:24.000Z"
+          "publishedAt": "2026-12-06T12:00:08.000Z"
         },
         {
-          "title": "Dobbo: Sharks deserved to win",
-          "link": "https://www.sarugbymag.co.za/dobbo-sharks-deserved-win/",
-          "summary": "Stormers coach John Dobson and captain Ruhan Nel hailed the Sharks' all-round performance and improvement after they claimed bragging rights in Saturday's derby. The post Dobbo: Sharks deserved to win appeared first on…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661214-e1796498246714.jpg",
+          "title": "LIVE: Cape Town Sevens",
+          "link": "https://www.sarugbymag.co.za/live-cape-town-sevens-8/",
+          "summary": "Follow the live action as the Blitzboks face Fiji in their Cup semi-final at the Cape Town Sevens. #HSBCSVNSCPT The post LIVE: Cape Town Sevens appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Blitzboks-Cape-Town-SVNS-LIVE-DAY-TWO.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T19:35:12.000Z"
+          "publishedAt": "2026-12-06T10:45:14.000Z"
         },
         {
-          "title": "Stormers’ wing crisis deepens",
-          "link": "https://www.sarugbymag.co.za/stormers-wing-crisis-deepens/",
-          "summary": "The Stormers suffered another injury setback out wide on Saturday, but director of rugby John Dobson is reluctant to rush Springbok star Cheslin Kolbe back into action. The post Stormers’ wing crisis deepens appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661242-e1796495990502.jpg",
+          "title": "Bulls aim to nail down Bok veterans",
+          "link": "https://www.sarugbymag.co.za/bulls-aim-nail-bok-veterans/",
+          "summary": "The Bulls are reportedly in negotiations with two double World Cup-winning stalwarts to extend their contracts. The post Bulls aim to nail down Bok veterans appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jeandre-Rudolph-Willie-le-Roux-31-October-2026-Anton-Geyser-Gallo-Images-e1796533546448.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T19:00:46.000Z"
+          "publishedAt": "2026-12-06T05:06:38.000Z"
         },
         {
-          "title": "Blitzboks surge into semis",
-          "link": "https://www.sarugbymag.co.za/blitzboks-surge-semis-2/",
-          "summary": "The Cape Town Sevens semi-final line-up was confirmed after the Blitzboks smashed Spain in their final pool match on Saturday night. The post Blitzboks surge into semis appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Grant-de-Jager-5-December-2026-Ashley-Vlotman-Gallo-Images-e1796497354877.jpg",
+          "title": "Patient Grobbies ready for next Bok chance",
+          "link": "https://www.sarugbymag.co.za/patient-grobbies-ready-for-next-bok-chance/",
+          "summary": "Bulls hooker Johan Grobbelaar says the disappointment of being left out of the Springboks' Nations Championship touring squad won't get him down. The post Patient Grobbies ready for next Bok chance appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/Johan-Grobbelaar-8-August-2026-Juan-Jose-Gasparini-Gallo-Images-e1786223549127.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-05T18:55:18.000Z"
+          "publishedAt": "2026-12-06T04:50:11.000Z"
         },
         {
-          "title": "Stormers player ratings: Springboks call-up lacks ‘killer-edge’ as set-piece ‘deprives’ Dobson’s men",
-          "link": "https://www.planetrugby.com/news/stormers-player-ratings-springboks-call-up-lacks-killer-edge-as-set-piece-deprives-dobsons-men",
-          "summary": "Following the Stormers' 38-24 defeat to the Sharks, here's how we rated John Dobson's side in the United Rugby Championship clash in Durban.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/05184643/Stormers-fly-half-Yaqeen-Ahmed-and-an-inset-of-Neethling-Fouche-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-05T18:53:37.000Z"
+          "title": "Norton makes call on future",
+          "link": "https://www.sarugbymag.co.za/norton-makes-call-future/",
+          "summary": "Stormers lock Riley Norton has reportedly decided whether to continue his career in Cape Town. The post Norton makes call on future appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Riley-Norton-24-October-2026-Cole-Cruickshank-Gallo-Images-e1796531472918.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-06T04:37:04.000Z"
         }
       ]
     },
@@ -144,6 +144,22 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Tongue ruled out of South Africa series with long-term toe injury",
+          "link": "https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS",
+          "summary": "Jack Leach called into Lions squad in potential change of heart from selectors ahead of three-Test series",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/422200/422272.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-06T10:27:16.000Z"
+        },
+        {
+          "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup",
+          "link": "https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS",
+          "summary": "Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/409700/409710.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-06T09:08:15.000Z"
+        },
         {
           "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
           "link": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/384100/384181.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-04T16:05:25.000Z"
-        },
-        {
-          "title": "Trott to take over as Bangladesh coach after South Africa tour",
-          "link": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-          "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/397200/397245.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-04T15:39:13.000Z"
-        },
-        {
-          "title": "Bangladesh bowl, South Africa make three changes in windy Gqeberha",
-          "link": "https://www.cricinfo.com/ci/content/story/1565634.html?ex_cid=OTC-RSS",
-          "summary": "South Africa have rotated in Mokoena, Nortje and Hermann while Bangladesh brought in Khaled",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/423200/423254.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-04T12:25:34.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-05T20:58:23.793Z",
+    "generatedAt": "2026-12-06T12:42:09.021Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 1h 18m"
     },
     "forecast": [
-      {
-        "date": "2026-12-05",
-        "day": "Sat",
-        "dayOfMonth": 5,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-06",
         "day": "Sun",
         "dayOfMonth": 6,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-07",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-08",
         "day": "Tue",
         "dayOfMonth": 8,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-09",
         "day": "Wed",
         "dayOfMonth": 9,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-10",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-12",
+        "day": "Sat",
+        "dayOfMonth": 12,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Tue 8, 09:00–12:00"
+        "etr": "Wed 9, 09:00–12:00"
       }
     ],
     "reliability": {
