@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-06T12:42:08.944Z",
-  "edition": "Updated 14:42 SAST — Sun, 06 Dec",
+  "generatedAt": "2026-12-06T20:59:17.256Z",
+  "edition": "Updated 22:59 SAST — Sun, 06 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "World Championship: Gukesh misses chances in game ten",
+          "link": "https://en.chessbase.com/post/world-championship-2026-live",
+          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-06T14:45:00.000Z"
+        },
         {
           "title": "Ask ChessBase on the Mac",
           "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-05T16:40:00.000Z"
-        },
-        {
-          "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
-          "link": "https://en.chessbase.com/post/world-championship-2026-9",
-          "summary": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black,…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-05T12:30:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+          "title": "How Myanmar was finally held accountable for genocide",
+          "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+          "summary": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T20:25:29.000Z"
+        },
+        {
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+          "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T20:24:16.000Z"
+        },
+        {
+          "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+          "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-06T19:50:15.000Z"
+        },
+        {
+          "title": "Runner hurt in Colombia crash improving, say team",
+          "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-06T12:17:02.000Z"
+          "publishedAt": "2026-12-06T19:42:03.000Z"
         },
         {
-          "title": "Chicago Med star Marlyne Barrett dies aged 48",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-          "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-06T12:09:52.000Z"
-        },
-        {
-          "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-          "summary": "New Yorkers demand justice after Chinese chef dies from subway attack",
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T11:50:04.000Z"
-        },
-        {
-          "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-          "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
-          "summary": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T11:33:05.000Z"
-        },
-        {
-          "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-          "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-          "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-06T10:52:20.000Z"
+          "publishedAt": "2026-12-06T19:37:35.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Blitzboks survive Fijian fightback to reach final",
-          "link": "https://www.sarugbymag.co.za/blitzboks-survive-fijian-fightback-to-reach-final/",
-          "summary": "Quewin Nortjé scored two tries as the Blitzboks edged Fiji on Sunday to reach a third consecutive Cape Town Sevens final. The post Blitzboks survive Fijian fightback to reach final appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Quewin-Nortje-6-December-2026-Ashley-Vlotman-Gallo-Images-e1796557614849.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-06T12:00:08.000Z"
+          "title": "Top 10 props in rugby: England star takes top spot while Springbok quartet follow",
+          "link": "https://www.planetrugby.com/news/top-10-props-in-rugby-union",
+          "summary": "Planet Rugby has selected its top 10 props in the world right now, and unsurprisingly the Springboks find four of their top men involved.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/08/11174557/rgwfse-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-06T16:43:16.000Z"
         },
         {
-          "title": "LIVE: Cape Town Sevens",
-          "link": "https://www.sarugbymag.co.za/live-cape-town-sevens-8/",
-          "summary": "Follow the live action as the Blitzboks face Fiji in their Cup semi-final at the Cape Town Sevens. #HSBCSVNSCPT The post LIVE: Cape Town Sevens appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Blitzboks-Cape-Town-SVNS-LIVE-DAY-TWO.jpg",
+          "title": "Bulls hit by injury ahead of France trip",
+          "link": "https://www.sarugbymag.co.za/bulls-hit-by-injury-ahead-of-france-trip/",
+          "summary": "The Bulls have been dealt a heavy blow ahead of their Investec Champions Cup pool match against Montpellier on Saturday. The post Bulls hit by injury ahead of France trip appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Cheswill-Jooste-17-October-2026-Anton-Geyser-Gallo-Images-e1796575084500.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-06T10:45:14.000Z"
+          "publishedAt": "2026-12-06T16:41:07.000Z"
         },
         {
-          "title": "Bulls aim to nail down Bok veterans",
-          "link": "https://www.sarugbymag.co.za/bulls-aim-nail-bok-veterans/",
-          "summary": "The Bulls are reportedly in negotiations with two double World Cup-winning stalwarts to extend their contracts. The post Bulls aim to nail down Bok veterans appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jeandre-Rudolph-Willie-le-Roux-31-October-2026-Anton-Geyser-Gallo-Images-e1796533546448.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-06T05:06:38.000Z"
+          "title": "Top 10 locks in rugby: Springboks enforcer leads young prospect while Lions captain ahead of pack",
+          "link": "https://www.planetrugby.com/news/best-locks-in-rugby-union",
+          "summary": "Planet Rugby has selected its top 10 locks in the world right now, and one man stands clear at the summit.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/08/13123109/nhbgfsvd-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-06T16:40:42.000Z"
         },
         {
-          "title": "Patient Grobbies ready for next Bok chance",
-          "link": "https://www.sarugbymag.co.za/patient-grobbies-ready-for-next-bok-chance/",
-          "summary": "Bulls hooker Johan Grobbelaar says the disappointment of being left out of the Springboks' Nations Championship touring squad won't get him down. The post Patient Grobbies ready for next Bok chance appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/Johan-Grobbelaar-8-August-2026-Juan-Jose-Gasparini-Gallo-Images-e1786223549127.jpg",
+          "title": "Snyman: This one stings a little",
+          "link": "https://www.sarugbymag.co.za/snyman-this-one-stings-a-little/",
+          "summary": "Coach Philip Snyman and captain Impi Visser say the Blitzboks only have themselves to blame for their 24-17 defeat to Argentina in Sunday's Cape Town Sevens final. The post Snyman: This one stings a little appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Argentina-celebrate-Blitzboks-6-December-2026-Ashley-Vlotman-Gallo-Images-e1796584173480.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-06T04:50:11.000Z"
+          "publishedAt": "2026-12-06T16:35:38.000Z"
         },
         {
-          "title": "Norton makes call on future",
-          "link": "https://www.sarugbymag.co.za/norton-makes-call-future/",
-          "summary": "Stormers lock Riley Norton has reportedly decided whether to continue his career in Cape Town. The post Norton makes call on future appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Riley-Norton-24-October-2026-Cole-Cruickshank-Gallo-Images-e1796531472918.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-06T04:37:04.000Z"
+          "title": "Top 10 full-backs in rugby: Thomas Ramos regains top spot following terrific return this Autumn",
+          "link": "https://www.planetrugby.com/news/best-full-backs-in-rugby-union",
+          "summary": "Planet Rugby have named the top 10 full-backs in the world right now, and it’s a Springbok who controls the airwaves.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/09/01163912/BGRSVFEAD-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-06T16:15:36.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Deflated Bangladesh desperate to get on the board",
+          "link": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+          "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-06T16:29:48.000Z"
+        },
         {
           "title": "Tongue ruled out of South Africa series with long-term toe injury",
           "link": "https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/418300/418303.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-04T18:03:35.000Z"
-        },
-        {
-          "title": "Women's Test between South Africa and India in Gqeberha to have DRS",
-          "link": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
-          "summary": "This is the first time a women's Test in South Africa will have DRS",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/384100/384181.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-04T16:05:25.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-06T12:42:09.021Z",
+    "generatedAt": "2026-12-06T20:59:17.328Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 1h 18m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
