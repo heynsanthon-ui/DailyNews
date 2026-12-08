@@ -1,26 +1,34 @@
 {
-  "generatedAt": "2026-12-08T04:41:11.645Z",
-  "edition": "Morning Edition — Tue, 08 Dec",
+  "generatedAt": "2026-12-08T19:09:29.210Z",
+  "edition": "Updated 21:09 SAST — Tue, 08 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "Daniel King analyses game 11 from the match in Geneva",
+          "title": "World Championship: Sindarov wins, now a draw away from overall victory",
+          "link": "https://en.chessbase.com/post/world-championship-2026-live",
+          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-08T14:45:00.000Z"
+        },
+        {
+          "title": "World Championship Game 11: Gukesh breaks through with black",
+          "link": "https://en.chessbase.com/post/world-championship-2026-11",
+          "summary": "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-08T09:20:00.000Z"
+        },
+        {
+          "title": "Daniel King analyses Gukesh's first victory in Geneva",
           "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
           "summary": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-08T03:40:30.000Z"
-        },
-        {
-          "title": "World Championship: Gukesh wins with black, cuts deficit to one point with three games to go",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-07T14:45:00.000Z"
         },
         {
           "title": "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-07T00:57:56.000Z"
-        },
-        {
-          "title": "Ask ChessBase on the Mac",
-          "link": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-          "summary": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-06T08:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "New York subway teens face murder over Chinese immigrant death",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-          "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T04:08:12.000Z"
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+          "source": "BBC News",
+          "publishedAt": "2026-12-08T18:58:15.000Z"
         },
         {
-          "title": "Brazilian scientists discover world’s largest tropical marine forest",
-          "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-          "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+          "title": "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
+          "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+          "summary": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T04:00:16.000Z"
+          "publishedAt": "2026-12-08T18:41:49.000Z"
         },
         {
-          "title": "UK to enforce under-16 social media ban from May 2027",
-          "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-          "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T03:26:32.000Z"
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-08T18:23:44.000Z"
         },
         {
-          "title": "India’s Modi mocked over staged ‘act of devotion’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
-          "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
+          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+          "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T02:51:36.000Z"
+          "publishedAt": "2026-12-08T18:21:33.000Z"
         },
         {
-          "title": "Australian police arrest citizen accused of spying for China",
-          "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-          "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+          "title": "US government accuses executive of diverting Nvidia AI chips to China",
+          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+          "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T02:29:42.000Z"
+          "publishedAt": "2026-12-08T18:20:45.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Dupont heading to Lions’ den",
-          "link": "https://www.sarugbymag.co.za/dupont-heading-to-lions-den/",
-          "summary": "Toulouse are bringing their big guns for Saturday's Investec Champions Cup clash against the Lions at Ellis Park. The post Dupont heading to Lions’ den appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/02/Antoine-Dupont-19-Feb-2026-Ian-MacNicol-Getty-Images-e1771476642550.jpg",
+          "title": "Krappie to resume Dupont battle",
+          "link": "https://www.sarugbymag.co.za/krappie-resume-dupont-battle/",
+          "summary": "Springbok scrumhalf Morné van den Berg is available for selection for the Lions' Investec Champions Cup clash against Toulouse at Ellis Park on Saturday. The post Krappie to resume Dupont battle appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Morne-van-den-Berg-Antoine-Dupont-Manuel-Blondeau-Ben-Brady-INPHO-e1796753499409.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T04:35:53.000Z"
+          "publishedAt": "2026-12-08T18:18:05.000Z"
         },
         {
-          "title": "Familiar foes await Stormers in France",
-          "link": "https://www.sarugbymag.co.za/familiar-foes-await-stormers-france/",
-          "summary": "Sunday's round-two Investec Champions Cup duel between the Stormers and Bordeaux Bègles at the Stade Chaban-Delmas will reunite the visitors with two former players. The post Familiar foes await Stormers in France…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Dan-du-Plessis-Bordeaux-@dandup12-Instagram-e1796629820417.jpg",
+          "title": "Mapimpi had doubts about his return",
+          "link": "https://www.sarugbymag.co.za/mapimpi-doubts-return/",
+          "summary": "With his injury issues behind him and unfazed by a Springbok recall, veteran winger Makazole Mapimpi can't wait to run out for the Sharks against the Scarlets on Saturday. The post Mapimpi had doubts about his return…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2614431-e1796738798911.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T04:30:51.000Z"
+          "publishedAt": "2026-12-08T14:12:04.000Z"
         },
         {
-          "title": "Stormers coach: Everyone knows Bordeaux",
-          "link": "https://www.sarugbymag.co.za/stormers-coach-everyone-knows-bordeaux/",
-          "summary": "Rito Hlungwani says the threat of the Investec Champions Cup title-holders needs no introduction ahead of Sunday's tie, yet Stormers lock JD Schickerling draws on past success in France. The post Stormers coach:…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/05/Maxime-Lucu-Bordeaux-23-May-2026-David-Rogers-Getty-Images-e1779558785463.jpg",
+          "title": "Sharks to test squad depth",
+          "link": "https://www.sarugbymag.co.za/sharks-test-squad-depth/",
+          "summary": "Saturday's EPCR Challenge Cup match against the Scarlets at Kings Park gives the Sharks' fringe players another chance to impress, according to attack coach Scott Mathie. The post Sharks to test squad depth appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/Sharks-celebrate-Lyon-e1792331339592.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T04:00:53.000Z"
+          "publishedAt": "2026-12-08T14:03:58.000Z"
         },
         {
-          "title": "Beat the Monday-morning rugby hangover",
-          "link": "https://www.sarugbymag.co.za/beat-monday-morning-rugby-hangover/",
-          "summary": "Saturday's 80 minutes can bill you until Tuesday. Here's how to refuel, sleep and move so you're back at training sharp, plus the signs that mean it's more than just a sore body. The post Beat the Monday-morning rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/beat-the-monday-morning-rugby-hangover-with-this-72-hour-recovery-plan.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T03:30:09.000Z"
-        },
-        {
-          "title": "Top 10 number eights in rugby: Ben Earl leads as Springboks and All Blacks stars drop down",
-          "link": "https://www.planetrugby.com/news/best-number-eights-in-rugby-union",
-          "summary": "Here are the 10 best number eights in the world right now.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/08/13153829/htgsfer-120x120.jpg",
+          "title": "Jacques Nienaber: Why the Springboks are still in a ‘good place’ and meeting with Rassie",
+          "link": "https://www.planetrugby.com/news/jacques-nienaber-why-the-springboks-are-still-in-a-good-place-and-meeting-with-rassie",
+          "summary": "Jacques Nienaber believes the Springboks are \"still in a good place\" despite three straight defeats.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/08134155/Springboks-Sacha-Feinberg-Mngomezulu-and-Cam-Hanekom-with-an-inset-of-Jacques-Nienaber-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-07T15:46:09.000Z"
+          "publishedAt": "2026-12-08T13:48:17.000Z"
+        },
+        {
+          "title": "Mathie: Sharks won’t curb Siyaya’s magic",
+          "link": "https://www.sarugbymag.co.za/mathie-sharks-wont-curb-siyayas-magic/",
+          "summary": "Sharks attack guru Scott Mathie says he has taken a \"cautious\" approach to coaching teen sensation Zekhethelo Siyaya. The post Mathie: Sharks won’t curb Siyaya’s magic appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660884-e1796486868861.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-08T13:32:10.000Z"
         }
       ]
     },
@@ -145,44 +145,44 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Jansen's IPL retirement puts spotlight on current league model",
-          "link": "https://www.cricinfo.com/ci/content/story/1566013.html?ex_cid=OTC-RSS",
-          "summary": "Paid handsomely in SA20, Jansen is now less reliant on IPL, whose contract system doesn't allow bargaining on a year-on-year basis",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/401200/401233.png",
+          "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
+          "link": "https://www.cricinfo.com/ci/content/story/1566112.html?ex_cid=OTC-RSS",
+          "summary": "Stephen Fleming urges Test candidates to \"put their hand up\" at start of South Africa tour",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/423700/423709.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T03:45:42.000Z"
+          "publishedAt": "2026-12-08T18:20:34.000Z"
+        },
+        {
+          "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
+          "link": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
+          "summary": "Laura Wolvaardt believes Test cricket brings out her natural batting instincts as she prepares to lead an inexperienced side against India",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/383900/383970.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-08T15:58:04.000Z"
+        },
+        {
+          "title": "India's red-ball experience meets South Africa's homecoming ambition",
+          "link": "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
+          "summary": "Hosts will be looking to turn their Test fortunes around at St George's Park, which will be hosting a women's Test after 66 years",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426198.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-08T15:53:16.000Z"
         },
         {
           "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
           "link": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
           "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426168.jpg",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426172.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T19:59:39.000Z"
+          "publishedAt": "2026-12-08T14:46:22.000Z"
         },
         {
-          "title": "Bangladesh opt to bat and hand Ripon Mondol debut",
-          "link": "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
-          "summary": "The visitors made four changes, also bringing in Mohammad Naim, Jaker Ali and Taskin Ahmed",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426103.jpg",
+          "title": "Mandhana: Playing the longer format helps getting a lot of things right",
+          "link": "https://www.cricinfo.com/ci/content/story/1566068.html?ex_cid=OTC-RSS",
+          "summary": "Smriti Mandhana backs India's \"experienced side\" ahead of the one-off Test against South Africa which begins on Wednesday",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426190.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T11:31:25.000Z"
-        },
-        {
-          "title": "Ben Mayes 175 from 158 seals series for England Lions",
-          "link": "https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS",
-          "summary": "Target of 320 chased from final ball as visitors secure 2-1 win over South Africa A",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426160.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T10:46:53.000Z"
-        },
-        {
-          "title": "Trott to take over as Bangladesh coach after South Africa tour",
-          "link": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-          "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/397200/397245.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T10:05:43.000Z"
+          "publishedAt": "2026-12-08T14:30:51.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-08T04:41:11.709Z",
+    "generatedAt": "2026-12-08T19:09:29.252Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 9h 19m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
