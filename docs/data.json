@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-07T14:20:08.455Z",
-  "edition": "Updated 16:20 SAST — Mon, 07 Dec",
+  "generatedAt": "2026-12-08T04:41:11.645Z",
+  "edition": "Morning Edition — Tue, 08 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship: Sindarov v. Gukesh - Game 11 Live!",
+          "title": "Daniel King analyses game 11 from the match in Geneva",
+          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
+          "summary": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-08T03:40:30.000Z"
+        },
+        {
+          "title": "World Championship: Gukesh wins with black, cuts deficit to one point with three games to go",
           "link": "https://en.chessbase.com/post/world-championship-2026-live",
           "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
           "image": null,
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-06T08:00:00.000Z"
-        },
-        {
-          "title": "Abdusattorov and Svane clinch titles at London Chess Classic",
-          "link": "https://en.chessbase.com/post/london-chess-classic-2026-9",
-          "summary": "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-06T03:35:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "The Scarcer, The Better",
-          "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/7/the-scarcer-the-better?traffic_source=rss",
-          "summary": "Water scarcity is a pressing global crisis, threatening human survival, economic development and the environment.",
+          "title": "New York subway teens face murder over Chinese immigrant death",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+          "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-07T13:57:40.000Z"
+          "publishedAt": "2026-12-08T04:08:12.000Z"
         },
         {
-          "title": "China flaunts military hardware in biggest air show",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
-          "summary": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
+          "title": "Brazilian scientists discover world’s largest tropical marine forest",
+          "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+          "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-07T13:35:56.000Z"
+          "publishedAt": "2026-12-08T04:00:16.000Z"
         },
         {
-          "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
-          "link": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
-          "summary": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat.",
+          "title": "UK to enforce under-16 social media ban from May 2027",
+          "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+          "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-07T13:33:19.000Z"
+          "publishedAt": "2026-12-08T03:26:32.000Z"
         },
         {
-          "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-          "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
-          "summary": "Of Iran's nearly 88 million people, approximately 3.5 million are university students.",
+          "title": "India’s Modi mocked over staged ‘act of devotion’",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+          "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-07T13:29:16.000Z"
+          "publishedAt": "2026-12-08T02:51:36.000Z"
         },
         {
-          "title": "Eight-year-old boy seen ‘surfing’ on train sparks concern in Egypt",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eight-year-old-boy-seen-surfing-on-train-sparks-concern-in-egypt?traffic_source=rss",
-          "summary": "An eight-year-old child was filmed running along the roof of a moving train in Alexandria, Egypt.",
+          "title": "Australian police arrest citizen accused of spying for China",
+          "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+          "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-07T13:22:47.000Z"
+          "publishedAt": "2026-12-08T02:29:42.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Top 10 flankers in rugby: France’s treble winner tops chart from Springboks machine",
-          "link": "https://www.planetrugby.com/news/best-flankers-in-rugby-union",
-          "summary": "Here are the 10 best flankers in the world right now.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/08/07141143/France-flanker-Francois-Cros-and-Pieter-Steph-du-Toit-for-Springboks-Alamy-120x120.jpg",
+          "title": "Dupont heading to Lions’ den",
+          "link": "https://www.sarugbymag.co.za/dupont-heading-to-lions-den/",
+          "summary": "Toulouse are bringing their big guns for Saturday's Investec Champions Cup clash against the Lions at Ellis Park. The post Dupont heading to Lions’ den appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/02/Antoine-Dupont-19-Feb-2026-Ian-MacNicol-Getty-Images-e1771476642550.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-08T04:35:53.000Z"
+        },
+        {
+          "title": "Familiar foes await Stormers in France",
+          "link": "https://www.sarugbymag.co.za/familiar-foes-await-stormers-france/",
+          "summary": "Sunday's round-two Investec Champions Cup duel between the Stormers and Bordeaux Bègles at the Stade Chaban-Delmas will reunite the visitors with two former players. The post Familiar foes await Stormers in France…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Dan-du-Plessis-Bordeaux-@dandup12-Instagram-e1796629820417.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-08T04:30:51.000Z"
+        },
+        {
+          "title": "Stormers coach: Everyone knows Bordeaux",
+          "link": "https://www.sarugbymag.co.za/stormers-coach-everyone-knows-bordeaux/",
+          "summary": "Rito Hlungwani says the threat of the Investec Champions Cup title-holders needs no introduction ahead of Sunday's tie, yet Stormers lock JD Schickerling draws on past success in France. The post Stormers coach:…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/05/Maxime-Lucu-Bordeaux-23-May-2026-David-Rogers-Getty-Images-e1779558785463.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-08T04:00:53.000Z"
+        },
+        {
+          "title": "Beat the Monday-morning rugby hangover",
+          "link": "https://www.sarugbymag.co.za/beat-monday-morning-rugby-hangover/",
+          "summary": "Saturday's 80 minutes can bill you until Tuesday. Here's how to refuel, sleep and move so you're back at training sharp, plus the signs that mean it's more than just a sore body. The post Beat the Monday-morning rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/beat-the-monday-morning-rugby-hangover-with-this-72-hour-recovery-plan.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-08T03:30:09.000Z"
+        },
+        {
+          "title": "Top 10 number eights in rugby: Ben Earl leads as Springboks and All Blacks stars drop down",
+          "link": "https://www.planetrugby.com/news/best-number-eights-in-rugby-union",
+          "summary": "Here are the 10 best number eights in the world right now.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/08/13153829/htgsfer-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-07T14:12:19.000Z"
-        },
-        {
-          "title": "Bok lock edges closer to comeback",
-          "link": "https://www.sarugbymag.co.za/bok-lock-edges-closer-comeback/",
-          "summary": "Leinster have provided a positive update on RG Snyman's recovery from a serious knee injury. The post Bok lock edges closer to comeback appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/RG-Snyman-7-Dec-2026-Leinster-Rugby-e1796652462727.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-07T14:10:36.000Z"
-        },
-        {
-          "title": "Bulls get Springboks boost for Champions Cup resumption: Still no Pollard, Hanekom, Steenekamp",
-          "link": "https://www.planetrugby.com/news/bulls-get-springboks-boost-for-champions-cup-resumption-still-no-pollard-hanekom-steenekamp",
-          "summary": "The Bulls are without three key Springboks players for the second round of the Investec Champions Cup.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/07125546/Bulls-forward-Cameron-Hanekom-and-an-inset-of-Luan-Giliomee-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-07T13:12:59.000Z"
-        },
-        {
-          "title": "Boks part of Stormers’ home and away plan",
-          "link": "https://www.sarugbymag.co.za/boks-part-stormers-home-away-plan/",
-          "summary": "Stormers assistant coach Rito Hlungwani has confirmed the Springboks have returned to full training and will be considered for this week's Investec Champions Cup trip to France. The post Boks part of Stormers’ home and…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2642616-e1796643306266.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-07T12:16:26.000Z"
-        },
-        {
-          "title": "Papier back for Bulls but no Pollard",
-          "link": "https://www.sarugbymag.co.za/papier-back-for-bulls-pollard-still-sidelined/",
-          "summary": "The Bulls will take a squad laced with Springbok experience to France for Saturday's Investec Champions Cup pool match against Montpellier. The post Papier back for Bulls but no Pollard appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/Embrose-Papier-17-October-2026-Alche-Greeff-Gallo-Images-e1792671370640.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-07T12:15:12.000Z"
+          "publishedAt": "2026-12-07T15:46:09.000Z"
         }
       ]
     },
@@ -144,6 +144,22 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Jansen's IPL retirement puts spotlight on current league model",
+          "link": "https://www.cricinfo.com/ci/content/story/1566013.html?ex_cid=OTC-RSS",
+          "summary": "Paid handsomely in SA20, Jansen is now less reliant on IPL, whose contract system doesn't allow bargaining on a year-on-year basis",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/401200/401233.png",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-08T03:45:42.000Z"
+        },
+        {
+          "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+          "link": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
+          "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426168.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-07T19:59:39.000Z"
+        },
         {
           "title": "Bangladesh opt to bat and hand Ripon Mondol debut",
           "link": "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/397200/397245.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-07T10:05:43.000Z"
-        },
-        {
-          "title": "Rawat included for ODIs in South Africa after Vaishnavi fractures hand",
-          "link": "https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS",
-          "summary": "Left-arm spinner Vaishnavi Sharma fractured a bone in her right hand during the first T20 between India A and England A in Pune",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/418700/418747.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T04:46:55.000Z"
-        },
-        {
-          "title": "Deflated Bangladesh desperate to get on the board",
-          "link": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
-          "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426000/426098.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-07T03:08:26.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-07T14:20:08.514Z",
+    "generatedAt": "2026-12-08T04:41:11.709Z",
     "status": {
-      "level": "active",
-      "label": "🔴 Planned Maintenance In Progress"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 9h 19m"
     },
     "forecast": [
-      {
-        "date": "2026-12-07",
-        "day": "Mon",
-        "dayOfMonth": 7,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-08",
         "day": "Tue",
         "dayOfMonth": 8,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-09",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-10",
         "day": "Thu",
         "dayOfMonth": 10,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-11",
         "day": "Fri",
         "dayOfMonth": 11,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-12",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-14",
+        "day": "Mon",
+        "dayOfMonth": 14,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Thu 10, 09:00–12:00"
+        "etr": "Fri 11, 09:00–12:00"
       }
     ],
     "reliability": {
