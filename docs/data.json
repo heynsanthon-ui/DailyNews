@@ -1,18 +1,34 @@
 {
-  "generatedAt": "2026-12-08T19:09:29.210Z",
-  "edition": "Updated 21:09 SAST — Tue, 08 Dec",
+  "generatedAt": "2026-12-09T17:27:00.214Z",
+  "edition": "Updated 19:27 SAST — Wed, 09 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Championship: Sindarov wins, now a draw away from overall victory",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old,…",
+          "title": "Train systematically, learn from the chess elite",
+          "link": "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
+          "summary": "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-08T14:45:00.000Z"
+          "publishedAt": "2026-12-09T16:45:00.000Z"
+        },
+        {
+          "title": "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown",
+          "link": "https://en.chessbase.com/post/world-championship-2026-12",
+          "summary": "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-09T06:25:00.000Z"
+        },
+        {
+          "title": "Daniel King analyses Sindarov's crucial victory in game 12",
+          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
+          "summary": "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-08T22:32:40.000Z"
         },
         {
           "title": "World Championship Game 11: Gukesh breaks through with black",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-08T03:40:30.000Z"
-        },
-        {
-          "title": "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm",
-          "link": "https://en.chessbase.com/post/world-championship-2026-10",
-          "summary": "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-07T06:20:00.000Z"
-        },
-        {
-          "title": "Daniel King analyses game 10 from the match in Geneva",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
-          "summary": "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-07T00:57:56.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+          "title": "The 1980s in the Arab World: Politics, Economy and Society",
+          "link": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+          "summary": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-09T17:00:00.000Z"
+        },
+        {
+          "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+          "summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-09T16:59:56.000Z"
+        },
+        {
+          "title": "UN rights chief renews call for tighter AI regulation",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+          "summary": "The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-09T16:59:44.000Z"
+        },
+        {
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/168a/live/928d9950-f3f0-11f1-8195-9b194497d3ab.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-08T18:58:15.000Z"
+          "publishedAt": "2026-12-09T16:55:04.000Z"
         },
         {
-          "title": "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
-          "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-          "summary": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
+          "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+          "link": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+          "summary": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T18:41:49.000Z"
-        },
-        {
-          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-          "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-08T18:23:44.000Z"
-        },
-        {
-          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
-          "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T18:21:33.000Z"
-        },
-        {
-          "title": "US government accuses executive of diverting Nvidia AI chips to China",
-          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
-          "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-08T18:20:45.000Z"
+          "publishedAt": "2026-12-09T16:30:45.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Krappie to resume Dupont battle",
-          "link": "https://www.sarugbymag.co.za/krappie-resume-dupont-battle/",
-          "summary": "Springbok scrumhalf Morné van den Berg is available for selection for the Lions' Investec Champions Cup clash against Toulouse at Ellis Park on Saturday. The post Krappie to resume Dupont battle appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Morne-van-den-Berg-Antoine-Dupont-Manuel-Blondeau-Ben-Brady-INPHO-e1796753499409.jpg",
+          "title": "Rudolph: We want to redeem ourselves",
+          "link": "https://www.sarugbymag.co.za/rudolph-we-want-to-redeem-ourselves/",
+          "summary": "Jeandré Rudolph says the Bulls are determined to bounce back against Montpellier in round two of the Investec Champions Cup on Saturday. The post Rudolph: We want to redeem ourselves appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jeandre-Rudolph-5-December-2026-Alche-Greeff-Gallo-Images-e1796831297613.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T18:18:05.000Z"
+          "publishedAt": "2026-12-09T15:59:51.000Z"
         },
         {
-          "title": "Mapimpi had doubts about his return",
-          "link": "https://www.sarugbymag.co.za/mapimpi-doubts-return/",
-          "summary": "With his injury issues behind him and unfazed by a Springbok recall, veteran winger Makazole Mapimpi can't wait to run out for the Sharks against the Scarlets on Saturday. The post Mapimpi had doubts about his return…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2614431-e1796738798911.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T14:12:04.000Z"
-        },
-        {
-          "title": "Sharks to test squad depth",
-          "link": "https://www.sarugbymag.co.za/sharks-test-squad-depth/",
-          "summary": "Saturday's EPCR Challenge Cup match against the Scarlets at Kings Park gives the Sharks' fringe players another chance to impress, according to attack coach Scott Mathie. The post Sharks to test squad depth appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/Sharks-celebrate-Lyon-e1792331339592.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T14:03:58.000Z"
-        },
-        {
-          "title": "Jacques Nienaber: Why the Springboks are still in a ‘good place’ and meeting with Rassie",
-          "link": "https://www.planetrugby.com/news/jacques-nienaber-why-the-springboks-are-still-in-a-good-place-and-meeting-with-rassie",
-          "summary": "Jacques Nienaber believes the Springboks are \"still in a good place\" despite three straight defeats.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/08134155/Springboks-Sacha-Feinberg-Mngomezulu-and-Cam-Hanekom-with-an-inset-of-Jacques-Nienaber-1-120x120.jpg",
+          "title": "Rugby Transfers: Springbok pair open Bulls talks as Bordeaux-Bègles land Test ace from Top 14 rivals",
+          "link": "https://www.planetrugby.com/news/rugby-transfers-springbok-pair-open-bulls-talks-as-bordeaux-begles-land-test-ace-from-top-14-rivals",
+          "summary": "Check out the latest round-up of rugby transfers from across the globe.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/09142606/Rugby-Transfers-09-12-2026-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-08T13:48:17.000Z"
+          "publishedAt": "2026-12-09T14:40:25.000Z"
         },
         {
-          "title": "Mathie: Sharks won’t curb Siyaya’s magic",
-          "link": "https://www.sarugbymag.co.za/mathie-sharks-wont-curb-siyayas-magic/",
-          "summary": "Sharks attack guru Scott Mathie says he has taken a \"cautious\" approach to coaching teen sensation Zekhethelo Siyaya. The post Mathie: Sharks won’t curb Siyaya’s magic appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660884-e1796486868861.jpg",
+          "title": "Springboks’ rising star makes call on long-term Stormers future",
+          "link": "https://www.planetrugby.com/news/springboks-rising-star-makes-call-on-long-term-stormers-future",
+          "summary": "The Stormers have announced that highly rated utility forward Riley Norton has signed a new deal which keeps him at the Cape Town-based outfit until at least 2030.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/09130135/John-Dobson-and-Riley-Norton-image-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-09T13:47:02.000Z"
+        },
+        {
+          "title": "Roche: Stormers can beat Bordeaux",
+          "link": "https://www.sarugbymag.co.za/johnny-backs-stormers-to-beat-bordeaux/",
+          "summary": "Johnny Roche believes the Stormers have enough firepower and depth to rock Investec Champions Cup title holders Bordeaux Bègles on their own turf. The post Roche: Stormers can beat Bordeaux appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/TM9_7824-e1792251428100.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-08T13:32:10.000Z"
+          "publishedAt": "2026-12-09T13:40:28.000Z"
+        },
+        {
+          "title": "Japanese club signs Springboks forward to fill Pieter-Steph du Toit’s void",
+          "link": "https://www.planetrugby.com/news/japanese-club-signs-springboks-forward-to-fill-pieter-steph-du-toits-void",
+          "summary": "Toyota Verblitz have announced the signing of a one-cap Springboks forward.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/09125516/Pieter-Steph-du-Toit-and-an-inset-of-Nicolaas-Janse-van-Rensburg-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-09T13:04:19.000Z"
         }
       ]
     },
@@ -145,1537 +145,68 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
-          "link": "https://www.cricinfo.com/ci/content/story/1566112.html?ex_cid=OTC-RSS",
-          "summary": "Stephen Fleming urges Test candidates to \"put their hand up\" at start of South Africa tour",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/423700/423709.jpg",
+          "title": "Bangladesh desperate to break duck as gruelling tour moves to T20 leg",
+          "link": "https://www.cricinfo.com/ci/content/story/1566259.html?ex_cid=OTC-RSS",
+          "summary": "South Africa have a 9-0 record against Bangladesh, and there's little evidence that the visitors can finally get on the board",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426176.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T18:20:34.000Z"
+          "publishedAt": "2026-12-09T16:36:27.000Z"
         },
         {
-          "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
-          "link": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
-          "summary": "Laura Wolvaardt believes Test cricket brings out her natural batting instincts as she prepares to lead an inexperienced side against India",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/383900/383970.jpg",
+          "title": "Atkinson reclaims new-ball role ahead of Johannesburg Test",
+          "link": "https://www.cricinfo.com/ci/content/story/1566268.html?ex_cid=OTC-RSS",
+          "summary": "Surrey quick enjoyed leading attack with four wickets on opening tour of Durban warm-up",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426200/426265.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T15:58:04.000Z"
+          "publishedAt": "2026-12-09T16:17:49.000Z"
         },
         {
-          "title": "India's red-ball experience meets South Africa's homecoming ambition",
-          "link": "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
-          "summary": "Hosts will be looking to turn their Test fortunes around at St George's Park, which will be hosting a women's Test after 66 years",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426198.jpg",
+          "title": "Satghare, Rana skittle South Africa for 276",
+          "link": "https://www.cricinfo.com/ci/content/story/1566267.html?ex_cid=OTC-RSS",
+          "summary": "South Africa lost late wickets, going from 197 for 4 to 276 all out at the end of the day",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426200/426280.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T15:53:16.000Z"
+          "publishedAt": "2026-12-09T15:57:53.000Z"
         },
         {
-          "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
-          "link": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
-          "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426172.jpg",
+          "title": "Derbyshire bring in Connor Esterhuizen for 2027 season",
+          "link": "https://www.cricinfo.com/ci/content/story/1566232.html?ex_cid=OTC-RSS",
+          "summary": "South Africa wicketkeeper-batter will be available across formats",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/422400/422402.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T14:46:22.000Z"
+          "publishedAt": "2026-12-09T12:23:16.000Z"
         },
         {
-          "title": "Mandhana: Playing the longer format helps getting a lot of things right",
-          "link": "https://www.cricinfo.com/ci/content/story/1566068.html?ex_cid=OTC-RSS",
-          "summary": "Smriti Mandhana backs India's \"experienced side\" ahead of the one-off Test against South Africa which begins on Wednesday",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426100/426190.jpg",
+          "title": "South Africa field six debutants, ask India to bowl in Gqeberha",
+          "link": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
+          "summary": "India left Pratika Rawal out, and named both Yastika Bhatia and Richa Ghosh in the playing XI, with the former listed as wicketkeeper",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426200/426255.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-08T14:30:51.000Z"
+          "publishedAt": "2026-12-09T09:34:41.000Z"
         }
       ]
     }
   ],
-  "performance": [
-    {
-      "id": "open",
-      "label": "Open",
-      "seedRank": 77,
-      "seedRatingAvg": 2323,
-      "currentRank": null,
-      "matchPoints": null,
-      "roster": [
-        {
-          "board": 1,
-          "name": "Karsten, Jan",
-          "title": "IM",
-          "rating": 2386,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 2387,
-          "ratingChange": 1.2
-        },
-        {
-          "board": 2,
-          "name": "Levitan, Caleb Levi",
-          "title": "IM",
-          "rating": 2316,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 9,
-          "performanceRating": 2350,
-          "ratingChange": 11.8
-        },
-        {
-          "board": 3,
-          "name": "Mhango, Banele",
-          "title": "FM",
-          "rating": 2354,
-          "games": 4,
-          "points": 0,
-          "avgOpponentRating": 9,
-          "performanceRating": 2299,
-          "ratingChange": -10
-        },
-        {
-          "board": 4,
-          "name": "Mnyasta, Charlton",
-          "title": null,
-          "rating": 2236,
-          "games": 6,
-          "points": 1,
-          "avgOpponentRating": 10,
-          "performanceRating": 2363,
-          "ratingChange": 37.2
-        },
-        {
-          "board": 5,
-          "name": "Dinham, James",
-          "title": null,
-          "rating": 2124,
-          "games": 3,
-          "points": null,
-          "avgOpponentRating": 6,
-          "performanceRating": 1986,
-          "ratingChange": -14.4
-        }
-      ]
-    },
-    {
-      "id": "women",
-      "label": "Women",
-      "seedRank": 86,
-      "seedRatingAvg": 1895,
-      "currentRank": null,
-      "matchPoints": null,
-      "roster": [
-        {
-          "board": 1,
-          "name": "Badenhorst, Chloe",
-          "title": "WFM",
-          "rating": 1997,
-          "games": 5,
-          "points": null,
-          "avgOpponentRating": 11,
-          "performanceRating": 2006,
-          "ratingChange": 5.6
-        },
-        {
-          "board": 2,
-          "name": "Laubscher, Anzel",
-          "title": "WIM",
-          "rating": 1817,
-          "games": 4,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 1781,
-          "ratingChange": -11.8
-        },
-        {
-          "board": 3,
-          "name": "Nel, Hayley",
-          "title": "WCM",
-          "rating": 1864,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 11,
-          "performanceRating": 1811,
-          "ratingChange": -12.8
-        },
-        {
-          "board": 4,
-          "name": "Klaasen, Robyn Julian",
-          "title": null,
-          "rating": 1839,
-          "games": 1,
-          "points": null,
-          "avgOpponentRating": 2,
-          "performanceRating": 1784,
-          "ratingChange": -2.4
-        },
-        {
-          "board": 5,
-          "name": "Masango, Sizakele",
-          "title": null,
-          "rating": 1880,
-          "games": 6,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 1936,
-          "ratingChange": 17.8
-        }
-      ]
-    }
-  ],
-  "olympiad": [
-    {
-      "id": "open",
-      "label": "South Africa — Open",
-      "rounds": [
-        {
-          "round": 11,
-          "date": "2026/09/27",
-          "opponent": "North Macedonia (MKD)",
-          "opponentFed": "MKD",
-          "saScore": "1",
-          "opponentScore": "3",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Risteski, Emil",
-              "opponentTitle": "IM",
-              "opponentRating": 2426,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Zlatkov, Anton",
-              "opponentTitle": "FM",
-              "opponentRating": 2422,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Pancevski, Filip",
-              "opponentTitle": "IM",
-              "opponentRating": 2422,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Nikolovski, Nikola",
-              "opponentTitle": "IM",
-              "opponentRating": 2393,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 10,
-          "date": "2026/09/26",
-          "opponent": "Pakistan (PAK)",
-          "opponentFed": "PAK",
-          "saScore": "3",
-          "opponentScore": "1",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Amer, Karim",
-              "opponentTitle": "FM",
-              "opponentRating": 2147,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Mafaaz, Khalid",
-              "opponentTitle": "CM",
-              "opponentRating": 2057,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Zaman, Sohail",
-              "opponentTitle": null,
-              "opponentRating": 1935,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Zorez, Shabkhez",
-              "opponentTitle": null,
-              "opponentRating": 1933,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 9,
-          "date": "2026/09/25",
-          "opponent": "Cuba (CUB)",
-          "opponentFed": "CUB",
-          "saScore": "2",
-          "opponentScore": "2",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Elias Reyes, Jorge Roberto",
-              "opponentTitle": "GM",
-              "opponentRating": 2505,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Martinez Duany, Lelys Stanley",
-              "opponentTitle": "GM",
-              "opponentRating": 2440,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Espinosa Veloz, Ermes",
-              "opponentTitle": "GM",
-              "opponentRating": 2460,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Alvarez Pedraza, Aramis",
-              "opponentTitle": "GM",
-              "opponentRating": 2433,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 8,
-          "date": "2026/09/24",
-          "opponent": "Puerto Rico (PUR)",
-          "opponentFed": "PUR",
-          "saScore": "3",
-          "opponentScore": "1",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Almedina Ortiz, Edgardo J.",
-              "opponentTitle": "FM",
-              "opponentRating": 2200,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Rodriguez Santiago, Jaime",
-              "opponentTitle": "FM",
-              "opponentRating": 2069,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Toro Cruz, Sebastian J.",
-              "opponentTitle": "FM",
-              "opponentRating": 2143,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Zilleruelo Irizarry, Diego",
-              "opponentTitle": "CM",
-              "opponentRating": 2061,
-              "result": "½",
-              "opponentResult": "½"
-            }
-          ]
-        },
-        {
-          "round": 7,
-          "date": "2026/09/23",
-          "opponent": "Uzbekistan 3 (UZB)",
-          "opponentFed": "UZB",
-          "saScore": "1",
-          "opponentScore": "3",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Saydaliev, Saidakbar",
-              "opponentTitle": "IM",
-              "opponentRating": 2475,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Rakhmatullaev, Almas",
-              "opponentTitle": "IM",
-              "opponentRating": 2418,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Abdurakhmonov, Mukhammadali",
-              "opponentTitle": "IM",
-              "opponentRating": 2390,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 4,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Omonov, Asrorjon",
-              "opponentTitle": "IM",
-              "opponentRating": 2347,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 6,
-          "date": "2026/09/21",
-          "opponent": "Italy (ITA)",
-          "opponentFed": "ITA",
-          "saScore": "2",
-          "opponentScore": "2",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Lodici, Lorenzo",
-              "opponentTitle": "GM",
-              "opponentRating": 2573,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Moroni, Luca Jr",
-              "opponentTitle": "GM",
-              "opponentRating": 2556,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Sonis, Francesco",
-              "opponentTitle": "GM",
-              "opponentRating": 2539,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Di Benedetto, Edoardo",
-              "opponentTitle": "IM",
-              "opponentRating": 2473,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 5,
-          "date": "2026/09/20",
-          "opponent": "Zimbabwe (ZIM)",
-          "opponentFed": "ZIM",
-          "saScore": "3",
-          "opponentScore": "1",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Mwadzura, Roy",
-              "opponentTitle": "FM",
-              "opponentRating": 2211,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Jele, Tapiwa",
-              "opponentTitle": null,
-              "opponentRating": 2204,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Mushore, Emarald Takudzwa",
-              "opponentTitle": null,
-              "opponentRating": 2139,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Mapuranga, Vitalis",
-              "opponentTitle": null,
-              "opponentRating": 2058,
-              "result": "½",
-              "opponentResult": "½"
-            }
-          ]
-        },
-        {
-          "round": 4,
-          "date": "2026/09/19",
-          "opponent": "Sweden (SWE)",
-          "opponentFed": "SWE",
-          "saScore": "1",
-          "opponentScore": "3",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Grandelius, Nils",
-              "opponentTitle": "GM",
-              "opponentRating": 2603,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Seo, Jung Min",
-              "opponentTitle": "IM",
-              "opponentRating": 2503,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Blomqvist, Erik",
-              "opponentTitle": "GM",
-              "opponentRating": 2482,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Sorensen, Hampus",
-              "opponentTitle": "IM",
-              "opponentRating": 2428,
-              "result": "½",
-              "opponentResult": "½"
-            }
-          ]
-        },
-        {
-          "round": 3,
-          "date": "2026/09/18",
-          "opponent": "Cote d’Ivoire (CIV)",
-          "opponentFed": "CIV",
-          "saScore": "4",
-          "opponentScore": "0",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "De Gondo, Simplice Armel",
-              "opponentTitle": "FM",
-              "opponentRating": 2071,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Manan, Yoboue Hermann",
-              "opponentTitle": "CM",
-              "opponentRating": 2061,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Tanoe, Yao Aubin Maximilien",
-              "opponentTitle": null,
-              "opponentRating": 2002,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Nean, Franck Anderson",
-              "opponentTitle": "CM",
-              "opponentRating": 1993,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 2,
-          "date": "2026/09/17",
-          "opponent": "Austria (AUT)",
-          "opponentFed": "AUT",
-          "saScore": "0",
-          "opponentScore": "4",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Karsten, Jan",
-              "title": "IM",
-              "rating": 2386,
-              "opponent": "Alekseenko, Kirill",
-              "opponentTitle": "GM",
-              "opponentRating": 2656,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "Dotzer, Lukas",
-              "opponentTitle": "IM",
-              "opponentRating": 2472,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Peyrer, Konstantin",
-              "opponentTitle": "IM",
-              "opponentRating": 2485,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Baidetskyi, Valentin",
-              "opponentTitle": "GM",
-              "opponentRating": 2511,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 1,
-          "date": "2026/09/16",
-          "opponent": "Democratic Republic of the Congo (COD)",
-          "opponentFed": "COD",
-          "saScore": "4",
-          "opponentScore": "0",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Levitan, Caleb Levi",
-              "title": "IM",
-              "rating": 2316,
-              "opponent": "De Billoez, Yves",
-              "opponentTitle": null,
-              "opponentRating": 1988,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Mhango, Banele",
-              "title": "FM",
-              "rating": 2354,
-              "opponent": "Kabamwanishi, Mashala",
-              "opponentTitle": "FM",
-              "opponentRating": 1940,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Mnyasta, Charlton",
-              "title": null,
-              "rating": 2236,
-              "opponent": "Makuwa, Mbayo Gaetan",
-              "opponentTitle": null,
-              "opponentRating": 1804,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Dinham, James",
-              "title": null,
-              "rating": 2124,
-              "opponent": "Kanda, Josue",
-              "opponentTitle": null,
-              "opponentRating": 0,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        }
-      ],
-      "roster": [
-        {
-          "board": 1,
-          "name": "Karsten, Jan",
-          "title": "IM",
-          "rating": 2386,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 2387,
-          "ratingChange": 1.2
-        },
-        {
-          "board": 2,
-          "name": "Levitan, Caleb Levi",
-          "title": "IM",
-          "rating": 2316,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 9,
-          "performanceRating": 2350,
-          "ratingChange": 11.8
-        },
-        {
-          "board": 3,
-          "name": "Mhango, Banele",
-          "title": "FM",
-          "rating": 2354,
-          "games": 4,
-          "points": 0,
-          "avgOpponentRating": 9,
-          "performanceRating": 2299,
-          "ratingChange": -10
-        },
-        {
-          "board": 4,
-          "name": "Mnyasta, Charlton",
-          "title": null,
-          "rating": 2236,
-          "games": 6,
-          "points": 1,
-          "avgOpponentRating": 10,
-          "performanceRating": 2363,
-          "ratingChange": 37.2
-        },
-        {
-          "board": 5,
-          "name": "Dinham, James",
-          "title": null,
-          "rating": 2124,
-          "games": 3,
-          "points": null,
-          "avgOpponentRating": 6,
-          "performanceRating": 1986,
-          "ratingChange": -14.4
-        }
-      ]
-    },
-    {
-      "id": "women",
-      "label": "South Africa — Women",
-      "rounds": [
-        {
-          "round": 11,
-          "date": "2026/09/27",
-          "opponent": "Uzbekistan 3 (UZB)",
-          "opponentFed": "UZB",
-          "saScore": "½",
-          "opponentScore": "3½",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Aktamova, Zilola",
-              "opponentTitle": "WIM",
-              "opponentRating": 2078,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Bobomurodova, Maftuna",
-              "opponentTitle": "WIM",
-              "opponentRating": 2030,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Shokirjonova, Barchinoy",
-              "opponentTitle": "WFM",
-              "opponentRating": 1996,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Shakhzodova, Ozoda",
-              "opponentTitle": "WCM",
-              "opponentRating": 1964,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 10,
-          "date": "2026/09/26",
-          "opponent": "Slovakia (SVK)",
-          "opponentFed": "SVK",
-          "saScore": "½",
-          "opponentScore": "3½",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Repkova, Eva",
-              "opponentTitle": "IM",
-              "opponentRating": 2316,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Sucikova, Svetlana",
-              "opponentTitle": "WIM",
-              "opponentRating": 2166,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Nadzamova, Viktoria",
-              "opponentTitle": "WFM",
-              "opponentRating": 2145,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Walter, Ema",
-              "opponentTitle": "WFM",
-              "opponentRating": 2105,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 9,
-          "date": "2026/09/25",
-          "opponent": "Luxembourg (LUX)",
-          "opponentFed": "LUX",
-          "saScore": "3",
-          "opponentScore": "1",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Wagener, Anna",
-              "opponentTitle": "WGM",
-              "opponentRating": 2160,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Lyon, Hannah Jane",
-              "opponentTitle": null,
-              "opponentRating": 1906,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Sivashankar, Samyukta",
-              "opponentTitle": null,
-              "opponentRating": 1878,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Kremer, Nadine",
-              "opponentTitle": null,
-              "opponentRating": 1882,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 8,
-          "date": "2026/09/24",
-          "opponent": "Estonia (EST)",
-          "opponentFed": "EST",
-          "saScore": "0",
-          "opponentScore": "4",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Narva, Mai",
-              "opponentTitle": "IM",
-              "opponentRating": 2411,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Blokhin, Sofia",
-              "opponentTitle": "WFM",
-              "opponentRating": 2046,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Olde, Grete",
-              "opponentTitle": "WCM",
-              "opponentRating": 2002,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Tsiganova, Monika",
-              "opponentTitle": "WIM",
-              "opponentRating": 2014,
-              "result": "0",
-              "opponentResult": "1"
-            }
-          ]
-        },
-        {
-          "round": 7,
-          "date": "2026/09/23",
-          "opponent": "Costa Rica (CRC)",
-          "opponentFed": "CRC",
-          "saScore": "2½",
-          "opponentScore": "1½",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Rodriguez Arrieta, Maria Elena",
-              "opponentTitle": "WIM",
-              "opponentRating": 1963,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Mayorga Araya, Sofia",
-              "opponentTitle": "WIM",
-              "opponentRating": 2189,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Canales Chinchilla, Victoria",
-              "opponentTitle": "WCM",
-              "opponentRating": 1837,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Gamboa Alvarado, Olga Leticia",
-              "opponentTitle": "WFM",
-              "opponentRating": 1904,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 6,
-          "date": "2026/09/21",
-          "opponent": "Lesotho (LES)",
-          "opponentFed": "LES",
-          "saScore": "4",
-          "opponentScore": "0",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Ntsielo, Bonolo",
-              "opponentTitle": "WCM",
-              "opponentRating": 1803,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Boitumelo, Sethabathaba",
-              "opponentTitle": null,
-              "opponentRating": 1615,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Lieketseng, Ngatane",
-              "opponentTitle": "WFM",
-              "opponentRating": 1578,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Pontso, Makhebesela",
-              "opponentTitle": null,
-              "opponentRating": 1519,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 5,
-          "date": "2026/09/20",
-          "opponent": "Cyprus (CYP)",
-          "opponentFed": "CYP",
-          "saScore": "2",
-          "opponentScore": "2",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Paunescu, Aida",
-              "opponentTitle": "WCM",
-              "opponentRating": 1691,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Sarkisian, Aikaterina",
-              "opponentTitle": null,
-              "opponentRating": 1612,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Sokolova, Victoria",
-              "opponentTitle": "WCM",
-              "opponentRating": 1711,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Sokolova, Larisa",
-              "opponentTitle": "WCM",
-              "opponentRating": 1690,
-              "result": "½",
-              "opponentResult": "½"
-            }
-          ]
-        },
-        {
-          "round": 4,
-          "date": "2026/09/19",
-          "opponent": "Belgium (BEL)",
-          "opponentFed": "BEL",
-          "saScore": "1½",
-          "opponentScore": "2½",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Goossens, Hanne",
-              "opponentTitle": "WIM",
-              "opponentRating": 2248,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Vanduyfhuys, Daria",
-              "opponentTitle": "WFM",
-              "opponentRating": 2123,
-              "result": "½",
-              "opponentResult": "½"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Lascar, Radoslawa",
-              "opponentTitle": null,
-              "opponentRating": 1975,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Dierckens, Sarah",
-              "opponentTitle": null,
-              "opponentRating": 1923,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 3,
-          "date": "2026/09/18",
-          "opponent": "Ethiopia (ETH)",
-          "opponentFed": "ETH",
-          "saScore": "2½",
-          "opponentScore": "1½",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Bantiwalu, Aster Melake",
-              "opponentTitle": null,
-              "opponentRating": 1684,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Negi, Sina Tadesse",
-              "opponentTitle": null,
-              "opponentRating": 1447,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Ayele, Hana Mulugeta",
-              "opponentTitle": null,
-              "opponentRating": 1615,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Melebo, Netsanet Lukas",
-              "opponentTitle": null,
-              "opponentRating": 1617,
-              "result": "½",
-              "opponentResult": "½"
-            }
-          ]
-        },
-        {
-          "round": 2,
-          "date": "2026/09/17",
-          "opponent": "Peru (PER)",
-          "opponentFed": "PER",
-          "saScore": "1",
-          "opponentScore": "3",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Cori T., Deysi",
-              "opponentTitle": "IM",
-              "opponentRating": 2316,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 2,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Jimenez Salas, Maria Teresa",
-              "opponentTitle": "WIM",
-              "opponentRating": 2184,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 3,
-              "player": "Klaasen, Robyn Julian",
-              "title": null,
-              "rating": 1839,
-              "opponent": "Contreras Huaman, Fiorella",
-              "opponentTitle": "FM",
-              "opponentRating": 2168,
-              "result": "0",
-              "opponentResult": "1"
-            },
-            {
-              "board": 4,
-              "player": "Masango, Sizakele",
-              "title": null,
-              "rating": 1880,
-              "opponent": "Zarate Oyague, Flor De Maria",
-              "opponentTitle": null,
-              "opponentRating": 2019,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        },
-        {
-          "round": 1,
-          "date": "2026/09/16",
-          "opponent": "Comoros Islands (COM)",
-          "opponentFed": "COM",
-          "saScore": "4",
-          "opponentScore": "0",
-          "boards": [
-            {
-              "board": 1,
-              "player": "Badenhorst, Chloe",
-              "title": "WFM",
-              "rating": 1997,
-              "opponent": "Isma, Ismaila Djailane",
-              "opponentTitle": null,
-              "opponentRating": 0,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 2,
-              "player": "Laubscher, Anzel",
-              "title": "WIM",
-              "rating": 1817,
-              "opponent": "Fahima, Ali Mohamed Mohamed",
-              "opponentTitle": null,
-              "opponentRating": 0,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 3,
-              "player": "Nel, Hayley",
-              "title": "WCM",
-              "rating": 1864,
-              "opponent": "Bambaouma, Maissane",
-              "opponentTitle": null,
-              "opponentRating": 0,
-              "result": "1",
-              "opponentResult": "0"
-            },
-            {
-              "board": 4,
-              "player": "Klaasen, Robyn Julian",
-              "title": null,
-              "rating": 1839,
-              "opponent": "Ahmed, Houmairaou",
-              "opponentTitle": null,
-              "opponentRating": 0,
-              "result": "1",
-              "opponentResult": "0"
-            }
-          ]
-        }
-      ],
-      "roster": [
-        {
-          "board": 1,
-          "name": "Badenhorst, Chloe",
-          "title": "WFM",
-          "rating": 1997,
-          "games": 5,
-          "points": null,
-          "avgOpponentRating": 11,
-          "performanceRating": 2006,
-          "ratingChange": 5.6
-        },
-        {
-          "board": 2,
-          "name": "Laubscher, Anzel",
-          "title": "WIM",
-          "rating": 1817,
-          "games": 4,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 1781,
-          "ratingChange": -11.8
-        },
-        {
-          "board": 3,
-          "name": "Nel, Hayley",
-          "title": "WCM",
-          "rating": 1864,
-          "games": 5,
-          "points": 0,
-          "avgOpponentRating": 11,
-          "performanceRating": 1811,
-          "ratingChange": -12.8
-        },
-        {
-          "board": 4,
-          "name": "Klaasen, Robyn Julian",
-          "title": null,
-          "rating": 1839,
-          "games": 1,
-          "points": null,
-          "avgOpponentRating": 2,
-          "performanceRating": 1784,
-          "ratingChange": -2.4
-        },
-        {
-          "board": 5,
-          "name": "Masango, Sizakele",
-          "title": null,
-          "rating": 1880,
-          "games": 6,
-          "points": 0,
-          "avgOpponentRating": 10,
-          "performanceRating": 1936,
-          "ratingChange": 17.8
-        }
-      ]
-    }
-  ],
-  "standings": [
-    {
-      "id": "open",
-      "label": "Open",
-      "asOfRound": null,
-      "top10": [],
-      "sa": null
-    },
-    {
-      "id": "women",
-      "label": "Women",
-      "asOfRound": null,
-      "top10": [],
-      "sa": null
-    }
-  ],
+  "performance": [],
+  "olympiad": [],
+  "standings": [],
   "outage": {
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-08T19:09:29.252Z",
+    "generatedAt": "2026-12-09T17:27:00.292Z",
     "status": {
       "level": "operational",
       "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
-        "date": "2026-12-08",
-        "day": "Tue",
-        "dayOfMonth": 8,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
-      {
         "date": "2026-12-09",
         "day": "Wed",
         "dayOfMonth": 9,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-10",
@@ -1689,17 +220,17 @@
         "date": "2026-12-11",
         "day": "Fri",
         "dayOfMonth": 11,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-12",
         "day": "Sat",
         "dayOfMonth": 12,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-13",
@@ -1716,26 +247,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-15",
+        "day": "Tue",
+        "dayOfMonth": 15,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Fri 11, 09:00–12:00"
+        "etr": "Sat 12, 09:00–12:00"
       }
     ],
     "reliability": {
