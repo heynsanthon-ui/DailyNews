@@ -1,18 +1,42 @@
 {
-  "generatedAt": "2026-12-11T02:56:15.340Z",
-  "edition": "Morning Edition — Fri, 11 Dec",
+  "generatedAt": "2026-12-11T20:14:37.413Z",
+  "edition": "Updated 22:14 SAST — Fri, 11 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
+          "title": "What's on the Telly? (1)",
+          "link": "https://en.chessbase.com/post/what-s-on-the-telly-1",
+          "summary": "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-11T16:45:00.000Z"
+        },
+        {
+          "title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
+          "link": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
+          "summary": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-11T10:30:00.000Z"
+        },
+        {
           "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
           "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
-          "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with A Sicilian Alapin. Daniel King shows the key moments of Game 12 in his…",
+          "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-11T00:10:52.000Z"
+        },
+        {
+          "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
+          "link": "https://en.chessbase.com/post/world-championship-2026-13",
+          "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-11T00:05:00.000Z"
         },
         {
           "title": "World Championship: Draw agreed, Sindarov clinches world title!",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-10T14:45:00.000Z"
-        },
-        {
-          "title": "ChessBase in Geneva - The greatest birthday present! (2)",
-          "link": "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
-          "summary": "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-10T12:01:52.000Z"
-        },
-        {
-          "title": "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg",
-          "link": "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
-          "summary": "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-10T09:00:00.000Z"
-        },
-        {
-          "title": "Igor Novikov (1962-2026)",
-          "link": "https://en.chessbase.com/post/igor-novikov-1962-2026",
-          "summary": "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-10T01:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-          "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-          "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+          "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+          "summary": "Follow updates with live build-up and analysis ahead of our text commentary stream covering the all-British fight.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T02:23:25.000Z"
+          "publishedAt": "2026-12-11T20:01:36.000Z"
         },
         {
-          "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
-          "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+          "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
+          "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "summary": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T02:04:58.000Z"
+          "publishedAt": "2026-12-11T19:49:18.000Z"
         },
         {
-          "title": "US lawmakers blast Nvidia CEO after classified hearing",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
-          "summary": "US lawmakers react after grilling Nvidia CEO Jensen Huang in a nearly three-hour, closed-door hearing.",
+          "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+          "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T01:50:51.000Z"
+          "publishedAt": "2026-12-11T19:44:03.000Z"
         },
         {
-          "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-          "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
-          "summary": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+          "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+          "link": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+          "summary": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T01:42:30.000Z"
+          "publishedAt": "2026-12-11T19:43:48.000Z"
         },
         {
-          "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-          "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-          "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
+          "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+          "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T01:34:40.000Z"
+          "publishedAt": "2026-12-11T19:34:57.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Cheslin Kolbe ‘grew up’ supporting the All Blacks but reveals the Springbok who switched his allegiance",
-          "link": "https://www.planetrugby.com/news/cheslin-kolbe-grew-up-supporting-the-all-blacks-but-reveals-the-springbok-who-switched-his-allegiance",
-          "summary": "The Springboks star revealed most of his family were All Blacks supporters.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/10151807/Cheslin-Kolbe-and-Gio-Aplon-1-120x120.jpg",
+          "title": "Rugby concussion case thrown out",
+          "link": "https://www.sarugbymag.co.za/rugby-concussion-case-thrown-out/",
+          "summary": "The High Court in London threw out more than 500 concussion lawsuits brought by former rugby union and league players against World Rugby and four British governing bodies on Friday. The post Rugby concussion case…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2020/12/Thompson-Getty.png",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-11T19:24:22.000Z"
+        },
+        {
+          "title": "Ruhan relishing full-blooded Bordeaux test",
+          "link": "https://www.sarugbymag.co.za/ruhan-relishing-full-blooded-bordeaux-test/",
+          "summary": "Stormers skipper Ruhan Nel can’t wait to lock horns with Bordeaux Bègles as John Dobson backs his troops to upset the Investec Champions Cup champions. The post Ruhan relishing full-blooded Bordeaux test appeared first…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643589-e1797006235735.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-11T16:26:19.000Z"
+        },
+        {
+          "title": "Bernard Jackman claims RG Snyman is ‘staying’ at Leinster despite ‘definite red flag’",
+          "link": "https://www.planetrugby.com/news/bernard-jackman-claims-rg-snyman-is-staying-at-leinster-despite-definite-red-flag",
+          "summary": "The Springboks star has been linked with a move to France following the 2027 Rugby World Cup.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/11151628/RG-Snyman-and-Bernard-Jackman-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-10T15:45:53.000Z"
+          "publishedAt": "2026-12-11T15:25:15.000Z"
         },
         {
-          "title": "Loubscher: Lions ready for a lot of chaos",
-          "link": "https://www.sarugbymag.co.za/loubscher-lions-ready-for-a-lot-of-chaos/",
-          "summary": "Lions assistant coach Ricardo Loubscher is expecting a high-scoring encounter when six-time Investec Champions Cup winners Toulouse visit Ellis Park on Saturday. The post Loubscher: Lions ready for a lot of chaos…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Henco-van-Wyk-17-Oct-2026-Manuel-Blondeau-Inpho-e1796917265987.jpg",
+          "title": "Dobbo drawn into Eben, Frans futures",
+          "link": "https://www.sarugbymag.co.za/dobbo-drawn-eben-frans-futures/",
+          "summary": "Director of rugby John Dobson addresses the prospects of Springboks Eben Etzebeth and Frans Malherbe playing for the Stormers again. The post Dobbo drawn into Eben, Frans futures appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2630103-e1796908273477.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-10T15:43:59.000Z"
+          "publishedAt": "2026-12-11T14:46:57.000Z"
         },
         {
-          "title": "JP excited for Zeks-Jaco combo",
-          "link": "https://www.sarugbymag.co.za/jp-excited-zeks-jaco-combo/",
-          "summary": "If all goes well in Durban on Saturday, the Sharks will unleash a backline strike force of Jaco Williams and Zekhethelo Siyaya. The post JP excited for Zeks-Jaco combo appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2591759-e1796910776707.jpg",
+          "title": "Stormers’ selections limited by EPCR",
+          "link": "https://www.sarugbymag.co.za/stormers-selections-limited-epcr/",
+          "summary": "The Stormers bench for Sunday's Investec Champions Cup showdown against Bordeaux Bègles highlights the personnel predicament facing coach John Dobson. The post Stormers’ selections limited by EPCR appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2589508-e1797016016592.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-10T14:11:11.000Z"
-        },
-        {
-          "title": "Eben in talks over Sharks future",
-          "link": "https://www.sarugbymag.co.za/sharks-talks-eben-future/",
-          "summary": "Head coach JP Pietersen reveals that the Sharks are in conversation with Springbok lock Eben Etzebeth about whether he will remain at the club after the 2027 World Cup. The post Eben in talks over Sharks future appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2629475-e1796908850777.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-10T13:28:41.000Z"
-        },
-        {
-          "title": "JP: Classy Mapimpi, Stassen’s muscle key",
-          "link": "https://www.sarugbymag.co.za/jp-classy-mapimpi-stassens-muscle-key/",
-          "summary": "JP Pietersen insists it is the Sharks' responsibility on Saturday to create chances for elite finisher Makazole Mapimpi, while also highlighting the physicality of Hendré Stassen. The post JP: Classy Mapimpi, Stassen’s…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2601916-e1796912687335.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-10T13:26:51.000Z"
+          "publishedAt": "2026-12-11T14:31:36.000Z"
         }
       ]
     },
@@ -145,12 +145,12 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
-          "link": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
-          "summary": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/421800/421861.jpg",
+          "title": "Gay fifty eases finger fears after van Schalkwyk century",
+          "link": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
+          "summary": "Jorich van Schalkwyk makes century to give England bowlers a stiffer work-out",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426436.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-10T20:04:38.000Z"
+          "publishedAt": "2026-12-11T16:29:59.000Z"
         },
         {
           "title": "Gay finger injury mars England progress in Durban warm-up",
@@ -158,31 +158,31 @@
           "summary": "England dominate SA Invitational XI but preparations take a blow ahead of Johannesburg Test",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426300/426379.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-10T19:52:27.000Z"
+          "publishedAt": "2026-12-11T16:20:40.000Z"
         },
         {
-          "title": "Simon Harmer: Fleming will make England a harder team to beat",
-          "link": "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
-          "summary": "South Africa spinner expects England to value their wickets more highly than under Brendon McCullum",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426300/426372.jpg",
+          "title": "Swanepoel banned for six matches for leaving in the middle of a final",
+          "link": "https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS",
+          "summary": "The former Lions now Titans allrounder receives punishment for offence made in March",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/415400/415450.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-10T18:44:59.000Z"
+          "publishedAt": "2026-12-11T16:18:08.000Z"
         },
         {
-          "title": "South Africa opt to field, hand van Vuuren his debut",
-          "link": "https://www.cricinfo.com/ci/content/story/1566484.html?ex_cid=OTC-RSS",
-          "summary": "Bangladesh have rested Taskin Ahmed, Najmul Hossain Shanto and Mahedi Hasan",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/423200/423252.jpg",
+          "title": "South Africa fight back but India remain in control",
+          "link": "https://www.cricinfo.com/ci/content/story/1566612.html?ex_cid=OTC-RSS",
+          "summary": "Wolvaardt and Candler fifties give the hosts hope after Wyngaard's five-for",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426433.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-10T17:29:14.000Z"
+          "publishedAt": "2026-12-11T16:13:00.000Z"
         },
         {
-          "title": "Harmanpreet hundred carries India into the lead",
-          "link": "https://www.cricinfo.com/ci/content/story/1566483.html?ex_cid=OTC-RSS",
-          "summary": "Mandhana made 95 on Test captaincy debut and Ghosh hit 88 off 110 as South Africa faded away in Gqeberha",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426300/426380.jpg",
+          "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
+          "link": "https://www.cricinfo.com/ci/content/story/1566570.html?ex_cid=OTC-RSS",
+          "summary": "Tanzid Hasan took nine deliveries to go from 90 to 100 in the death overs as Bangladesh finished on 208 for 4 in the first T20I, which South Africa chased down with seven wickets to spare",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/422400/422486.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-10T16:14:48.000Z"
+          "publishedAt": "2026-12-11T11:07:32.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-11T02:56:15.413Z",
+    "generatedAt": "2026-12-11T20:14:37.482Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 11h 4m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
