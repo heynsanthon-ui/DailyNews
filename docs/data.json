@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-11T20:14:37.413Z",
-  "edition": "Updated 22:14 SAST — Fri, 11 Dec",
+  "generatedAt": "2026-12-12T19:01:14.229Z",
+  "edition": "Updated 21:01 SAST — Sat, 12 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "What's on the Telly? (1)",
-          "link": "https://en.chessbase.com/post/what-s-on-the-telly-1",
-          "summary": "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John…",
+          "title": "Gukesh, the day after: \"I don't have any regrets\"",
+          "link": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+          "summary": "On 10 December, Javokhir Sindarov held game 13 to reach 7½ points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5½. The next…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-11T16:45:00.000Z"
+          "publishedAt": "2026-12-12T20:00:00.000Z"
         },
         {
-          "title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
-          "link": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
-          "summary": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was…",
+          "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
+          "link": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
+          "summary": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-11T10:30:00.000Z"
+          "publishedAt": "2026-12-12T16:08:05.000Z"
         },
         {
-          "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
-          "link": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
-          "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his…",
+          "title": "Sindarov Beats Gukesh To Become Chess World Champion: 11 Conclusions",
+          "link": "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
+          "summary": "21-year-old GM Javokhir Sindarov has become only the 19th undisputed world champion in chess history after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026 in Geneva, Switzerland.…",
           "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-11T00:10:52.000Z"
+          "source": "Chess.com",
+          "publishedAt": "2026-12-12T15:27:00.000Z"
         },
         {
-          "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
-          "link": "https://en.chessbase.com/post/world-championship-2026-13",
-          "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with…",
+          "title": "Roman Vidonyak – Interview with a world champion's coach",
+          "link": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+          "summary": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-11T00:05:00.000Z"
+          "publishedAt": "2026-12-12T14:35:00.000Z"
         },
         {
-          "title": "World Championship: Draw agreed, Sindarov clinches world title!",
-          "link": "https://en.chessbase.com/post/world-championship-2026-live",
-          "summary": "The 2026 World Chess Championship match in Switzerland saw India's Gukesh Dommaraju, the defending champion, facing Uzbekistan's Javokhir Sindarov, the challenger. The match was decided in 13 games, as Sindarov was…",
+          "title": "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13",
+          "link": "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
+          "summary": "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed \"Messi of Chess\" won the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest…",
           "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-10T14:45:00.000Z"
+          "source": "Chess.com",
+          "publishedAt": "2026-12-12T01:01:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
-          "summary": "Follow updates with live build-up and analysis ahead of our text commentary stream covering the all-British fight.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T20:01:36.000Z"
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-12T18:35:31.000Z"
         },
         {
-          "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
-          "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-          "summary": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
+          "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+          "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+          "summary": "Israel's new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T19:49:18.000Z"
+          "publishedAt": "2026-12-12T18:28:55.000Z"
         },
         {
-          "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-          "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+          "summary": "UK's cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T19:44:03.000Z"
+          "publishedAt": "2026-12-12T18:12:54.000Z"
         },
         {
-          "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-          "summary": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T19:43:48.000Z"
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-12T18:04:30.000Z"
         },
         {
-          "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-          "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-11T19:34:57.000Z"
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+          "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-12T17:59:21.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Rugby concussion case thrown out",
-          "link": "https://www.sarugbymag.co.za/rugby-concussion-case-thrown-out/",
-          "summary": "The High Court in London threw out more than 500 concussion lawsuits brought by former rugby union and league players against World Rugby and four British governing bodies on Friday. The post Rugby concussion case…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2020/12/Thompson-Getty.png",
+          "title": "Bulls’ depth passes French test",
+          "link": "https://www.sarugbymag.co.za/bulls-depth-passes-french-test/",
+          "summary": "Coach Johan Ackermann says the Bulls' 29-26 win against Montpellier in the Investec Champions Cup illustrates their growing squad depth. The post Bulls’ depth passes French test appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Demitre-Erasmus-Canan-Moodie-12-Dec-2026-Federico-Pestellini-Inpho-e1797101692188.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-11T19:24:22.000Z"
+          "publishedAt": "2026-12-12T18:55:38.000Z"
         },
         {
-          "title": "Ruhan relishing full-blooded Bordeaux test",
-          "link": "https://www.sarugbymag.co.za/ruhan-relishing-full-blooded-bordeaux-test/",
-          "summary": "Stormers skipper Ruhan Nel can’t wait to lock horns with Bordeaux Bègles as John Dobson backs his troops to upset the Investec Champions Cup champions. The post Ruhan relishing full-blooded Bordeaux test appeared first…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643589-e1797006235735.jpg",
+          "title": "Bulls trio in doubt for Sharks clash",
+          "link": "https://www.sarugbymag.co.za/bulls-trio-doubt-sharks-clash/",
+          "summary": "The Bulls’ 29-26 win against Montpellier came at a cost, with three players in doubt for next Saturday’s URC derby against the Sharks in Durban. The post Bulls trio in doubt for Sharks clash appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jeandre-Rudolph-injured-12-Dec-2026-Federico-Pestellini-Inpho-e1797099352133.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-11T16:26:19.000Z"
+          "publishedAt": "2026-12-12T18:18:32.000Z"
         },
         {
-          "title": "Bernard Jackman claims RG Snyman is ‘staying’ at Leinster despite ‘definite red flag’",
-          "link": "https://www.planetrugby.com/news/bernard-jackman-claims-rg-snyman-is-staying-at-leinster-despite-definite-red-flag",
-          "summary": "The Springboks star has been linked with a move to France following the 2027 Rugby World Cup.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/11151628/RG-Snyman-and-Bernard-Jackman-1-120x120.jpg",
+          "title": "Bulls player ratings: ‘Forgotten’ Springboks lead the way in momentous triumph over Montpellier",
+          "link": "https://www.planetrugby.com/news/bulls-player-ratings-forgotten-springboks-lead-the-way-in-momentous-triumph-over-montpellier",
+          "summary": "The Bulls' player ratings after their 29-26 Investec Champions Cup victory over Montpellier at the Septeo Stadium on Saturday.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/12175410/Embrose-Papier-and-Marcell-Coetzee-photo-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-11T15:25:15.000Z"
+          "publishedAt": "2026-12-12T18:05:16.000Z"
         },
         {
-          "title": "Dobbo drawn into Eben, Frans futures",
-          "link": "https://www.sarugbymag.co.za/dobbo-drawn-eben-frans-futures/",
-          "summary": "Director of rugby John Dobson addresses the prospects of Springboks Eben Etzebeth and Frans Malherbe playing for the Stormers again. The post Dobbo drawn into Eben, Frans futures appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2630103-e1796908273477.jpg",
+          "title": "Understrength Bulls upset Montpellier",
+          "link": "https://www.sarugbymag.co.za/understrength-bulls-upset-montpellier/",
+          "summary": "The Bulls claimed a crucial Investec Champions Cup win against Montpellier in France on Saturday. The post Understrength Bulls upset Montpellier appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Marcell-Coetzee-12-Dec-2026-Federico-Pestellini-Inpho-e1797097882214.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-11T14:46:57.000Z"
+          "publishedAt": "2026-12-12T17:15:20.000Z"
         },
         {
-          "title": "Stormers’ selections limited by EPCR",
-          "link": "https://www.sarugbymag.co.za/stormers-selections-limited-epcr/",
-          "summary": "The Stormers bench for Sunday's Investec Champions Cup showdown against Bordeaux Bègles highlights the personnel predicament facing coach John Dobson. The post Stormers’ selections limited by EPCR appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2589508-e1797016016592.jpg",
+          "title": "LIVE: Sharks vs Scarlets",
+          "link": "https://www.sarugbymag.co.za/live-sharks-vs-scarlets-4/",
+          "summary": "Follow the live action as the Sharks face Scarlets in Durban. #ChallengeCupRugby The post LIVE: Sharks vs Scarlets appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sharks-vs-Scarlets-LIVE.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-11T14:31:36.000Z"
+          "publishedAt": "2026-12-12T17:05:40.000Z"
         }
       ]
     },
@@ -144,6 +144,30 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "India, South Africa play out dramatic draw after thrilling last hour",
+          "link": "https://www.cricinfo.com/ci/content/story/1566746.html?ex_cid=OTC-RSS",
+          "summary": "India needed 112 with five wickets in hand at the start of the final hour after a sporting declaration by South Africa, but eventually, both teams squeaked through to a nail-biting draw",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426494.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-12T16:44:47.000Z"
+        },
+        {
+          "title": "Taskin returns as Bangladesh bowl first against SA",
+          "link": "https://www.cricinfo.com/ci/content/story/1566735.html?ex_cid=OTC-RSS",
+          "summary": "SA are unchanged after winning the first T20I in Kimberley",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/418000/418075.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-12T15:58:08.000Z"
+        },
+        {
+          "title": "Ngidi ruled out of first Test against England with illness",
+          "link": "https://www.cricinfo.com/ci/content/story/1566658.html?ex_cid=OTC-RSS",
+          "summary": "Dane Paterson has been called up as cover",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/373500/373547.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-12T07:04:24.000Z"
+        },
         {
           "title": "Gay fifty eases finger fears after van Schalkwyk century",
           "link": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
@@ -159,30 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426300/426379.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-11T16:20:40.000Z"
-        },
-        {
-          "title": "Swanepoel banned for six matches for leaving in the middle of a final",
-          "link": "https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS",
-          "summary": "The former Lions now Titans allrounder receives punishment for offence made in March",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/415400/415450.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-11T16:18:08.000Z"
-        },
-        {
-          "title": "South Africa fight back but India remain in control",
-          "link": "https://www.cricinfo.com/ci/content/story/1566612.html?ex_cid=OTC-RSS",
-          "summary": "Wolvaardt and Candler fifties give the hosts hope after Wyngaard's five-for",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426433.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-11T16:13:00.000Z"
-        },
-        {
-          "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
-          "link": "https://www.cricinfo.com/ci/content/story/1566570.html?ex_cid=OTC-RSS",
-          "summary": "Tanzid Hasan took nine deliveries to go from 90 to 100 in the death overs as Bangladesh finished on 208 for 4 in the first T20I, which South Africa chased down with seven wickets to spare",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/422400/422486.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-11T11:07:32.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-11T20:14:37.482Z",
+    "generatedAt": "2026-12-12T19:01:14.278Z",
     "status": {
       "level": "operational",
       "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
-        "date": "2026-12-11",
-        "day": "Fri",
-        "dayOfMonth": 11,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
-      {
         "date": "2026-12-12",
         "day": "Sat",
         "dayOfMonth": 12,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-13",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-14",
         "day": "Mon",
         "dayOfMonth": 14,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-15",
         "day": "Tue",
         "dayOfMonth": 15,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-16",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-18",
+        "day": "Fri",
+        "dayOfMonth": 18,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Mon 14, 09:00–12:00"
+        "etr": "Tue 15, 09:00–12:00"
       }
     ],
     "reliability": {
