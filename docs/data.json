@@ -1,11 +1,43 @@
 {
-  "generatedAt": "2026-12-15T07:08:44.625Z",
-  "edition": "Updated 09:08 SAST — Tue, 15 Dec",
+  "generatedAt": "2026-12-16T04:34:33.311Z",
+  "edition": "Morning Edition — Wed, 16 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
+          "link": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+          "summary": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-15T23:55:00.000Z"
+        },
+        {
+          "title": "Vishy's verdict",
+          "link": "https://en.chessbase.com/post/vishy-s-verdict",
+          "summary": "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-15T15:28:33.000Z"
+        },
+        {
+          "title": "What's on the Telly? (2)",
+          "link": "https://en.chessbase.com/post/what-s-on-the-telly-2",
+          "summary": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-15T12:25:38.000Z"
+        },
+        {
+          "title": "Istanbul prepares for a spectacular end to the chess year",
+          "link": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+          "summary": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year.…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-15T11:00:00.000Z"
+        },
         {
           "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
           "link": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
@@ -13,38 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-15T06:54:21.000Z"
-        },
-        {
-          "title": "Lazavik, Kollars and Navara claim European titles in Portugal",
-          "link": "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
-          "summary": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-14T23:55:00.000Z"
-        },
-        {
-          "title": "Who is the best chess player in the world?",
-          "link": "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
-          "summary": "In a recent interview, new world chess champion Javokhir Sindarov explained that his next goal was to become the best chess player in the world. Sindarov was referring to the FIDE world rankings, in which three players…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-14T19:20:00.000Z"
-        },
-        {
-          "title": "Kasparov, 63, on the greatest players in chess history",
-          "link": "https://en.chessbase.com/post/kasparov-63-on-the-greatest-players-in-chess-history",
-          "summary": "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-14T12:30:00.000Z"
-        },
-        {
-          "title": "Faustino Oro scores impressive 9½/11 to win Argentine Championship",
-          "link": "https://en.chessbase.com/post/argentine-championship-2026-report",
-          "summary": "The Argentine Championship, known as the \"Campeonato Argentino Superior\", took place from 2 to 11 December. The tournament marked the start of a busy month of chess for Faustino Oro. Having won the national championship…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-14T09:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
-          "link": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
-          "summary": "Tennis legend Serena Williams and Australian veteran Nick Kyrgios are likely to get two of the remaining five wildcards.",
+          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+          "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+          "summary": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-15T06:36:33.000Z"
+          "publishedAt": "2026-12-16T04:21:37.000Z"
         },
         {
-          "title": "Mamdani vows justice after not guilty plea in subway killing",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
-          "summary": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
+          "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+          "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+          "summary": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-15T06:25:39.000Z"
+          "publishedAt": "2026-12-16T03:48:34.000Z"
         },
         {
-          "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-          "summary": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+          "title": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
+          "summary": "Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-15T06:15:15.000Z"
+          "publishedAt": "2026-12-16T03:45:00.000Z"
         },
         {
-          "title": "Legendary investor Warren Buffett’s will revealed",
-          "link": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
-          "summary": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
+          "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+          "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+          "summary": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-15T05:58:40.000Z"
+          "publishedAt": "2026-12-16T03:24:06.000Z"
         },
         {
-          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-          "link": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-          "summary": "Trade disputes, Ukraine war, and AI regulations dominate discussions as G20 leaders gather for their annual summit.",
+          "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+          "link": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+          "summary": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-15T05:57:44.000Z"
+          "publishedAt": "2026-12-16T03:06:25.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "2026 Junior Bok set for rebel league stint",
-          "link": "https://www.sarugbymag.co.za/2026-junior-bok-set-for-rebel-league-stint/",
-          "summary": "The signings of several players with Junior Springbok experience will reportedly be revealed at the Mzansi Rugby League’s online draft on Wednesday. The post 2026 Junior Bok set for rebel league stint appeared first on…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/05/Junior-Boks-anthem-9-May-2026-Richard-Huggard-Gallo-Images-e1779290066696.jpg",
+          "title": "Fouché promises fans a show",
+          "link": "https://www.sarugbymag.co.za/fouche-promises-fans-show/",
+          "summary": "Playing rugby in the Mother City over the festive season is a privilege, and the Stormers are ready to entertain Capetonians heading into the Summer Series. The post Fouché promises fans a show appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/NeethlingFoucheinaction.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T07:04:34.000Z"
+          "publishedAt": "2026-12-16T04:05:09.000Z"
         },
         {
-          "title": "No escaping rugby’s brutal reality",
-          "link": "https://www.sarugbymag.co.za/no-escaping-rugbys-brutal-reality/",
-          "summary": "Rugby owes its former players compassion, care and meaningful welfare reform, but no court ruling can change the physical nature of the game, writes @ClintonV The post No escaping rugby’s brutal reality appeared first…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Shane-Christie-26-February-2016-Phil-Walter-Getty-Images-e1797255125624.jpg",
+          "title": "Stormers braced for Boan battle",
+          "link": "https://www.sarugbymag.co.za/stormers-braced-boan-battle/",
+          "summary": "The reigning SA Shield champions are a different outfit from the Lions teams of previous years, prop Neethling Fouché warns, highlighting the strength of their pack and scrum. The post Stormers braced for Boan battle…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660701-e1796581542214.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T04:05:36.000Z"
+          "publishedAt": "2026-12-16T04:00:40.000Z"
         },
         {
-          "title": "Bok lock: French see game differently",
-          "link": "https://www.sarugbymag.co.za/bok-lock-french-see-game-differently/",
-          "summary": "Ruben van Heerden says playing for Montpellier, and learning a new position, has been a unique experience. The post Bok lock: French see game differently appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ruben-van-Heerden-12-Dec-2026-Federico-PestelliniInpho-e1797309157639.jpg",
+          "title": "Boeta better, Horn in doubt for Cape trip",
+          "link": "https://www.sarugbymag.co.za/boeta-better-horn-doubt-cape-trip/",
+          "summary": "The Lions have received good news on flyhalf Boeta Chamberlain, but coach Ivan van Rooyen is sweating over the fitness of an influential member of the squad. The post Boeta better, Horn in doubt for Cape trip appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660696-e1797355623937.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T04:00:47.000Z"
+          "publishedAt": "2026-12-15T17:28:51.000Z"
         },
         {
-          "title": "Watch: Champions Cup top tries (Round 2)",
-          "link": "https://www.sarugbymag.co.za/watch-champions-cup-top-tries-round-2-2/",
-          "summary": "Which of these five-pointers from the Investec Champions Cup this past weekend gets your vote? The post Watch: Champions Cup top tries (Round 2) appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Watch-Champions-Cup-top-tries-Round-2-2026-27-e1797312013250.jpg",
+          "title": "Head-butting hooker gets off lightly",
+          "link": "https://www.sarugbymag.co.za/hooker-banned-double-head-butt/",
+          "summary": "Bayonne hooker Rouane Sione has been suspended for two head-butts on Ulster’s Henry Walker. The post Head-butting hooker gets off lightly appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Bayonne-hooker-Rouane-Sione-head-butt-e1797353501218.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T03:45:59.000Z"
+          "publishedAt": "2026-12-15T16:54:17.000Z"
         },
         {
-          "title": "Gym habits for U16 flyers, 40-year-old props",
-          "link": "https://www.sarugbymag.co.za/gym-habits-u16-flyers-40-year-old-props/",
-          "summary": "Here's the gym work that keeps you playing, whether you're 16 and bulletproof or 41 and still packing down. The post Gym habits for U16 flyers, 40-year-old props appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/stay-on-the-field-the-gym-habits-for-u16-flyers-and-40-year-old-props.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T03:30:42.000Z"
+          "title": "Eben Etzebeth makes ‘extended sabbatical’ decision as Springboks star to ‘prioritise his wellbeing’",
+          "link": "https://www.planetrugby.com/news/eben-etzebeth-makes-extended-sabbatical-decision-as-springboks-star-to-prioritise-his-wellbeing",
+          "summary": "Springboks and Sharks star Eben Etzebeth has mutually agreed to an extended sabbatical from rugby, which is effective immediately.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/15150931/Eben-Etzebeth-for-Sharks-and-Springboks-Alamy-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-15T15:20:17.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Shukri Conrad pleased Marco Jansen chose country over club",
+          "link": "https://www.cricinfo.com/ci/content/story/1567116.html?ex_cid=OTC-RSS",
+          "summary": "The IPL auction takes place on the eve of the first Test between South Africa and England, and several players have skin in the game",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/424600/424664.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-15T15:04:28.000Z"
+        },
         {
           "title": "'Fielding is a huge question mark' - Litton Das rues dropped catches",
           "link": "https://www.cricinfo.com/ci/content/story/1566947.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/422900/422958.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-13T15:49:23.000Z"
-        },
-        {
-          "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
-          "link": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
-          "summary": "Dominant fifth-wicket stand lifted hosts from precarious 42 for 4 before rain arrived",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426520.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-12T19:22:31.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-15T07:08:44.680Z",
+    "generatedAt": "2026-12-16T04:34:33.379Z",
     "status": {
       "level": "planned",
-      "label": "🟡 Planned Maintenance In 6h 51m"
+      "label": "🟡 Planned Maintenance In 9h 25m"
     },
     "forecast": [
-      {
-        "date": "2026-12-15",
-        "day": "Tue",
-        "dayOfMonth": 15,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-16",
         "day": "Wed",
         "dayOfMonth": 16,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-17",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-18",
         "day": "Fri",
         "dayOfMonth": 18,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-19",
         "day": "Sat",
         "dayOfMonth": 19,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-20",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-22",
+        "day": "Tue",
+        "dayOfMonth": 22,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Fri 18, 09:00–12:00"
+        "etr": "Sat 19, 09:00–12:00"
       }
     ],
     "reliability": {
