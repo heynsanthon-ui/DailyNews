@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-16T04:34:33.311Z",
-  "edition": "Morning Edition — Wed, 16 Dec",
+  "generatedAt": "2026-12-16T17:38:52.630Z",
+  "edition": "Updated 19:38 SAST — Wed, 16 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Elite chess - soon to be child's play?",
+          "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
+          "summary": "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-16T14:00:00.000Z"
+        },
+        {
+          "title": "Karpov, 75, on the greatest players in chess history",
+          "link": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
+          "summary": "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-16T11:21:14.000Z"
+        },
+        {
+          "title": "Chess, intelligence and the business of overpromising",
+          "link": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
+          "summary": "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-16T07:00:00.000Z"
+        },
         {
           "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
           "link": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-15T15:28:33.000Z"
-        },
-        {
-          "title": "What's on the Telly? (2)",
-          "link": "https://en.chessbase.com/post/what-s-on-the-telly-2",
-          "summary": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-15T12:25:38.000Z"
-        },
-        {
-          "title": "Istanbul prepares for a spectacular end to the chess year",
-          "link": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
-          "summary": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year.…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-15T11:00:00.000Z"
-        },
-        {
-          "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
-          "link": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
-          "summary": "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-15T06:54:21.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-          "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-          "summary": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T04:21:37.000Z"
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-16T16:54:50.000Z"
         },
         {
-          "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-          "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-          "summary": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T03:48:34.000Z"
+          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-16T16:46:13.000Z"
         },
         {
-          "title": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
-          "summary": "Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams.",
+          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+          "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T03:45:00.000Z"
+          "publishedAt": "2026-12-16T16:20:50.000Z"
         },
         {
-          "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-          "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-          "summary": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.",
+          "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+          "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T03:24:06.000Z"
+          "publishedAt": "2026-12-16T16:15:23.000Z"
         },
         {
-          "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-          "link": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-          "summary": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+          "title": "International coalition appeals to church leaders to act on Palestine",
+          "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+          "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T03:06:25.000Z"
+          "publishedAt": "2026-12-16T16:14:11.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Fouché promises fans a show",
-          "link": "https://www.sarugbymag.co.za/fouche-promises-fans-show/",
-          "summary": "Playing rugby in the Mother City over the festive season is a privilege, and the Stormers are ready to entertain Capetonians heading into the Summer Series. The post Fouché promises fans a show appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/NeethlingFoucheinaction.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-16T04:05:09.000Z"
-        },
-        {
-          "title": "Stormers braced for Boan battle",
-          "link": "https://www.sarugbymag.co.za/stormers-braced-boan-battle/",
-          "summary": "The reigning SA Shield champions are a different outfit from the Lions teams of previous years, prop Neethling Fouché warns, highlighting the strength of their pack and scrum. The post Stormers braced for Boan battle…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660701-e1796581542214.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-16T04:00:40.000Z"
-        },
-        {
-          "title": "Boeta better, Horn in doubt for Cape trip",
-          "link": "https://www.sarugbymag.co.za/boeta-better-horn-doubt-cape-trip/",
-          "summary": "The Lions have received good news on flyhalf Boeta Chamberlain, but coach Ivan van Rooyen is sweating over the fitness of an influential member of the squad. The post Boeta better, Horn in doubt for Cape trip appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660696-e1797355623937.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T17:28:51.000Z"
-        },
-        {
-          "title": "Head-butting hooker gets off lightly",
-          "link": "https://www.sarugbymag.co.za/hooker-banned-double-head-butt/",
-          "summary": "Bayonne hooker Rouane Sione has been suspended for two head-butts on Ulster’s Henry Walker. The post Head-butting hooker gets off lightly appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Bayonne-hooker-Rouane-Sione-head-butt-e1797353501218.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-15T16:54:17.000Z"
-        },
-        {
-          "title": "Eben Etzebeth makes ‘extended sabbatical’ decision as Springboks star to ‘prioritise his wellbeing’",
-          "link": "https://www.planetrugby.com/news/eben-etzebeth-makes-extended-sabbatical-decision-as-springboks-star-to-prioritise-his-wellbeing",
-          "summary": "Springboks and Sharks star Eben Etzebeth has mutually agreed to an extended sabbatical from rugby, which is effective immediately.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/15150931/Eben-Etzebeth-for-Sharks-and-Springboks-Alamy-120x120.jpg",
+          "title": "Opinion: Eben Etzebeth’s extended sabbatical shows how South African franchises buy into Rassie Erasmus’ ‘masterplan’",
+          "link": "https://www.planetrugby.com/news/opinion-eben-etzebeths-extended-sabbatical-shows-how-south-african-franchises-buy-into-rassie-erasmus-masterplan",
+          "summary": "News of the Sharks and Springboks lock Eben Etzebeth agreeing to an extended sabbatical from rugby shows how Boks boss Rassie Erasmus has all South Africa's franchises aligned.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/16152742/Rassie-Erasmus-and-Eben-Etzebeth-pic-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-15T15:20:17.000Z"
+          "publishedAt": "2026-12-16T16:36:15.000Z"
+        },
+        {
+          "title": "Gustard gets the Rassie treatment",
+          "link": "https://www.sarugbymag.co.za/gustard-gets-rassie-treatment/",
+          "summary": "The EPCR has brought a misconduct complaint against Paul Gustard for criticising the match official after his Stade Français side's Investec Champions Cup defeat last week. The post Gustard gets the Rassie treatment…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/ISS_2541-e1797437508734.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-16T16:32:18.000Z"
+        },
+        {
+          "title": "Ex-Springbok: I don’t want to say World Rugby’s biased but if Rassie speaks you need to listen",
+          "link": "https://www.planetrugby.com/news/ex-springbok-i-dont-want-to-say-world-rugbys-biased-but-if-rassie-speaks-you-need-to-listen",
+          "summary": "A former Springbok believes some of Rassie Erasmus' points were valid despite his poor choice of words.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/16144818/Rassie-Erasmus-and-Juan-de-Jongh-2026-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-16T15:00:36.000Z"
+        },
+        {
+          "title": "Rewind: Bok stars on fire in SharksFest",
+          "link": "https://www.sarugbymag.co.za/rewind-bok-stars-fire-sharksfest/",
+          "summary": "A chip over the top from Jaden Hendrikse set up Edwill van der Merwe to score for the Sharks against the Bulls as the teams brace for Saturday’s URC rematch at Kings Park. The post Rewind: Bok stars on fire in…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/02/Bulls-v-Sharks-1-e1797425859711.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-16T12:58:52.000Z"
+        },
+        {
+          "title": "Sharks star explains why ‘fantastic’ Springboks experience is on the backburner ahead of Bulls clash",
+          "link": "https://www.planetrugby.com/news/sharks-star-explains-why-fantastic-springboks-experience-is-on-the-backburner-ahead-of-bulls-clash",
+          "summary": "South Africa's newest Springbok, Sharks flanker Emmanuel Tshituka, has revealed what he expects from Saturday's URC derby against the Bulls in Durban.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/16110400/Emmanuel-Tshituka-Springboks-and-Sharks-image-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-16T11:17:21.000Z"
         }
       ]
     },
@@ -144,6 +144,30 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+          "link": "https://www.cricinfo.com/ci/content/story/1567327.html?ex_cid=OTC-RSS",
+          "summary": "Tourists looking to defend long unbeaten record in home of reigning World Test champions",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426744.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-16T16:18:44.000Z"
+        },
+        {
+          "title": "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss",
+          "link": "https://www.cricinfo.com/ci/content/story/1567348.html?ex_cid=OTC-RSS",
+          "summary": "South Africa allrounder available across formats throughout summer",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/417000/417058.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-16T16:12:51.000Z"
+        },
+        {
+          "title": "India ask South Africa to field, hand Prema Rawat her ODI debut",
+          "link": "https://www.cricinfo.com/ci/content/story/1567204.html?ex_cid=OTC-RSS",
+          "summary": "India have brought in Jemimah Rodrigues to bat at No. 5, while South Africa have handed a debut to seam-bowling allrounder Caitlin Wyngaard",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-16T08:08:14.000Z"
+        },
         {
           "title": "Shukri Conrad pleased Marco Jansen chose country over club",
           "link": "https://www.cricinfo.com/ci/content/story/1567116.html?ex_cid=OTC-RSS",
@@ -159,30 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/425900/425971.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-14T06:47:50.000Z"
-        },
-        {
-          "title": "Dale Steyn on playing under Glenn Maxwell: 'I said to him, don't you ever talk to me like that again'",
-          "link": "https://www.cricinfo.com/ci/content/story/1566009.html?ex_cid=OTC-RSS",
-          "summary": "The former South Africa bowler recalls confronting his new Melbourne Stars captain after a misfield early in his BBL stint",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/285800/285824.png",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-14T02:22:58.000Z"
-        },
-        {
-          "title": "Rain has final say as South Africa secure series in five-over washout",
-          "link": "https://www.cricinfo.com/ci/content/story/1566907.html?ex_cid=OTC-RSS",
-          "summary": "Lightning and persistent rain in Centurion condemns series to soggy conclusion",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426573.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-13T19:37:44.000Z"
-        },
-        {
-          "title": "South Africa bring in Breetzke and bowl; Bangladesh leave out Taskin",
-          "link": "https://www.cricinfo.com/ci/content/story/1566876.html?ex_cid=OTC-RSS",
-          "summary": "South Africa left out Estenhuizen while Bangladesh brought in Khaled",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/422900/422958.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-13T15:49:23.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-16T04:34:33.379Z",
+    "generatedAt": "2026-12-16T17:38:52.686Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 9h 25m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
