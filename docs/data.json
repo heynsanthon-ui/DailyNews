@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-16T17:38:52.630Z",
-  "edition": "Updated 19:38 SAST — Wed, 16 Dec",
+  "generatedAt": "2026-12-17T00:39:15.552Z",
+  "edition": "Morning Edition — Thu, 17 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Jon Speelman: Learning through teaching",
+          "link": "https://en.chessbase.com/post/speelman-agony-246",
+          "summary": "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-16T22:05:00.000Z"
+        },
         {
           "title": "Elite chess - soon to be child's play?",
           "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-15T23:55:00.000Z"
-        },
-        {
-          "title": "Vishy's verdict",
-          "link": "https://en.chessbase.com/post/vishy-s-verdict",
-          "summary": "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-15T15:28:33.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-16T16:54:50.000Z"
-        },
-        {
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-16T16:46:13.000Z"
-        },
-        {
-          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+          "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T16:20:50.000Z"
+          "publishedAt": "2026-12-17T00:24:27.000Z"
         },
         {
-          "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-          "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+          "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+          "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+          "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T16:15:23.000Z"
+          "publishedAt": "2026-12-17T00:24:05.000Z"
         },
         {
-          "title": "International coalition appeals to church leaders to act on Palestine",
-          "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-          "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+          "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-16T16:14:11.000Z"
+          "publishedAt": "2026-12-17T00:21:08.000Z"
+        },
+        {
+          "title": "Another miserable night in Gaza",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+          "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-17T00:07:52.000Z"
+        },
+        {
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+          "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-17T00:00:00.000Z"
         }
       ]
     },
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-16T17:38:52.686Z",
+    "generatedAt": "2026-12-17T00:39:15.622Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 13h 21m"
     },
     "forecast": [
-      {
-        "date": "2026-12-16",
-        "day": "Wed",
-        "dayOfMonth": 16,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-17",
         "day": "Thu",
         "dayOfMonth": 17,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-18",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-19",
         "day": "Sat",
         "dayOfMonth": 19,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-20",
         "day": "Sun",
         "dayOfMonth": 20,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-21",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-23",
+        "day": "Wed",
+        "dayOfMonth": 23,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Sat 19, 09:00–12:00"
+        "etr": "Sun 20, 09:00–12:00"
       }
     ],
     "reliability": {
