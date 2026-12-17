@@ -1,11 +1,43 @@
 {
-  "generatedAt": "2026-12-17T10:38:50.809Z",
-  "edition": "Updated 12:38 SAST — Thu, 17 Dec",
+  "generatedAt": "2026-12-17T18:07:16.788Z",
+  "edition": "Updated 20:07 SAST — Thu, 17 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Speed Chess Championship live: Keymer vs Abdusattorov",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
+          "summary": "Vincent Keymer and Nodirbek Abdusattorov are among the world's best players and have faced each other many times. Now they meet online in the round of 16 of the Speed Chess Championship. Can Keymer win against the…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-17T18:30:00.000Z"
+        },
+        {
+          "title": "Join The 2027 Chess.com Improvement Challenge And Reach Your Chess Goals",
+          "link": "https://www.chess.com/news/view/announcing-2027-chesscom-improvement-challenge",
+          "summary": "New Year is almost here, and with it comes a great opportunity to set your chess goals for 2027. Whether you want to break your rating record, build a study habit, or just stop hanging pieces, joining the Chess.com…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-12-17T16:00:00.000Z"
+        },
+        {
+          "title": "Speed Chess Championship live: Movahed challenges Carlsen",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
+          "summary": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-17T14:45:00.000Z"
+        },
+        {
+          "title": "Sindarov Shows World Championship Form To Beat Caruana; Lazavik In Semis",
+          "link": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa",
+          "summary": "World Champion Javokhir Sindarov said \"I love to play online chess\" as he began his post-title chess life with a 13.5-8.5 victory over world number-two GM Fabiano Caruana. A mid-match streak of 7/8 was ultimately…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-12-17T02:36:00.000Z"
+        },
         {
           "title": "Jon Speelman: Learning through teaching",
           "link": "https://en.chessbase.com/post/speelman-agony-246",
@@ -13,38 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-16T22:05:00.000Z"
-        },
-        {
-          "title": "Elite chess - soon to be child's play?",
-          "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
-          "summary": "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-16T14:00:00.000Z"
-        },
-        {
-          "title": "Karpov, 75, on the greatest players in chess history",
-          "link": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
-          "summary": "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-16T11:21:14.000Z"
-        },
-        {
-          "title": "Chess, intelligence and the business of overpromising",
-          "link": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
-          "summary": "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-16T07:00:00.000Z"
-        },
-        {
-          "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
-          "link": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
-          "summary": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-15T23:55:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-          "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-          "summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-17T10:22:54.000Z"
-        },
-        {
-          "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-          "summary": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-17T10:20:52.000Z"
-        },
-        {
-          "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-          "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-          "summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-17T10:20:38.000Z"
-        },
-        {
-          "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-          "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-          "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-17T10:10:11.000Z"
+          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+          "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-17T17:46:04.000Z"
         },
         {
           "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-          "summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+          "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-17T10:07:29.000Z"
+          "publishedAt": "2026-12-17T17:37:09.000Z"
+        },
+        {
+          "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+          "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+          "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-17T16:51:48.000Z"
+        },
+        {
+          "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+          "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+          "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-17T16:50:34.000Z"
+        },
+        {
+          "title": "Landslide in Peru’s Andean region kills at least 13",
+          "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+          "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-17T16:43:08.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Siya, Sacha back for Stormers",
-          "link": "https://www.sarugbymag.co.za/siya-sacha-back-stormers/",
-          "summary": "Siya Kolisi and Sacha Feinberg-Mngomezulu’s returns headline a new-look Stormers 23 for Saturday’s derby against the Lions at Cape Town Stadium in round seven of the URC. The post Siya, Sacha back for Stormers appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2633563-e1797495124282.jpg",
+          "title": "Gustard slapped with Stick punishment",
+          "link": "https://www.sarugbymag.co.za/gustard-slapped-stick-punishment/",
+          "summary": "Stade Français coach Paul Gustard’s fate has been decided by the EPCR following a misconduct complaint for criticising a match official during an Investec Champions Cup game. The post Gustard slapped with Stick…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/RDR_7788-e1797528624157.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-17T10:04:45.000Z"
+          "publishedAt": "2026-12-17T17:39:29.000Z"
         },
         {
-          "title": "Weekend teams",
-          "link": "https://www.sarugbymag.co.za/weekend-teams-52/",
-          "summary": "Check out the match 23s for Saturday's South African URC derbies. The post Weekend teams appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/09/URC-Team-Announcements.jpg",
+          "title": "Snyman sounds ‘Robertson Express’ warning",
+          "link": "https://www.sarugbymag.co.za/snyman-sounds-robertson-express-warning/",
+          "summary": "The Stormers have a plan to unleash Lleyton Davids on the Lions after the rookie speedster earned a second start in his first URC derby. The post Snyman sounds ‘Robertson Express’ warning appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2659640-e1797522217601.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-17T09:50:04.000Z"
+          "publishedAt": "2026-12-17T15:27:24.000Z"
         },
         {
-          "title": "Superbru: Stormers or Lions? Sharks or Bulls?",
-          "link": "https://www.sarugbymag.co.za/superbru-stormers-or-lions-sharks-or-bulls/",
-          "summary": "The SA Rugby magazine team's predictions for round seven of the URC, which includes two big South African derbies on Saturday. The post Superbru: Stormers or Lions? Sharks or Bulls? appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661536-e1797500071823.jpg",
+          "title": "‘Mature’ Muller keen to get stuck in",
+          "link": "https://www.sarugbymag.co.za/mature-muller-keen-get-stuck/",
+          "summary": "Captain Ruhan Nel and backline guru Dawie Snyman back Stormers centre Markus Muller to take what he learned with the Boks and apply it to the opportunities that lie ahead. The post ‘Mature’ Muller keen to get stuck in…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2639637-e1797512713431.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-17T09:35:16.000Z"
+          "publishedAt": "2026-12-17T14:38:42.000Z"
         },
         {
-          "title": "Bok duo set for Japanese club debuts",
-          "link": "https://www.sarugbymag.co.za/bok-duo-set-for-japanese-club-debuts/",
-          "summary": "Two Springboks will get their first taste of Japan Rugby League One this weekend. The post Bok duo set for Japanese club debuts appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/2292885760-e1797499464356.jpg",
+          "title": "Lions debut for Danny K in derby",
+          "link": "https://www.sarugbymag.co.za/lions-debut-danny-k-derby/",
+          "summary": "Daniel Kasende will make his first appearance for the Lions on Saturday, with Ivan van Rooyen tweaking his lineup to face the Stormers after several players passed fit. The post Lions debut for Danny K in derby appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/2195119409-e1797513136294.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-17T09:28:02.000Z"
+          "publishedAt": "2026-12-17T13:31:18.000Z"
         },
         {
-          "title": "Watch: Biggest rugby hits of 2026",
-          "link": "https://www.sarugbymag.co.za/watch-biggest-rugby-hits-of-2026/",
-          "summary": "These bone-rattling tackles stopped ball-carriers in their tracks. The post Watch: Biggest rugby hits of 2026 appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jesse-Kriel-Louis-Bielle-Biarrey-13-Nov-2026-David-Rogers-Getty-Images-e1797496274692.jpg",
+          "title": "JP banks on Bok bench power",
+          "link": "https://www.sarugbymag.co.za/jp-banks-on-bok-bench-power/",
+          "summary": "Sharks coach JP Pietersen has explained why Springbok props Ox Nché and Thomas du Toit will be used as substitutes against the Bulls at Kings Park on Saturday. The post JP banks on Bok bench power appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ox-Nche-Thomas-du-Toit-14-December-2026-Steve-Haag-Gallo-Images-e1797513095149.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-17T08:35:49.000Z"
+          "publishedAt": "2026-12-17T13:25:01.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Openers hand England dominant start",
-          "link": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
-          "summary": "Ben Duckett and Emilio Gay both pass fifty as visitors reach lunch unscathed on first day",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426400/426427.jpg",
+          "title": "Tribe relishes Test debut, bat raise, bruises and all",
+          "link": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+          "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426804.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-17T10:34:42.000Z"
+          "publishedAt": "2026-12-17T18:04:41.000Z"
+        },
+        {
+          "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+          "link": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
+          "summary": "England squander 173-run start without loss in face of quick's six-wicket haul",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426814.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-17T16:16:37.000Z"
         },
         {
           "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-16T08:08:14.000Z"
-        },
-        {
-          "title": "Shukri Conrad pleased Marco Jansen chose country over club",
-          "link": "https://www.cricinfo.com/ci/content/story/1567116.html?ex_cid=OTC-RSS",
-          "summary": "The IPL auction takes place on the eve of the first Test between South Africa and England, and several players have skin in the game",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/424600/424664.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-15T15:04:28.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-17T10:38:50.849Z",
+    "generatedAt": "2026-12-17T18:07:16.836Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 21m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
