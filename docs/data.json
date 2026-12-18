@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-18T10:07:27.836Z",
-  "edition": "Updated 12:07 SAST — Fri, 18 Dec",
+  "generatedAt": "2026-12-18T17:55:11.875Z",
+  "edition": "Updated 19:55 SAST — Fri, 18 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
+          "summary": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-18T18:15:00.000Z"
+        },
+        {
+          "title": "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance",
+          "link": "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16",
+          "summary": "The recently crowned world champion Javokhir Sindarov defeated Fabiano Caruana 13½–8½ in the Speed Chess Championship, winning all three segments of their match to set up a quarterfinal encounter with Alireza Firouzja.…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-18T15:00:00.000Z"
+        },
         {
           "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
           "link": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-17T14:45:00.000Z"
-        },
-        {
-          "title": "Jon Speelman: Learning through teaching",
-          "link": "https://en.chessbase.com/post/speelman-agony-246",
-          "summary": "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-16T22:05:00.000Z"
-        },
-        {
-          "title": "Elite chess - soon to be child's play?",
-          "link": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
-          "summary": "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-16T14:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-18T09:47:36.000Z"
-        },
-        {
-          "title": "India mine blast exposes safety lapses as death toll climbs",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-          "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+          "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+          "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T09:45:03.000Z"
+          "publishedAt": "2026-12-18T17:38:45.000Z"
         },
         {
-          "title": "In the country that renamed Christmas, what place is left for the Church?",
-          "link": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-          "summary": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
+          "title": "Belgian forgery investigators seize thousands of artworks",
+          "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+          "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T09:34:04.000Z"
+          "publishedAt": "2026-12-18T17:04:16.000Z"
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-18T09:30:56.000Z"
-        },
-        {
-          "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-          "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-          "summary": "Journalists and police attacked as new government says former PM bears responsibility for 'rampant' violence.",
+          "title": "Shootout in Glenville: Uncovered",
+          "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+          "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T09:12:12.000Z"
+          "publishedAt": "2026-12-18T17:00:00.000Z"
+        },
+        {
+          "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+          "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-18T16:35:11.000Z"
+        },
+        {
+          "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+          "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+          "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-18T16:34:30.000Z"
         }
       ]
     },
@@ -98,6 +98,22 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Boogieman bides his Bok time",
+          "link": "https://www.sarugbymag.co.za/boogieman-bides-his-bok-time/",
+          "summary": "Jurenzo Julius has his sights set on becoming a Springbok, but the Sharks centre is determined to make sure he is ready for the step up. The post Boogieman bides his Bok time appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2661214-e1797605634574.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-18T14:59:03.000Z"
+        },
+        {
+          "title": "France ‘peaking at right time’ but ‘not all doom and gloom’ for Springboks and All Blacks",
+          "link": "https://www.planetrugby.com/news/international-rugby-power-rankings",
+          "summary": "How the international power rankings look at the end of 2026.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/18124823/2026-international-power-rankings-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-18T13:15:49.000Z"
+        },
         {
           "title": "JP backs brotherly bond",
           "link": "https://www.sarugbymag.co.za/jp-backs-brotherly-bond/",
@@ -121,22 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Handre-Pollard-Bulls-28-February-2026-Anton-Geyser-Gallo-Images-e1797521939763.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-18T04:10:41.000Z"
-        },
-        {
-          "title": "Ruhan looks north for festive riposte",
-          "link": "https://www.sarugbymag.co.za/ruhan-looks-north-festive-riposte/",
-          "summary": "With Christmas approaching and two losses behind them, skipper Ruhan Nel is counting on renewed energy and focus to get the Stormers back to winning ways. The post Ruhan looks north for festive riposte appeared first on…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/PF1_6636-e1797525420709.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-18T04:00:26.000Z"
-        },
-        {
-          "title": "Watch: Best tries of 2026",
-          "link": "https://www.sarugbymag.co.za/watch-best-tries-2026/",
-          "summary": "Springbok flyhalf Sacha Feinberg-Mngomezulu’s sensational effort against Italy features in this selection of 32 unforgettable tries from the past year. The post Watch: Best tries of 2026 appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Sacha-Feinberg-Mngomezulu-7-November-2026-Valerio-Pennicino-Getty-Images-e1794055317783.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-18T03:55:04.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Ollie Robinson frustrates South Africa on second morning",
+          "title": "England in control after Baker spearheads ruthless bowling display",
           "link": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-          "summary": "Ollie Robinson finished 47 not out, putting on 30 quick runs with Sonny Baker to take England's first-innings to 372",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426836.jpg",
+          "summary": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426862.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-18T09:12:34.000Z"
+          "publishedAt": "2026-12-18T17:20:32.000Z"
+        },
+        {
+          "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+          "link": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
+          "summary": "Poor displays at Wanderers compounded by becoming 'global story within the game', says KP",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426864.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-18T13:56:18.000Z"
         },
         {
           "title": "Tribe relishes Test debut, bat raise, bruises and all",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426700/426744.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-16T16:18:44.000Z"
-        },
-        {
-          "title": "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss",
-          "link": "https://www.cricinfo.com/ci/content/story/1567348.html?ex_cid=OTC-RSS",
-          "summary": "South Africa allrounder available across formats throughout summer",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/417000/417058.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-16T16:12:51.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-18T10:07:27.878Z",
+    "generatedAt": "2026-12-18T17:55:11.942Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 53m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
