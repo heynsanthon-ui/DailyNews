@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-19T15:14:27.351Z",
-  "edition": "Updated 17:14 SAST — Sat, 19 Dec",
+  "generatedAt": "2026-12-19T19:23:24.020Z",
+  "edition": "Updated 21:23 SAST — Sat, 19 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
+          "link": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
+          "summary": "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12½–10½ to advance to the semifinals, which will be held in…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-19T16:20:00.000Z"
+        },
         {
           "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
           "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "Chess.com",
           "publishedAt": "2026-12-18T21:30:35.000Z"
-        },
-        {
-          "title": "Yakubboev, Mohammadi Qualify For Freestyle World Championship",
-          "link": "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
-          "summary": "GM Nodirbek Yakubboev and WIM Melika Mohammadi qualified for the 2027 Freestyle World Championships on December 18, winning the Finals of the knockout section of the 2026 Freestyle Friday Championship (FFC). In the…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-12-18T20:40:38.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-19T19:12:38.000Z"
+        },
+        {
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-19T19:07:20.000Z"
+        },
+        {
+          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+          "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+          "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-19T18:04:30.000Z"
+        },
+        {
+          "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+          "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+          "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-19T17:52:54.000Z"
+        },
+        {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-19T15:05:05.000Z"
-        },
-        {
-          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-          "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T14:30:00.000Z"
-        },
-        {
-          "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-          "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-          "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T14:28:08.000Z"
-        },
-        {
-          "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-          "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T14:07:34.000Z"
-        },
-        {
-          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-          "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T13:41:45.000Z"
+          "publishedAt": "2026-12-19T17:22:40.000Z"
         }
       ]
     },
@@ -99,12 +99,36 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "LIVE: Stormers vs Lions",
-          "link": "https://www.sarugbymag.co.za/live-stormers-vs-lions-7/",
-          "summary": "Follow the live action as the Stormers clash with the Lions in Cape Town. #URC The post LIVE: Stormers vs Lions appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Stormers-vs-Lions-LIVE.jpg",
+          "title": "Dobbo, Ruhan hail ‘Robertson Express’",
+          "link": "https://www.sarugbymag.co.za/dobbo-ruhan-hail-robertson-express/",
+          "summary": "Stormers coach John Dobson and captain Ruhan Nel say there's no telling how good Lleyton Davids could become after a dream home debut for the small-town speedster. The post Dobbo, Ruhan hail ‘Robertson Express’ appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-19-December-2026-Cole-Cruickshank-Gallo-Images-e1797704104568.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T13:35:17.000Z"
+          "publishedAt": "2026-12-19T18:16:29.000Z"
+        },
+        {
+          "title": "Sacha’s game ‘exceptional’ for Cash",
+          "link": "https://www.sarugbymag.co.za/cash-sachas-game-management-exceptional/",
+          "summary": "Lions coach Ivan van Rooyen credited Sacha Feinberg-Mngomezulu’s role in the Stormers’ 57-15 win at Cape Town Stadium on Saturday. The post Sacha’s game ‘exceptional’ for Cash appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-19-December-2026-Ashley-Vlotman-Gallo-Images-e1797701821503.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T17:41:38.000Z"
+        },
+        {
+          "title": "LIVE: Sharks vs Bulls",
+          "link": "https://www.sarugbymag.co.za/live-sharks-vs-bulls-9/",
+          "summary": "Follow the live action as the Sharks clash with the Bulls at Kings Park. #URC The post LIVE: Sharks vs Bulls appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sharks-vs-Bulls-LIVE.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T16:05:48.000Z"
+        },
+        {
+          "title": "Lleyton lashes Lions in Stormers romp",
+          "link": "https://www.sarugbymag.co.za/lleyton-lashes-lions-in-stormers-romp/",
+          "summary": "Speedster Lleyton Davids scored four tries in the Stormers’ convincing bonus-point win against the Lions at Cape Town Stadium on Saturday. The post Lleyton lashes Lions in Stormers romp appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-Stormers-19-Dec-2026-e1797694967166.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T15:50:52.000Z"
         },
         {
           "title": "Watch: No Christmas turkey for Saffa coach",
@@ -113,30 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Johann-van-Graan-Christmas-plans-e1797682572865.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-19T12:16:57.000Z"
-        },
-        {
-          "title": "Watch: Fans by the busload for ‘Robertson Express’",
-          "link": "https://www.sarugbymag.co.za/watch-fans-by-the-busload-for-robertson-express/",
-          "summary": "Rugby fans from Bonnievale wait for a bus to Cape Town to watch Lleyton Davids make his first home appearance for the Stormers. The post Watch: Fans by the busload for ‘Robertson Express’ appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-fans-Bonnievale-e1797681767130.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T12:03:36.000Z"
-        },
-        {
-          "title": "Phepsi never goes flat in SA derbies",
-          "link": "https://www.sarugbymag.co.za/phepsi-never-goes-flat-in-sa-derbies/",
-          "summary": "Phepsi Buthelezi will have played in all 35 of the Sharks’ URC derbies when he takes to the field against the Bulls at Kings Park on Saturday. The post Phepsi never goes flat in SA derbies appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Phepsi-Buthelezi-Inpho-e1797670504691.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T09:00:29.000Z"
-        },
-        {
-          "title": "Rennie’s All Blacks get a B+",
-          "link": "https://www.sarugbymag.co.za/rennies-blacks-get-b/",
-          "summary": "NZ Rugby chairman David Kirk has assessed Dave Rennie’s first season in charge of the All Blacks and backed the team to do better in 2027. The post Rennie’s All Blacks get a B+ appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/All-Blacks-17-October-2026-Mark-Kolbe-Getty-Images-e1793680071860.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T06:16:00.000Z"
         }
       ]
     },
@@ -145,28 +145,28 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "India opt to bat in Cape Town's first women's ODI in 17 years",
-          "link": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
-          "summary": "Both teams were unchanged for the second ODI, with India 1-0 up in the three-match series",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
+          "title": "'We've waited so long for a player like this' - SA coach on Marques Ackerman",
+          "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
+          "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426937.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T14:47:09.000Z"
+          "publishedAt": "2026-12-19T18:42:54.000Z"
         },
         {
-          "title": "England declare with 550-run lead after Joe Root makes 148 not out",
-          "link": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
-          "summary": "England captain leads from the front with 42nd hundred, and first since death of grandfather, aged 91",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426899.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T13:05:39.000Z"
-        },
-        {
-          "title": "Lhuan-dre Pretorius to bat despite fracturing thumb",
+          "title": "Pretorius ruled out of series as SA back struggling Markram",
           "link": "https://www.cricinfo.com/ci/content/story/1567670.html?ex_cid=OTC-RSS",
-          "summary": "Cricket South Africa statement confirms he won't field for the remainder of the match",
+          "summary": "20-year-old will bat at the Wanderers if needed but fractured thumb means he's out of Boxing Day and New Year Tests",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426904.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T11:38:00.000Z"
+          "publishedAt": "2026-12-19T17:38:31.000Z"
+        },
+        {
+          "title": "Ackerman dares to dream after Root ton sets lofty target",
+          "link": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
+          "summary": "Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426915.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-19T17:34:22.000Z"
         },
         {
           "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
@@ -174,15 +174,15 @@
           "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T09:21:15.000Z"
+          "publishedAt": "2026-12-19T17:32:44.000Z"
         },
         {
-          "title": "England in control after Baker spearheads ruthless bowling display",
-          "link": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-          "summary": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426862.jpg",
+          "title": "India opt to bat in Cape Town's first women's ODI in 17 years",
+          "link": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
+          "summary": "Both teams were unchanged for the second ODI, with India 1-0 up in the three-match series",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-18T17:20:32.000Z"
+          "publishedAt": "2026-12-19T14:47:09.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-19T15:14:27.400Z",
+    "generatedAt": "2026-12-19T19:23:24.069Z",
     "status": {
-      "level": "active",
-      "label": "🔴 Planned Maintenance In Progress"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
