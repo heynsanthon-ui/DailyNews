@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-18T22:30:48.612Z",
-  "edition": "Morning Edition — Sat, 19 Dec",
+  "generatedAt": "2026-12-19T09:41:57.866Z",
+  "edition": "Updated 11:41 SAST — Sat, 19 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
+          "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
+          "summary": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-19T06:10:00.000Z"
+        },
         {
           "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
           "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-17T18:30:00.000Z"
-        },
-        {
-          "title": "Speed Chess Championship live: Movahed challenges Carlsen",
-          "link": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
-          "summary": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-17T14:45:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "China launches new remote sensing satellite",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-          "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T22:02:14.000Z"
+          "publishedAt": "2026-12-19T08:55:02.000Z"
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-18T21:45:15.000Z"
-        },
-        {
-          "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
-          "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-          "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+          "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+          "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+          "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T21:38:49.000Z"
+          "publishedAt": "2026-12-19T08:53:59.000Z"
         },
         {
-          "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-          "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+          "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+          "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T21:34:12.000Z"
+          "publishedAt": "2026-12-19T08:41:21.000Z"
         },
         {
-          "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-          "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-          "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+          "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+          "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+          "summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-18T21:29:35.000Z"
+          "publishedAt": "2026-12-19T08:31:49.000Z"
+        },
+        {
+          "title": "Somali refugees in the US face deportation under new plans",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+          "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-19T08:27:11.000Z"
         }
       ]
     },
@@ -98,6 +98,30 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Phepsi never goes flat in SA derbies",
+          "link": "https://www.sarugbymag.co.za/phepsi-never-goes-flat-in-sa-derbies/",
+          "summary": "Phepsi Buthelezi will have played in all 35 of the Sharks’ URC derbies when he takes to the field against the Bulls at Kings Park on Saturday. The post Phepsi never goes flat in SA derbies appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Phepsi-Buthelezi-Inpho-e1797670504691.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T09:00:29.000Z"
+        },
+        {
+          "title": "Rennie’s All Blacks get a B+",
+          "link": "https://www.sarugbymag.co.za/rennies-blacks-get-b/",
+          "summary": "NZ Rugby chairman David Kirk has assessed Dave Rennie’s first season in charge of the All Blacks and backed the team to do better in 2027. The post Rennie’s All Blacks get a B+ appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/All-Blacks-17-October-2026-Mark-Kolbe-Getty-Images-e1793680071860.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T06:16:00.000Z"
+        },
+        {
+          "title": "Watch: Best side-steps of 2026",
+          "link": "https://www.sarugbymag.co.za/watch-best-side-steps-2026/",
+          "summary": "The hot-stepping Cheslin Kolbe headlines this compilation of fleet-footed attackers leaving defenders for dead. The post Watch: Best side-steps of 2026 appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Best-side-steps-of-2026.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-19T05:30:13.000Z"
+        },
         {
           "title": "Boogieman bides his Bok time",
           "link": "https://www.sarugbymag.co.za/boogieman-bides-his-bok-time/",
@@ -113,30 +137,6 @@
           "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/18124823/2026-international-power-rankings-120x120.jpg",
           "source": "Planet Rugby",
           "publishedAt": "2026-12-18T13:15:49.000Z"
-        },
-        {
-          "title": "JP backs brotherly bond",
-          "link": "https://www.sarugbymag.co.za/jp-backs-brotherly-bond/",
-          "summary": "Sharks coach JP Pietersen hopes the Hendrikse brothers will \"do their thing\" in Saturday's URC derby against the Bulls at Kings Park. The post JP backs brotherly bond appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jaden-Hendrikse-Jordan-Hendrikse-14-December-2026-Steve-Haag-Gallo-Images-e1797571392832.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-18T05:25:48.000Z"
-        },
-        {
-          "title": "Ackers not panicking over De Wet’s exit",
-          "link": "https://www.sarugbymag.co.za/ackers-no-panic-de-wets-exit/",
-          "summary": "The Bulls won’t be rushing to sign any new scrumhalves in the wake of Paul de Wet’s decision to join Stade Français next season. The post Ackers not panicking over De Wet’s exit appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Paul-de-Wet-5-December-2026-Alche-Greeff-Gallo-Images--e1797569810969.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-18T05:02:17.000Z"
-        },
-        {
-          "title": "No festive favours in SA derbies",
-          "link": "https://www.sarugbymag.co.za/no-festive-favours-sa-derbies/",
-          "summary": "Saturday's URC derbies will showcase South African rugby's exceptional depth and the fierce domestic rivalries that underpin the Springboks' competitiveness, writes @mark_keohane The post No festive favours in SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Handre-Pollard-Bulls-28-February-2026-Anton-Geyser-Gallo-Images-e1797521939763.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-18T04:10:41.000Z"
         }
       ]
     },
@@ -145,12 +145,12 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+          "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
           "link": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
           "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-18T18:12:15.000Z"
+          "publishedAt": "2026-12-19T09:21:15.000Z"
         },
         {
           "title": "England in control after Baker spearheads ruthless bowling display",
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-18T22:30:48.685Z",
+    "generatedAt": "2026-12-19T09:41:57.938Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 4h 18m"
     },
     "forecast": [
-      {
-        "date": "2026-12-18",
-        "day": "Fri",
-        "dayOfMonth": 18,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-19",
         "day": "Sat",
         "dayOfMonth": 19,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-20",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-21",
         "day": "Mon",
         "dayOfMonth": 21,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-22",
         "day": "Tue",
         "dayOfMonth": 22,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-23",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-25",
+        "day": "Fri",
+        "dayOfMonth": 25,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Mon 21, 09:00–12:00"
+        "etr": "Tue 22, 09:00–12:00"
       }
     ],
     "reliability": {
