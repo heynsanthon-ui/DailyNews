@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-20T09:47:22.226Z",
-  "edition": "Updated 11:47 SAST — Sun, 20 Dec",
+  "generatedAt": "2026-12-20T15:27:58.759Z",
+  "edition": "Updated 17:27 SAST — Sun, 20 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Shant Sargsyan takes first place at Karen Asrian Memorial",
+          "link": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
+          "summary": "Shant Sargsyan won the 16th edition of the Karen Asrian Memorial, a ten-player rapid tournament held on 17–18 December in Yerevan. Sargsyan scored an undefeated 7/9 to finish a full point ahead of Zaven Andriasian, with…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-20T16:00:00.000Z"
+        },
+        {
+          "title": "Review: New releases in November!",
+          "link": "https://en.chessbase.com/post/review-new-releases-in-november",
+          "summary": "The end of the year brings a range of interesting new releases to the ChessBase Shop. ChessBase ’27, ChessBase for Mac and the new databases offer powerful tools for analysis, opening preparation and game searches. New…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "title": "Gashimov Memorial: Niemann and Tabatabaei a point ahead",
+          "link": "https://en.chessbase.com/post/gashimov-memorial-2026-1",
+          "summary": "Hans Niemann and Amin Tabatabaei emerged as the early co-leaders at the Vugar Gashimov Memorial in Shusha, Azerbaijan. Both grandmasters scored two wins and three draws in Saturday's five rapid rounds, leaving them a…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-20T10:50:00.000Z"
+        },
         {
           "title": "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines",
           "link": "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-19T20:45:00.000Z"
-        },
-        {
-          "title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
-          "link": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
-          "summary": "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12½–10½ to advance to the semifinals, which will be held in…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-19T16:20:00.000Z"
-        },
-        {
-          "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
-          "link": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
-          "summary": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-19T06:10:00.000Z"
-        },
-        {
-          "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
-          "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
-          "summary": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-18T18:15:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+          "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+          "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T15:03:17.000Z"
+        },
+        {
+          "title": "Explosion near Tehran kills two in suspected assassination",
+          "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+          "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T14:58:40.000Z"
+        },
+        {
+          "title": "Nine Months of Lies",
+          "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+          "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T14:51:39.000Z"
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-20T09:37:08.000Z"
+          "publishedAt": "2026-12-20T14:42:11.000Z"
         },
         {
-          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-          "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T09:24:33.000Z"
-        },
-        {
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-20T09:24:29.000Z"
-        },
-        {
-          "title": "Belgian students protest police brutality and tuition fees",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-          "summary": "Belgian students protest police brutality and tuition fees",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T09:20:18.000Z"
-        },
-        {
-          "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-          "link": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-          "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T09:18:24.000Z"
+          "publishedAt": "2026-12-20T14:38:23.000Z"
         }
       ]
     },
@@ -98,6 +98,22 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "James Lowe and Springboks speedster make effective debuts while Mark Nawaqanitawase seals victory – Japan Rugby League One round-up",
+          "link": "https://www.planetrugby.com/news/james-lowe-and-springboks-speedster-make-effective-debuts-while-mark-nawaqanitawase-seals-victory-japan-rugby-league-one-round-up",
+          "summary": "Multiple debuts occurred in the Japan Rugby League One Divisions this weekend, including James Lowe and Aphelele Fassi.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/20121333/James-Lowe-and-Springboks-speedster-make-effective-debuts-while-Mark-Nawaqanitawase-seals-victory-Japan-Rugby-League-One-round-up-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-20T12:26:53.000Z"
+        },
+        {
+          "title": "‘Magic’ Sacha Feinberg-Mngomezulu praised as Stormers boss reveals what made Springboks star ‘happy and engaged’",
+          "link": "https://www.planetrugby.com/news/magic-sacha-feinberg-mngomezulu-praised-as-stormers-boss-reveals-what-made-springboks-star-happy-and-engaged",
+          "summary": "Sacha Feinberg-Mngomezulu was absolutely superb in the Stormers' victory over the Lions.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/20113411/Sacha-Feinberg-Mngomezulu-and-John-Dobson-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-20T11:47:10.000Z"
+        },
         {
           "title": "Ackers: Bulls’ win worth the wait",
           "link": "https://www.sarugbymag.co.za/ackers-bulls-win-worth-wait/",
@@ -121,22 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667757-e1797742662851.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-20T04:35:45.000Z"
-        },
-        {
-          "title": "Davids: Hat-trick try one of my best",
-          "link": "https://www.sarugbymag.co.za/davids-hat-trick-try-one-of-my-best/",
-          "summary": "Stormers wing Lleyton Davids singled out the third of his four tries after Saturday’s 57-15 demolition of the Lions at Cape Town Stadium. The post Davids: Hat-trick try one of my best appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-celebrates-19-Dec-2026-Stormers-Rugby-e1797744155547.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-20T04:20:44.000Z"
-        },
-        {
-          "title": "Boks’ 2026 defined by series win",
-          "link": "https://www.sarugbymag.co.za/boks-2026-defined-by-series-win/",
-          "summary": "The Springboks' series victory against the All Blacks should not be overshadowed by their disappointing end to the Test season, writes @mark_keohane The post Boks’ 2026 defined by series win appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/09/Springboks-celebrate-Greatest-Rivalry-Richard-Nichols-NurPhoto-Getty-Images-e1789389189809.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-20T03:55:08.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "'We've waited so long for a player like this' - SA coach on Marques Ackerman",
+          "title": "Atkinson, Robinson seal statement win for England",
+          "link": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
+          "summary": "Tourists launch new era with 218-run victory inside four days at the Wanderers",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426995.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-20T15:01:38.000Z"
+        },
+        {
+          "title": "'We've waited so long for a player like this' - Conrad on Ackerman",
           "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
           "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426937.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-20T07:30:10.000Z"
+          "publishedAt": "2026-12-20T13:09:46.000Z"
         },
         {
           "title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426915.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-19T17:34:22.000Z"
-        },
-        {
-          "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-          "link": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-          "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T17:32:44.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-20T09:47:22.284Z",
+    "generatedAt": "2026-12-20T15:27:58.821Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 4h 13m"
+      "level": "active",
+      "label": "🔴 Planned Maintenance In Progress"
     },
     "forecast": [
       {
