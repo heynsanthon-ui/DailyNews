@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-19T19:23:24.020Z",
-  "edition": "Updated 21:23 SAST — Sat, 19 Dec",
+  "generatedAt": "2026-12-20T09:47:22.226Z",
+  "edition": "Updated 11:47 SAST — Sun, 20 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines",
+          "link": "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines",
+          "summary": "GM Aram Hakobyan's two-volume Marshall Repertoire gives Black a complete answer to the Closed Ruy Lopez, built for a time when many White players try to avoid the Marshall Gambit. Volume 1 covers the main lines: the…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-20T07:00:00.000Z"
+        },
+        {
+          "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
+          "link": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
+          "summary": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-19T20:45:00.000Z"
+        },
         {
           "title": "Speed Chess Championship: Carlsen knocks out Abdusattorov",
           "link": "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
@@ -23,28 +39,12 @@
           "publishedAt": "2026-12-19T06:10:00.000Z"
         },
         {
-          "title": "Carlsen Punches Ticket To London, Edges Out Abdusattorov",
-          "link": "https://www.chess.com/news/view/2026-speed-chess-championship-qf-carlsen-abdusattorov",
-          "summary": "GM Magnus Carlsen defeated GM Nodirbek Abdusattorov 12.5-10.5 in the Speed Chess Championship XI Quarterfinals to secure his spot in the Live Finals, which take place in London on February 5-7. Carlsen earned…",
+          "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
+          "summary": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever…",
           "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-12-19T03:47:00.000Z"
-        },
-        {
-          "title": "Nikolashvili Dominates Fog Of War Championship",
-          "link": "https://www.chess.com/news/view/2026-fog-of-war-championship-nikolashvili-wins",
-          "summary": "FM Giorgi Nikolashvili triumphed at the Chess.com Fog of War Championship 2026, defeating Rallabandi Vamsi Kiran with a clean 3-0 score in the Grand Final of the final event of the Chess.com Community Championship…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-12-19T03:00:00.000Z"
-        },
-        {
-          "title": "Nakamura Takes 5th Straight 3 0 Thursday; Usov, Xiao Take Their 1st",
-          "link": "https://www.chess.com/news/view/nakamura-usov-xiao-3-0-thursday-12-17-2026",
-          "summary": "GM Hikaru Nakamura started the December 17 3 0 Thursday tournaments with a win, his fifth of the month and 13th overall. 16-year-old IM Aleksandr Usov took his first 3 0 Thursday title in the second tournament, followed…",
-          "image": null,
-          "source": "Chess.com",
-          "publishedAt": "2026-12-18T21:30:35.000Z"
+          "source": "ChessBase",
+          "publishedAt": "2026-12-18T18:15:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-19T19:12:38.000Z"
+          "publishedAt": "2026-12-20T09:37:08.000Z"
         },
         {
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-19T19:07:20.000Z"
-        },
-        {
-          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-          "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-          "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T18:04:30.000Z"
+          "publishedAt": "2026-12-20T09:24:33.000Z"
         },
         {
-          "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-          "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-          "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-20T09:24:29.000Z"
+        },
+        {
+          "title": "Belgian students protest police brutality and tuition fees",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+          "summary": "Belgian students protest police brutality and tuition fees",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-19T17:52:54.000Z"
+          "publishedAt": "2026-12-20T09:20:18.000Z"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-19T17:22:40.000Z"
+          "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+          "link": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+          "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T09:18:24.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Dobbo, Ruhan hail ‘Robertson Express’",
-          "link": "https://www.sarugbymag.co.za/dobbo-ruhan-hail-robertson-express/",
-          "summary": "Stormers coach John Dobson and captain Ruhan Nel say there's no telling how good Lleyton Davids could become after a dream home debut for the small-town speedster. The post Dobbo, Ruhan hail ‘Robertson Express’ appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-19-December-2026-Cole-Cruickshank-Gallo-Images-e1797704104568.jpg",
+          "title": "Ackers: Bulls’ win worth the wait",
+          "link": "https://www.sarugbymag.co.za/ackers-bulls-win-worth-wait/",
+          "summary": "Coach Johan Ackermann says an accurate first-half performance laid the foundation for the Bulls' 23-14 win at King’s Park on Saturday. The post Ackers: Bulls’ win worth the wait appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Curwin-Bosch-19-Dec-2026-Vodacom-Bulls-e1797746065393.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T18:16:29.000Z"
+          "publishedAt": "2026-12-20T06:01:57.000Z"
         },
         {
-          "title": "Sacha’s game ‘exceptional’ for Cash",
-          "link": "https://www.sarugbymag.co.za/cash-sachas-game-management-exceptional/",
-          "summary": "Lions coach Ivan van Rooyen credited Sacha Feinberg-Mngomezulu’s role in the Stormers’ 57-15 win at Cape Town Stadium on Saturday. The post Sacha’s game ‘exceptional’ for Cash appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-19-December-2026-Ashley-Vlotman-Gallo-Images-e1797701821503.jpg",
+          "title": "JP: Mentally ready Bulls outsmarted us",
+          "link": "https://www.sarugbymag.co.za/jp-mentally-ready-bulls-outsmarted-us/",
+          "summary": "Coach JP Pietersen says the Sharks' inability to kick for territory in wet conditions, two yellow cards and a late lost lineout proved costly in his side's 23-14 defeat to the Bulls at Kings Park. The post JP: Mentally…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jordan-Hendrikse-19-December-2026-Johan-Orton-Gallo-Images-e1797741196568.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T17:41:38.000Z"
+          "publishedAt": "2026-12-20T04:37:17.000Z"
         },
         {
-          "title": "LIVE: Sharks vs Bulls",
-          "link": "https://www.sarugbymag.co.za/live-sharks-vs-bulls-9/",
-          "summary": "Follow the live action as the Sharks clash with the Bulls at Kings Park. #URC The post LIVE: Sharks vs Bulls appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sharks-vs-Bulls-LIVE.jpg",
+          "title": "‘Comfortable’ Markus finding his feet",
+          "link": "https://www.sarugbymag.co.za/comfortable-markus-finding-feet/",
+          "summary": "Markus Muller says he is growing in confidence with every Stormers appearance, thanks to the experienced players around him. The post ‘Comfortable’ Markus finding his feet appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667757-e1797742662851.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T16:05:48.000Z"
+          "publishedAt": "2026-12-20T04:35:45.000Z"
         },
         {
-          "title": "Lleyton lashes Lions in Stormers romp",
-          "link": "https://www.sarugbymag.co.za/lleyton-lashes-lions-in-stormers-romp/",
-          "summary": "Speedster Lleyton Davids scored four tries in the Stormers’ convincing bonus-point win against the Lions at Cape Town Stadium on Saturday. The post Lleyton lashes Lions in Stormers romp appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-Stormers-19-Dec-2026-e1797694967166.jpg",
+          "title": "Davids: Hat-trick try one of my best",
+          "link": "https://www.sarugbymag.co.za/davids-hat-trick-try-one-of-my-best/",
+          "summary": "Stormers wing Lleyton Davids singled out the third of his four tries after Saturday’s 57-15 demolition of the Lions at Cape Town Stadium. The post Davids: Hat-trick try one of my best appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-celebrates-19-Dec-2026-Stormers-Rugby-e1797744155547.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T15:50:52.000Z"
+          "publishedAt": "2026-12-20T04:20:44.000Z"
         },
         {
-          "title": "Watch: No Christmas turkey for Saffa coach",
-          "link": "https://www.sarugbymag.co.za/watch-no-christmas-turkey-for-saffa-coach/",
-          "summary": "Bath coach Johann van Graan shares his Christmas plans with Brian O’Driscoll following his side’s 77-17 hammering of the Newcastle Red Bulls. The post Watch: No Christmas turkey for Saffa coach appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Johann-van-Graan-Christmas-plans-e1797682572865.jpg",
+          "title": "Boks’ 2026 defined by series win",
+          "link": "https://www.sarugbymag.co.za/boks-2026-defined-by-series-win/",
+          "summary": "The Springboks' series victory against the All Blacks should not be overshadowed by their disappointing end to the Test season, writes @mark_keohane The post Boks’ 2026 defined by series win appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/09/Springboks-celebrate-Greatest-Rivalry-Richard-Nichols-NurPhoto-Getty-Images-e1789389189809.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-19T12:16:57.000Z"
+          "publishedAt": "2026-12-20T03:55:08.000Z"
         }
       ]
     },
@@ -150,7 +150,15 @@
           "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426937.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T18:42:54.000Z"
+          "publishedAt": "2026-12-20T07:30:10.000Z"
+        },
+        {
+          "title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+          "link": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+          "summary": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426936.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-19T20:09:19.000Z"
         },
         {
           "title": "Pretorius ruled out of series as SA back struggling Markram",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-19T17:32:44.000Z"
-        },
-        {
-          "title": "India opt to bat in Cape Town's first women's ODI in 17 years",
-          "link": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
-          "summary": "Both teams were unchanged for the second ODI, with India 1-0 up in the three-match series",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T14:47:09.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-19T19:23:24.069Z",
+    "generatedAt": "2026-12-20T09:47:22.284Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 4h 13m"
     },
     "forecast": [
-      {
-        "date": "2026-12-19",
-        "day": "Sat",
-        "dayOfMonth": 19,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-20",
         "day": "Sun",
         "dayOfMonth": 20,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-21",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-22",
         "day": "Tue",
         "dayOfMonth": 22,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-23",
         "day": "Wed",
         "dayOfMonth": 23,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-24",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2026-12-26",
+        "day": "Sat",
+        "dayOfMonth": 26,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Tue 22, 09:00–12:00"
+        "etr": "Wed 23, 09:00–12:00"
       }
     ],
     "reliability": {
