@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-20T15:27:58.759Z",
-  "edition": "Updated 17:27 SAST — Sun, 20 Dec",
+  "generatedAt": "2026-12-20T19:40:03.566Z",
+  "edition": "Updated 21:40 SAST — Sun, 20 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Vaclav Finek gets the better of David Navara in Prague",
+          "link": "https://en.chessbase.com/post/match-navara-finek-2026-report",
+          "summary": "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager.…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-20T20:00:00.000Z"
+        },
         {
           "title": "Shant Sargsyan takes first place at Karen Asrian Memorial",
           "link": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-20T07:00:00.000Z"
-        },
-        {
-          "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
-          "link": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
-          "summary": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-19T20:45:00.000Z"
         }
       ]
     },
@@ -53,36 +53,36 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-          "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+          "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+          "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+          "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T15:03:17.000Z"
+          "publishedAt": "2026-12-20T18:37:44.000Z"
         },
         {
-          "title": "Explosion near Tehran kills two in suspected assassination",
-          "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-          "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+          "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+          "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+          "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T14:58:40.000Z"
+          "publishedAt": "2026-12-20T18:33:17.000Z"
         },
         {
-          "title": "Nine Months of Lies",
-          "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
-          "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+          "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+          "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-20T14:51:39.000Z"
+          "publishedAt": "2026-12-20T18:25:29.000Z"
         },
         {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-20T14:42:11.000Z"
+          "title": "Chile suspends Anglo American copper mine after toxic river spill",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+          "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-20T18:09:55.000Z"
         },
         {
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -90,7 +90,7 @@
           "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-20T14:38:23.000Z"
+          "publishedAt": "2026-12-20T17:57:08.000Z"
         }
       ]
     },
@@ -98,6 +98,14 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Springboks legend slams TMO over ‘extremely dangerous’ Sharks v Bulls incident",
+          "link": "https://www.planetrugby.com/news/springboks-legend-slams-tmo-over-extremely-dangerous-sharks-v-bulls-incident",
+          "summary": "The Springboks legend felt a Bulls star was lucky to escape serious injury.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/20153333/Ivan-van-Zyl-and-Sharks-v-Bulls-incident-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-20T15:44:27.000Z"
+        },
         {
           "title": "James Lowe and Springboks speedster make effective debuts while Mark Nawaqanitawase seals victory – Japan Rugby League One round-up",
           "link": "https://www.planetrugby.com/news/james-lowe-and-springboks-speedster-make-effective-debuts-while-mark-nawaqanitawase-seals-victory-japan-rugby-league-one-round-up",
@@ -129,14 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jordan-Hendrikse-19-December-2026-Johan-Orton-Gallo-Images-e1797741196568.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-20T04:37:17.000Z"
-        },
-        {
-          "title": "‘Comfortable’ Markus finding his feet",
-          "link": "https://www.sarugbymag.co.za/comfortable-markus-finding-feet/",
-          "summary": "Markus Muller says he is growing in confidence with every Stormers appearance, thanks to the experienced players around him. The post ‘Comfortable’ Markus finding his feet appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667757-e1797742662851.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-20T04:35:45.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Root expects 'response' from South Africa after first-Test thumping",
+          "link": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
+          "summary": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426998.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-20T15:52:36.000Z"
+        },
         {
           "title": "Atkinson, Robinson seal statement win for England",
           "link": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426904.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-19T17:38:31.000Z"
-        },
-        {
-          "title": "Ackerman dares to dream after Root ton sets lofty target",
-          "link": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
-          "summary": "Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426915.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-19T17:34:22.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-20T15:27:58.821Z",
+    "generatedAt": "2026-12-20T19:40:03.624Z",
     "status": {
-      "level": "active",
-      "label": "🔴 Planned Maintenance In Progress"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
