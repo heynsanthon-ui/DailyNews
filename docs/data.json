@@ -1,11 +1,43 @@
 {
-  "generatedAt": "2026-12-21T11:16:53.551Z",
-  "edition": "Updated 13:16 SAST — Mon, 21 Dec",
+  "generatedAt": "2026-12-21T21:20:35.287Z",
+  "edition": "Updated 23:20 SAST — Mon, 21 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Speed Chess Championship live: Sindarov vs Firouzja",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
+          "summary": "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-21T19:30:00.000Z"
+        },
+        {
+          "title": "Join Danny's Christmas Bullet Bash For A Chance To Win SCC XI Finals Package",
+          "link": "https://www.chess.com/news/view/announcing-dannys-christmas-bullet-bash-2026",
+          "summary": "IM Danny Rensch is bringing back the holiday cheer. Chess.com's Chief Chess Officer will host Danny's Christmas Bullet Bash on December 22, starting at approximately 1:30 p.m. ET / 19:30 CET, after Titled Tuesday wraps…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-12-21T17:10:00.000Z"
+        },
+        {
+          "title": "Registration Now Open For Collegiate Chess League Spring 2027 Season",
+          "link": "https://www.chess.com/news/view/collegiate-chess-league-spring-2027-registration",
+          "summary": "The Collegiate Chess League (CCL) is back for another thrilling season, and registrations for Spring 2027 are officially open! Once again, the CCL will boast a $25,000 prize fund and the exciting four-vs.-four team…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-12-21T16:00:00.000Z"
+        },
+        {
+          "title": "Speed Chess Championship live: Nakamura vs Nihal",
+          "link": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
+          "summary": "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-21T15:45:00.000Z"
+        },
         {
           "title": "Kasparov Chess University Cup",
           "link": "https://en.chessbase.com/post/kasparov-chess-foundation-university",
@@ -13,38 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-21T06:23:15.000Z"
-        },
-        {
-          "title": "Vaclav Finek gets the better of David Navara in Prague",
-          "link": "https://en.chessbase.com/post/match-navara-finek-2026-report",
-          "summary": "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager.…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-20T20:00:00.000Z"
-        },
-        {
-          "title": "Shant Sargsyan takes first place at Karen Asrian Memorial",
-          "link": "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
-          "summary": "Shant Sargsyan won the 16th edition of the Karen Asrian Memorial, a ten-player rapid tournament held on 17–18 December in Yerevan. Sargsyan scored an undefeated 7/9 to finish a full point ahead of Zaven Andriasian, with…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
-        },
-        {
-          "title": "Review: New releases in November!",
-          "link": "https://en.chessbase.com/post/review-new-releases-in-november",
-          "summary": "The end of the year brings a range of interesting new releases to the ChessBase Shop. ChessBase ’27, ChessBase for Mac and the new databases offer powerful tools for analysis, opening preparation and game searches. New…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-20T12:00:00.000Z"
-        },
-        {
-          "title": "Gashimov Memorial: Niemann and Tabatabaei a point ahead",
-          "link": "https://en.chessbase.com/post/gashimov-memorial-2026-1",
-          "summary": "Hans Niemann and Amin Tabatabaei emerged as the early co-leaders at the Vugar Gashimov Memorial in Shusha, Azerbaijan. Both grandmasters scored two wins and three draws in Saturday's five rapid rounds, leaving them a…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-20T10:50:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-          "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-          "summary": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+          "title": "Four people killed in drone attack on Iraq highway",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+          "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-21T10:51:04.000Z"
+          "publishedAt": "2026-12-21T21:05:29.000Z"
         },
         {
-          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-          "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-          "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+          "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+          "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+          "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-21T10:43:05.000Z"
+          "publishedAt": "2026-12-21T20:59:07.000Z"
         },
         {
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-21T10:36:32.000Z"
-        },
-        {
-          "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
-          "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-          "summary": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+          "title": "Egyptian music legend Mohamed Mounir dies at 72",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+          "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-21T10:35:35.000Z"
+          "publishedAt": "2026-12-21T20:50:13.000Z"
         },
         {
-          "title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
-          "link": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
-          "summary": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
+          "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+          "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+          "summary": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-21T10:24:48.000Z"
+          "publishedAt": "2026-12-21T20:27:31.000Z"
+        },
+        {
+          "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+          "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+          "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-21T20:00:50.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Saffas Abroad: Bok scrummie gets snow experience",
-          "link": "https://www.sarugbymag.co.za/saffas-abroad-bok-scrummie-gets-snow-experience/",
-          "summary": "Springbok scrumhalf Grant Williams was victorious in freezing conditions as South Africa’s foreign legion impressed in Japan, France and England this past weekend. The post Saffas Abroad: Bok scrummie gets snow…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Grant-Williams-snow-JRLO-e1797845786173.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-21T10:15:12.000Z"
-        },
-        {
-          "title": "Rassie Erasmus: ‘A lot of rugby’s power is in the boardrooms which is very unhealthy’",
-          "link": "https://www.planetrugby.com/news/rassie-erasmus-a-lot-of-rugbys-power-is-in-the-boardrooms-which-is-very-unhealthy",
-          "summary": "Springboks boss Rassie Erasmus has explained how the power of rugby has gone off the field into the boardrooms and why he feels it's \"very unhealthy\" for the game.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/09/13140846/Rassie-Erasmus-photo-120x120.jpg",
+          "title": "England great slams Springboks fans’ ‘Trumpian tendency’ as he reveals his ‘Christmas wishes’",
+          "link": "https://www.planetrugby.com/news/england-great-slams-springboks-fans-trumpian-tendency-as-he-reveals-his-christmas-wishes",
+          "summary": "An England great hopes the Springboks fans heeds his Christmas message.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/21150413/Springboks-fans-and-Donald-Trump-1-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-21T10:10:51.000Z"
+          "publishedAt": "2026-12-21T15:15:15.000Z"
         },
         {
-          "title": "Watch: Helpful Saffa won’t be left hanging",
-          "link": "https://www.sarugbymag.co.za/watch-helpful-saffa-wont-left-hanging/",
-          "summary": "Stade Français centre Jeremy Ward's gesture towards Toulouse rival Jack Willis during Saturday's Top 14 clash went unappreciated – don't miss the South African's reaction! The post Watch: Helpful Saffa won’t be left…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/JeremyWard.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-21T09:56:10.000Z"
+          "title": "Springboks legend: The possible South Africa star ‘we keep missing’ despite having ‘another great game’",
+          "link": "https://www.planetrugby.com/news/springboks-legend-the-possible-south-africa-star-we-keep-missing-despite-having-another-great-game",
+          "summary": "There is a player Rassie Erasmus and Springboks fans could be sleeping on, according to a legendary South African back.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/21131746/Wandisile-Simelane-and-Rassie-Erasmus-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-21T15:09:01.000Z"
         },
         {
-          "title": "Benhard: South Africans gave me trouble",
-          "link": "https://www.sarugbymag.co.za/benhard-south-africans-gave-trouble/",
-          "summary": "Bristol Bears centre Benhard Janse van Rensburg opens up on the abuse he took from South Africans back home for playing for England. The post Benhard: South Africans gave me trouble appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/2298396391-e1797841833132.jpg",
+          "title": "Watch: Sacha, the ‘astonishing’",
+          "link": "https://www.sarugbymag.co.za/watch-sacha-astonishing/",
+          "summary": "Sacha Feinberg-Mngomezulu showcased his full repertoire in attack and defence to help the Stormers beat the Lions at Cape Town Stadium in round seven of the URC. The post Watch: Sacha, the ‘astonishing’ appeared first…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667444-e1797862395876.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-21T08:33:37.000Z"
+          "publishedAt": "2026-12-21T14:14:34.000Z"
         },
         {
-          "title": "Naas: I would have given Van Zyl red card",
-          "link": "https://www.sarugbymag.co.za/naas-i-would-have-given-van-zyl-red-card/",
-          "summary": "Naas Botha says Sharks scrumhalf Ivan van Zyl should have been red-carded for an “extremely dangerous” tip tackle on Bulls wing Sebastian de Klerk. The post Naas: I would have given Van Zyl red card appeared first on SA…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ivan-van-van-Zyl-Sebastian-de-Klerk-e1797838484536.jpg",
+          "title": "Springboks’ predicted Rugby World Cup squad: Rassie Erasmus to stick with the ‘tried and tested’",
+          "link": "https://www.planetrugby.com/news/springboks-predicted-2027-rugby-world-cup-squad-who-rassie-erasmus-will-pick",
+          "summary": "The 2027 Rugby World Cup is less than a year away, and coaches will be starting to think about which players they want on next year's flight to Australia.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/21123514/Siya-Kolisi-and-Springboks-photo-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-21T13:00:45.000Z"
+        },
+        {
+          "title": "Rassie: Sometimes you must take on the system",
+          "link": "https://www.sarugbymag.co.za/rassie-sometimes-you-must-take-on-the-system/",
+          "summary": "Springbok coach Rassie Erasmus says rugby can only remain “the main thing” if everything around the game is “honest and truthful and right”. The post Rassie: Sometimes you must take on the system appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/2284893689-e1785904725402.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-21T07:41:43.000Z"
+          "publishedAt": "2026-12-21T12:35:16.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderes loss",
+          "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
           "link": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS",
-          "summary": "\"We don't have a choice. We've got to make sure that we win the next game to keep the series alive,\" Ackermann says after South Africa lost the first Test",
+          "summary": "\"We don't have a choice. We've got to make sure that we win the next game to keep the series alive,\" Ackerman says after South Africa lost the first Test",
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426968.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-21T11:08:15.000Z"
+          "publishedAt": "2026-12-21T17:14:25.000Z"
+        },
+        {
+          "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
+          "link": "https://www.cricinfo.com/ci/content/story/1567916.html?ex_cid=OTC-RSS",
+          "summary": "\"There are better relationships with people in higher positions,\" says fast bowler who promises to go \"all guns blazing\" in the second Test against South Africa",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426995.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-21T17:05:42.000Z"
         },
         {
           "title": "Injured Pretorius out for six weeks, to miss first half of SA20",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426995.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-20T15:01:38.000Z"
-        },
-        {
-          "title": "'We've waited so long for a player like this' - Conrad on Ackerman",
-          "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
-          "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426937.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-20T13:09:46.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-21T11:16:53.604Z",
+    "generatedAt": "2026-12-21T21:20:35.338Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 2h 43m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
