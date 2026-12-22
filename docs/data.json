@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-22T10:53:06.274Z",
-  "edition": "Updated 12:53 SAST — Tue, 22 Dec",
+  "generatedAt": "2026-12-22T19:41:54.016Z",
+  "edition": "Updated 21:41 SAST — Tue, 22 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Svitlana's Smart Moves - How to defeat the Scandinavian",
+          "link": "https://en.chessbase.com/post/svitlana-s-smart-moves-how-to-defeat-the-scandinavian",
+          "summary": "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-22T19:14:22.000Z"
+        },
+        {
+          "title": "ChessBase for Mac: Why it took so long",
+          "link": "https://en.chessbase.com/post/chessbase-for-mac-why-it-took-so-long",
+          "summary": "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-22T17:00:00.000Z"
+        },
         {
           "title": "Review: Practical Tips for the Tournament Player Vol. 1 by GM Ján Markoš",
           "link": "https://en.chessbase.com/post/review-practical-tips-for-the-tournament-player-vol-1-by-gm-jn-marko",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-21T17:30:00.000Z"
-        },
-        {
-          "title": "Speed Chess Championship live: Nakamura vs Nihal",
-          "link": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
-          "summary": "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-21T15:45:00.000Z"
-        },
-        {
-          "title": "Kasparov Chess University Cup",
-          "link": "https://en.chessbase.com/post/kasparov-chess-foundation-university",
-          "summary": "College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 – 7, 2027, and registration is now…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-21T06:23:15.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-          "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-          "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+          "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+          "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T10:24:45.000Z"
+          "publishedAt": "2026-12-22T19:30:41.000Z"
         },
         {
-          "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-          "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-          "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+          "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+          "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+          "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T10:18:30.000Z"
+          "publishedAt": "2026-12-22T19:25:15.000Z"
         },
         {
-          "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-          "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-          "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+          "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+          "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+          "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T09:56:59.000Z"
+          "publishedAt": "2026-12-22T19:15:10.000Z"
         },
         {
-          "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-          "link": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-          "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T09:51:07.000Z"
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-22T18:59:35.000Z"
         },
         {
-          "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-          "link": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-          "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+          "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+          "link": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+          "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-22T09:26:52.000Z"
+          "publishedAt": "2026-12-22T18:47:59.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
+          "title": "Rassie ranked among sport’s biggest villains",
+          "link": "https://www.sarugbymag.co.za/rassie-ranked-among-sports-biggest-villains/",
+          "summary": "Rassie Erasmus is the only rugby figure to feature on British newspaper The Telegraph’s list of the top 10 sporting villains of the century. The post Rassie ranked among sport’s biggest villains appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Rassie-Erasmus-18-November-2026-Dan-Clohessy-Gallo-Images-1-e1795111034806.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-22T15:47:04.000Z"
+        },
+        {
+          "title": "‘Older, wiser’ Bosch backed to kick on",
+          "link": "https://www.sarugbymag.co.za/older-wiser-bosch-backed-kick/",
+          "summary": "Forgotten Springbok Curwin Bosch has a newfound dimension to his game, with Bulls kicking coach Vlok Cilliers seeing a more mature flyhalf since his arrival. The post ‘Older, wiser’ Bosch backed to kick on appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2668609-e1797949833695.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-22T14:12:28.000Z"
+        },
+        {
+          "title": "Damian Willemse set for South Africa exit, Alfie Barbeary decides future and quartet battle for England star",
+          "link": "https://www.planetrugby.com/news/rugby-transfers-damian-willemse-south-africa-move-alfie-barbeary-future",
+          "summary": "The transfer rumour mill is in full swing and big-name players could be on the move.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/22130848/Damian-Willemse-and-Alfie-Barbeary-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-22T13:23:45.000Z"
+        },
+        {
+          "title": "‘Sacha in that 15 jersey is a monster’",
+          "link": "https://www.sarugbymag.co.za/sacha-15-jersey-monster/",
+          "summary": "Sacha Feinberg-Mngomezulu’s latest outing at fullback has prompted Steven Kitshoff and Trevor Nyakane to make a case for him to play there permanently, for club and country. The post ‘Sacha in that 15 jersey is a…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667843-e1797934314802.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-22T11:06:21.000Z"
+        },
+        {
           "title": "Rassie Erasmus and the Springboks have World Cup credit, but it’s running out",
           "link": "https://www.planetrugby.com/news/rassie-erasmus-and-the-springboks-have-world-cup-credit-but-its-running-out",
           "summary": "Rassie Erasmus has won two World Cups with the Springboks, but James While argues that the credit they bought him is running out.",
           "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/22101215/Rassie-Erasmus-and-Springboks-fan-Alamy-120x120.jpg",
           "source": "Planet Rugby",
           "publishedAt": "2026-12-22T10:13:37.000Z"
-        },
-        {
-          "title": "FREE DIGI-MAG: SA stars light up Europe",
-          "link": "https://www.sarugbymag.co.za/free-digi-mag-sa-stars-light-europe/",
-          "summary": "The new issue of SA Rugby magazine looks at the star power South Africa brings to the Investec Champions Cup. The post FREE DIGI-MAG: SA stars light up Europe appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/SA-Rugby-magazine-Jan-Feb-2026-27-promo-e1796891063308.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-22T10:00:35.000Z"
-        },
-        {
-          "title": "Watch: Stormers, Lions a thrill a minute",
-          "link": "https://www.sarugbymag.co.za/watch-stormers-lions-thrill-minute/",
-          "summary": "Four tries in a breathtaking period of the round-seven URC derby in Cape Town included two from Lleyton ‘Robertson Express’ Davids, who completed his hat-trick. The post Watch: Stormers, Lions a thrill a minute appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667439-e1797926929387.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-22T08:11:16.000Z"
-        },
-        {
-          "title": "Springboks: Rassie Erasmus reveals the ‘important’ quality he looks for in a captain",
-          "link": "https://www.planetrugby.com/news/springboks-rassie-erasmus-reveals-the-important-quality-he-looks-for-in-a-captain",
-          "summary": "Rassie Erasmus has given an insight into the Springboks' captaincy and revealed the \"important\" quality which he looks for in his players with regards to leadership.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/21160614/Rassie-Erasmus-Eben-Etzebeth-and-Siya-Kolisi-image-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-22T06:59:16.000Z"
-        },
-        {
-          "title": "SA Rugby’s Christmas message",
-          "link": "https://www.sarugbymag.co.za/sa-rugbys-christmas-message/",
-          "summary": "SA Rugby president MARK ALEXANDER thanks South African rugby fans for their unwavering support through a year of triumph and adversity. The post SA Rugby’s Christmas message appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/09/Siya-Kolisi-Greatest-Rivalry-trophy-12-September-2026-Caean-Couto-Getty-Images-e1789284643323.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-22T06:50:57.000Z"
         }
       ]
     },
@@ -144,6 +144,22 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Mandhana and Shafali star with tons as India blank SA 3-0",
+          "link": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
+          "summary": "The pair powered India to 378, and South Africa never got close in the chase, succumbing to their second-biggest ODI loss at home",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427118.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-22T19:26:12.000Z"
+        },
+        {
+          "title": "Former Namibia captain Yasmeen Khan debuts for SA as India bat",
+          "link": "https://www.cricinfo.com/ci/content/story/1568033.html?ex_cid=OTC-RSS",
+          "summary": "Apart from Yasmeen, South Africa also handed an ODI debut to opener Alexandra Candler",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427101.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-22T13:30:58.000Z"
+        },
         {
           "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
           "link": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426988.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-21T07:34:03.000Z"
-        },
-        {
-          "title": "Root expects 'response' from South Africa after first-Test thumping",
-          "link": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
-          "summary": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426998.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-20T15:52:36.000Z"
-        },
-        {
-          "title": "Atkinson, Robinson seal statement win for England",
-          "link": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
-          "summary": "Tourists launch new era with 218-run victory inside four days at the Wanderers",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426995.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-20T15:01:38.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-22T10:53:06.326Z",
+    "generatedAt": "2026-12-22T19:41:54.069Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 7m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
