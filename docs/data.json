@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-23T11:00:04.687Z",
-  "edition": "Updated 13:00 SAST — Wed, 23 Dec",
+  "generatedAt": "2026-12-23T19:22:35.482Z",
+  "edition": "Updated 21:22 SAST — Wed, 23 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Chennai to host inaugural round of Total Chess Tour in March 2027",
+          "link": "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
+          "summary": "Chennai will host the opening leg of the inaugural Total Chess World Championship Tour in March 2027, following a three-year agreement with the Government of Tamil Nadu and its Sports Development Authority. The…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-23T14:35:00.000Z"
+        },
         {
           "title": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura",
           "link": "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-22T09:57:24.000Z"
-        },
-        {
-          "title": "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial",
-          "link": "https://en.chessbase.com/post/gashimov-memorial-2026-final",
-          "summary": "Hans Niemann won the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan, finishing 1½ points ahead of Yagiz Kaan Erdogmus and 3½ points ahead of third-placed Raunak Sadhwani. Niemann went undefeated in the rapid…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-22T01:20:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+          "summary": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T19:10:14.000Z"
+        },
+        {
+          "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+          "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+          "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T19:01:05.000Z"
+        },
+        {
+          "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+          "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+          "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T18:55:34.000Z"
+        },
+        {
+          "title": "US new home sales hit four-year low amid mortgage rate spike",
+          "link": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+          "summary": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-23T18:53:07.000Z"
+        },
+        {
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-23T10:59:03.000Z"
-        },
-        {
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-23T10:54:54.000Z"
-        },
-        {
-          "title": "Israeli attacks kill at least four people in Gaza",
-          "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-          "summary": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-23T10:39:05.000Z"
-        },
-        {
-          "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-          "summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-23T10:27:45.000Z"
-        },
-        {
-          "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-          "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-          "summary": "The airport becomes a second hub for international flights from Lebanon.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-23T10:26:58.000Z"
+          "publishedAt": "2026-12-23T18:43:15.000Z"
         }
       ]
     },
@@ -98,6 +98,30 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Fouché learns his fate",
+          "link": "https://www.sarugbymag.co.za/fouche-learns-his-fate/",
+          "summary": "A disciplinary panel has ruled on the 20-minute red card Stormers prop Neethling Fouché received against the Lions at Cape Town Stadium last Saturday. The post Fouché learns his fate appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Neethling-Fouche-red-card-Lions-e1798049065632.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-23T18:07:29.000Z"
+        },
+        {
+          "title": "Steven Kitshoff reveals the ‘Bomb Squad’ misconception as some Springboks copycats getting it wrong",
+          "link": "https://www.planetrugby.com/news/steven-kitshoff-reveals-the-bomb-squad-misconception-as-some-springboks-copycats-getting-it-wrong",
+          "summary": "The Sharks were among those to not understand how the 'Bomb Squad' should be implemented, according to Steven Kitshoff.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/23113928/Ox-Nche-and-Steven-Kitshoff-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-23T11:52:11.000Z"
+        },
+        {
+          "title": "Springboks: Frans Malherbe reveals what makes Daan Human ‘special’ and opens up on scrummaging’s finer details",
+          "link": "https://www.planetrugby.com/news/springboks-frans-malherbe-reveals-what-makes-daan-human-special-and-opens-up-on-scrummagings-finer-details",
+          "summary": "Frans Malherbe has given an insight into the dark art of scrummaging and revealed what it's like to work with Springboks scrum coach Daan Human.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/23104127/Frans-Malherbe-and-Daan-Human-image-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-23T11:13:15.000Z"
+        },
         {
           "title": "Watch: ‘I thought Eben was going to kill me’",
           "link": "https://www.sarugbymag.co.za/watch-thought-eben-going-kill/",
@@ -113,30 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/TL_2648480-e1794597597345.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-23T10:03:44.000Z"
-        },
-        {
-          "title": "Springboks: Rassie Erasmus opens up on his secret to motivating players",
-          "link": "https://www.planetrugby.com/news/springboks-rassie-erasmus-opens-up-on-his-secret-to-motivating-players",
-          "summary": "Springboks head coach Rassie Erasmus has revealed the three ways of motivation which he uses on his players ahead of Test matches.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/22102353/Rassie-Erasmus-and-Wynand-Claassen-image-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-23T07:02:04.000Z"
-        },
-        {
-          "title": "Springboks: Stormers’ rising star reveals how touring with the world champions helped his development",
-          "link": "https://www.planetrugby.com/news/springboks-stormers-rising-star-reveals-how-touring-with-the-world-champions-helped-his-development",
-          "summary": "Promising Stormers centre Markus Muller has revealed how being part of the Springboks year-end tour to Europe has helped with his development.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/22125735/Markus-Muller-photograph-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-23T06:58:40.000Z"
-        },
-        {
-          "title": "Watch: Captain Nel predicts Lleyton’s heroics",
-          "link": "https://www.sarugbymag.co.za/watch-captain-nel-predicts-lleytons-heroics/",
-          "summary": "Go behind the scenes before, during and after the Stormers' 57-15 thrashing of the Lions at Cape Town Stadium. The post Watch: Captain Nel predicts Lleyton’s heroics appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667846-e1798007637370.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-23T06:34:10.000Z"
         }
       ]
     },
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-23T11:00:04.732Z",
+    "generatedAt": "2026-12-23T19:22:35.552Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 0m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
