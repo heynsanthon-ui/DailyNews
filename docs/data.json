@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-24T10:59:56.384Z",
-  "edition": "Updated 12:59 SAST — Thu, 24 Dec",
+  "generatedAt": "2026-12-24T19:17:51.299Z",
+  "edition": "Updated 21:17 SAST — Thu, 24 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "A Carol For Two Bishops",
+          "link": "https://en.chessbase.com/post/a-carol-for-two-bishops",
+          "summary": "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-24T12:00:00.000Z"
+        },
         {
           "title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
           "link": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-22T19:14:22.000Z"
-        },
-        {
-          "title": "ChessBase for Mac: Why it took so long",
-          "link": "https://en.chessbase.com/post/chessbase-for-mac-why-it-took-so-long",
-          "summary": "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-22T17:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to be extended",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6271/live/0716b9f0-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-24T18:51:14.000Z"
+        },
+        {
+          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+          "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+          "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-24T18:38:02.000Z"
+        },
+        {
+          "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-24T10:53:36.000Z"
+          "publishedAt": "2026-12-24T18:08:52.000Z"
         },
         {
-          "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-          "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-          "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+          "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-24T10:46:42.000Z"
+          "publishedAt": "2026-12-24T18:01:52.000Z"
         },
         {
-          "title": "International Stabilisation Force to deploy in Gaza by February",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-          "summary": "International Stabilisation Force to deploy in Gaza by February",
+          "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+          "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+          "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-24T10:44:22.000Z"
-        },
-        {
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-          "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-24T10:34:32.000Z"
-        },
-        {
-          "title": "Holiday travellers face delays as storms sweep across US",
-          "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-          "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-24T09:59:33.000Z"
+          "publishedAt": "2026-12-24T17:56:22.000Z"
         }
       ]
     },
@@ -98,6 +98,14 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Springboks: Five reasons to be cheerful as World Cup knockout data points Rassie’s way",
+          "link": "https://www.planetrugby.com/news/springboks-five-reasons-to-be-cheerful-world-cup-2027",
+          "summary": "James While on five reasons for South Africa fans to be cheerful before the 2027 World Cup, and why France won’t be worried.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/24143736/Springboks-lock-Eben-Etzebeth-and-head-coach-Rassie-Erasmus-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-24T14:39:17.000Z"
+        },
         {
           "title": "Springboks great: Why ‘world-class’ Sacha Feinberg-Mngomezulu is more suited to full-back after fly-half struggles",
           "link": "https://www.planetrugby.com/news/springboks-great-why-world-class-sacha-feinberg-mngomezulu-is-more-suited-to-full-back-after-fly-half-struggles",
@@ -129,14 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-19-December-2026-Cole-Cruickshank-Gallo-Images-e1797704104568.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-24T06:17:34.000Z"
-        },
-        {
-          "title": "Sharks’ Bok-loaded bench ‘backfired’",
-          "link": "https://www.sarugbymag.co.za/sharks-bok-loaded-bench-backfired/",
-          "summary": "Ox Nché and Thomas du Toit should have started for the Sharks against the Bulls, according to former Bok Bomb Squad members Steven Kitshoff and Trevor Nyakane. The post Sharks’ Bok-loaded bench ‘backfired’ appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ox-Nche-19-December-2026-Steve-Haag-Gallo-Images-e1798092065113.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-24T06:04:49.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Asa Tribe a doubt for Centurion Test",
+          "link": "https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS",
+          "summary": "He missed England's Christmas eve training session because of illness",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-24T14:30:53.000Z"
+        },
         {
           "title": "Pope drafted into England Test squad as batting and wicketkeeping cover for South Africa tour",
           "link": "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426968.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-21T17:14:25.000Z"
-        },
-        {
-          "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
-          "link": "https://www.cricinfo.com/ci/content/story/1567916.html?ex_cid=OTC-RSS",
-          "summary": "\"There are better relationships with people in higher positions,\" says fast bowler who promises to go \"all guns blazing\" in the second Test against South Africa",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426995.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-21T17:05:42.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-24T10:59:56.427Z",
+    "generatedAt": "2026-12-24T19:17:51.370Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 0m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
