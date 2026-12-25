@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T11:11:03.019Z",
-  "edition": "Updated 13:11 SAST — Fri, 25 Dec",
+  "generatedAt": "2026-12-25T19:05:46.632Z",
+  "edition": "Updated 21:05 SAST — Fri, 25 Dec",
   "sections": [
     {
       "id": "chess",
@@ -9,7 +9,7 @@
         {
           "title": "ChessBase Christmas Puzzles 1",
           "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
-          "summary": "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted chess problems Werner Keym has given us…",
+          "summary": "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted problems Werner Keym has given us to…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-25T12:00:00.000Z"
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-          "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-          "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+          "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T10:48:41.000Z"
+          "publishedAt": "2026-12-25T18:45:31.000Z"
         },
         {
-          "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
-          "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-          "summary": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+          "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+          "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+          "summary": "This is a breaking news story.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T10:37:24.000Z"
+          "publishedAt": "2026-12-25T18:23:08.000Z"
         },
         {
-          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-          "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-          "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+          "title": "How is Iran exporting oil despite the US naval blockade?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+          "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T10:04:12.000Z"
+          "publishedAt": "2026-12-25T18:18:20.000Z"
         },
         {
-          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-25T09:57:25.000Z"
-        },
-        {
-          "title": "Israel finds its military most likely killed captive soldier in Gaza",
-          "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-          "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+          "title": "Stampede at Nigeria Christmas charity event kills 19",
+          "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+          "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T09:54:06.000Z"
+          "publishedAt": "2026-12-25T17:57:12.000Z"
+        },
+        {
+          "title": "Air attack kills two at Yemen fuel port",
+          "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+          "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-25T17:51:58.000Z"
         }
       ]
     },
@@ -98,6 +98,14 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Watch: Rassie hands out R650,000",
+          "link": "https://www.sarugbymag.co.za/watch-rassie-hands-out-r5-2-million/",
+          "summary": "Rassie Erasmus announces grants of R650,000 each for seven grassroots rugby programmes and Boikanyo, which provides wheelchairs for children with cerebral palsy. The post Watch: Rassie hands out R650,000 appeared first…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Rassie-Erasmus-grants.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-25T12:04:37.000Z"
+        },
         {
           "title": "Planet Rugby’s Big Quiz of 2026 featuring the Springboks, All Blacks and Six Nations",
           "link": "https://www.planetrugby.com/news/planet-rugbys-big-quiz-of-2026",
@@ -129,14 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/04/Cheswill-Jooste.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-25T04:00:52.000Z"
-        },
-        {
-          "title": "Lights out, game on: Sleep is your key session",
-          "link": "https://www.sarugbymag.co.za/lights-game-sleep-key-session/",
-          "summary": "You can nail every gym session and still leave gains on the table if you skimp on sleep. The post Lights out, game on: Sleep is your key session appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/lights-out-game-on-why-sleep-is-your-most-important-session.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-25T03:55:11.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "South Africa bank on T20I pedigree to challenge strong India",
+          "link": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+          "summary": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-25T14:47:28.000Z"
+        },
         {
           "title": "Can upbeat England breach South Africa's fortress?",
           "link": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/420800/420822.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-23T08:02:29.000Z"
-        },
-        {
-          "title": "Mandhana and Shafali star with tons as India blank SA 3-0",
-          "link": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
-          "summary": "The pair powered India to 378, and South Africa never got close in the chase, succumbing to their second-biggest ODI loss at home",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427118.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-22T19:42:33.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-25T11:11:03.075Z",
+    "generatedAt": "2026-12-25T19:05:46.686Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 2h 49m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
