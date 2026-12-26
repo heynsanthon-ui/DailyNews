@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-26T10:40:58.403Z",
-  "edition": "Updated 12:40 SAST — Sat, 26 Dec",
+  "generatedAt": "2026-12-26T17:52:19.295Z",
+  "edition": "Updated 19:52 SAST — Sat, 26 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "World Rapid Championship - Live!",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+          "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-26T11:50:00.000Z"
+        },
         {
           "title": "Learning strategy from Boris Spassky",
           "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-25T08:00:00.000Z"
-        },
-        {
-          "title": "North American Junior Championships: Tani Adewumi, Sophie Li claim titles",
-          "link": "https://en.chessbase.com/post/north-american-junior-ch-2026-report",
-          "summary": "Tani Adewumi and Sophie Li emerged victorious at the 2026 North American Junior Chess Championships in Charlotte, North Carolina. Adewumi is now a GM-elect after securing his third grandmaster norm and surpassing the…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-25T01:20:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-          "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-          "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+          "title": "Peruvians fight on Christmas Day to settle disputes",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+          "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T10:25:09.000Z"
+          "publishedAt": "2026-12-26T17:24:30.000Z"
         },
         {
-          "title": "China says US must ‘stop threatening Cuba’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-          "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T10:24:52.000Z"
-        },
-        {
-          "title": "What’s happening along the Sudan-Ethiopia border?",
-          "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-          "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T09:48:32.000Z"
-        },
-        {
-          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-          "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T09:35:41.000Z"
-        },
-        {
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-26T09:35:19.000Z"
+          "publishedAt": "2026-12-26T17:10:46.000Z"
+        },
+        {
+          "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+          "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-26T17:05:04.000Z"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-26T16:55:29.000Z"
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-26T16:48:08.000Z"
         }
       ]
     },
@@ -98,6 +98,30 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Ioane, Pieterse punished by Japanese club",
+          "link": "https://www.sarugbymag.co.za/ioane-pieterse-punished-by-japanese-club/",
+          "summary": "Former All Blacks loose forward Akira Ioane and ex-Bulls lock Ryno Pieterse have been suspended by the Hanazono Kintetsu Liners. The post Ioane, Pieterse punished by Japanese club appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ryno-Pieterse-Kintetsu-Liners-e1798305577322.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-26T17:21:31.000Z"
+        },
+        {
+          "title": "Springboks: Rassie Erasmus spreads unifying message as thousands of fans join him on annual Christmas Day walk",
+          "link": "https://www.planetrugby.com/news/springboks-rassie-erasmus-spreads-unifying-message-as-thousands-of-fans-join-him-on-annual-christmas-day-walk",
+          "summary": "More than three thousand Springboks supporters were in attendance as Rassie Erasmus held his third annual Christmas walk in Cape Town on Friday.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/26130733/Rassie-Erasmus-Christmas-walk-2026-pic-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-26T14:15:56.000Z"
+        },
+        {
+          "title": "Watch: Siyaya, Davids redefine speedster style",
+          "link": "https://www.sarugbymag.co.za/watch-siyaya-davids-redefine-speedster-style/",
+          "summary": "Former internationals Andy Goode and Jim Hamilton cite Lleyton Davids and Zekhethelo Siyaya as stars of the new mould of outside backs taking the game by storm. The post Watch: Siyaya, Davids redefine speedster style…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/SiyayaDavids.jpeg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-26T11:24:48.000Z"
+        },
         {
           "title": "Cash: Lions have SA’s best junior system",
           "link": "https://www.sarugbymag.co.za/cash-lions-have-sas-best-junior-system/",
@@ -113,30 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/06/Cameraman-collides-Cheslin-Kolbe.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-26T04:00:59.000Z"
-        },
-        {
-          "title": "Watch: Rassie hands out R650,000",
-          "link": "https://www.sarugbymag.co.za/watch-rassie-hands-out-r5-2-million/",
-          "summary": "Rassie Erasmus announces grants of R650,000 each for seven grassroots rugby programmes and Boikanyo, which provides wheelchairs for children with cerebral palsy. The post Watch: Rassie hands out R650,000 appeared first…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Rassie-Erasmus-grants.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-25T12:04:37.000Z"
-        },
-        {
-          "title": "Watch: Rassie’s Christmas walk",
-          "link": "https://www.sarugbymag.co.za/watch-rassies-christmas-walk/",
-          "summary": "What Springbok coach Rassie Erasmus, and his fans, had to say ahead of his third annual Christmas Walk at Bloubergstrand. The post Watch: Rassie’s Christmas walk appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Rassie-Christmas-walk-2026-e1798178463261.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-25T06:06:05.000Z"
-        },
-        {
-          "title": "Rassie rather naughty, RGR win was nice",
-          "link": "https://www.sarugbymag.co.za/rassie-rather-naughty-rgr-win-nice/",
-          "summary": "Springbok supporters unwrapped an All Blacks series and then a November to push to the back of the cupboard. Father Christmas has checked twice with the TMO, writes DEVIN HERMANUS. The post Rassie rather naughty, RGR…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-13.59.07.jpeg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-25T04:05:13.000Z"
         }
       ]
     },
@@ -145,12 +145,28 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Four-wicket morning leaves South Africa on the ropes",
-          "link": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
-          "summary": "England seamers strike hard after being asked to bowl first at Centurion",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427215.jpg",
+          "title": "Scan gives Root all-clear following fielding injury scare",
+          "link": "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS",
+          "summary": "England captain struck metal pin used to hold boundary sponge in place, but scan reveals no damage",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427230.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-26T10:15:37.000Z"
+          "publishedAt": "2026-12-26T16:29:25.000Z"
+        },
+        {
+          "title": "England make start strong despite Temba Bavuma 84",
+          "link": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+          "summary": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427237.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-26T16:18:39.000Z"
+        },
+        {
+          "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+          "link": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
+          "summary": "Mandhana said India wanted to prepare for Champions Trophy and opted to chase against South Africa",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427242.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-26T16:07:21.000Z"
         },
         {
           "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-25T14:47:28.000Z"
-        },
-        {
-          "title": "Can upbeat England breach South Africa's fortress?",
-          "link": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
-          "summary": "South Africa have won 25 out of 31 Tests at SuperSport Park, with three draws and three defeats - the most recent of which came against India in 2021",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426900/426983.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-25T09:35:40.000Z"
-        },
-        {
-          "title": "Asa Tribe ruled out of South Africa tour after eye operation",
-          "link": "https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS",
-          "summary": "Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-25T09:24:53.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-26T10:40:58.456Z",
+    "generatedAt": "2026-12-26T17:52:19.345Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 19m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
