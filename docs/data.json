@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-25T19:05:46.632Z",
-  "edition": "Updated 21:05 SAST — Fri, 25 Dec",
+  "generatedAt": "2026-12-26T10:40:58.403Z",
+  "edition": "Updated 12:40 SAST — Sat, 26 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Learning strategy from Boris Spassky",
+          "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
+          "summary": "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play.…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-26T07:45:00.000Z"
+        },
+        {
+          "title": "Chess calendar 2027",
+          "link": "https://en.chessbase.com/post/chess-calendar-2027",
+          "summary": "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-25T20:15:00.000Z"
+        },
         {
           "title": "ChessBase Christmas Puzzles 1",
           "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-25T01:20:00.000Z"
-        },
-        {
-          "title": "A Carol For Two Bishops",
-          "link": "https://en.chessbase.com/post/a-carol-for-two-bishops",
-          "summary": "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-24T23:00:00.000Z"
-        },
-        {
-          "title": "Brandon Jacobson scores 9/10 to obtain clear victory in Sitges",
-          "link": "https://en.chessbase.com/post/sunway-sitges-2026-final-report",
-          "summary": "Brandon Jacobson claimed outright victory at the Sunway Sitges Open, scoring an impressive 9/10 to finish a full point ahead of Ukraine's Volodymyr Vetoshko. The 23-year-old US grandmaster won all five of his games…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-24T20:26:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-          "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T18:45:31.000Z"
+          "publishedAt": "2026-12-26T10:25:09.000Z"
         },
         {
-          "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-          "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-          "summary": "This is a breaking news story.",
+          "title": "China says US must ‘stop threatening Cuba’",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+          "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T18:23:08.000Z"
+          "publishedAt": "2026-12-26T10:24:52.000Z"
         },
         {
-          "title": "How is Iran exporting oil despite the US naval blockade?",
-          "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-          "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+          "title": "What’s happening along the Sudan-Ethiopia border?",
+          "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+          "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T18:18:20.000Z"
+          "publishedAt": "2026-12-26T09:48:32.000Z"
         },
         {
-          "title": "Stampede at Nigeria Christmas charity event kills 19",
-          "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-          "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+          "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T17:57:12.000Z"
+          "publishedAt": "2026-12-26T09:35:41.000Z"
         },
         {
-          "title": "Air attack kills two at Yemen fuel port",
-          "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-          "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T17:51:58.000Z"
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-26T09:35:19.000Z"
         }
       ]
     },
@@ -99,20 +99,28 @@
       "title": "Springboks",
       "articles": [
         {
+          "title": "Cash: Lions have SA’s best junior system",
+          "link": "https://www.sarugbymag.co.za/cash-lions-have-sas-best-junior-system/",
+          "summary": "Head coach Ivan van Rooyen has hailed the Lions’ junior development system and believes “five or six” more youngsters are ready to make the step up to senior rugby. The post Cash: Lions have SA’s best junior system…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ethan-Adams-5-December-2026-Alche-Greeff-Gallo-Images-e1796480521229.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-26T06:44:15.000Z"
+        },
+        {
+          "title": "Watch: Bizarre rugby moments of 2026",
+          "link": "https://www.sarugbymag.co.za/watch-bizarre-rugby-moments-of-2026/",
+          "summary": "Cheslin Kolbe’s collision with a cameraman features in this compilation of the year’s WTF rugby incidents. The post Watch: Bizarre rugby moments of 2026 appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/06/Cameraman-collides-Cheslin-Kolbe.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-26T04:00:59.000Z"
+        },
+        {
           "title": "Watch: Rassie hands out R650,000",
           "link": "https://www.sarugbymag.co.za/watch-rassie-hands-out-r5-2-million/",
           "summary": "Rassie Erasmus announces grants of R650,000 each for seven grassroots rugby programmes and Boikanyo, which provides wheelchairs for children with cerebral palsy. The post Watch: Rassie hands out R650,000 appeared first…",
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Rassie-Erasmus-grants.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-25T12:04:37.000Z"
-        },
-        {
-          "title": "Planet Rugby’s Big Quiz of 2026 featuring the Springboks, All Blacks and Six Nations",
-          "link": "https://www.planetrugby.com/news/planet-rugbys-big-quiz-of-2026",
-          "summary": "Challenge your rugby knowledge with our big quiz from the action in 2026.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/24135529/Frances-Antoine-Dupont-and-an-inset-of-Springboks-Siya-Kolisi-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-25T06:50:15.000Z"
         },
         {
           "title": "Watch: Rassie’s Christmas walk",
@@ -129,14 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-13.59.07.jpeg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-25T04:05:13.000Z"
-        },
-        {
-          "title": "Watch: Best solo tries of 2026",
-          "link": "https://www.sarugbymag.co.za/watch-best-solo-tries-2026/",
-          "summary": "Several South Africans turn on the magic in this compilation of this year's best individual tries. The post Watch: Best solo tries of 2026 appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/04/Cheswill-Jooste.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-25T04:00:52.000Z"
         }
       ]
     },
@@ -144,6 +144,22 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Four-wicket morning leaves South Africa on the ropes",
+          "link": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+          "summary": "England seamers strike hard after being asked to bowl first at Centurion",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427215.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-26T10:15:37.000Z"
+        },
+        {
+          "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
+          "link": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
+          "summary": "Jamie Smith returned in place of Asa Tribe in England's only change to winning XI",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427140.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-26T08:25:22.000Z"
+        },
         {
           "title": "South Africa bank on T20I pedigree to challenge strong India",
           "link": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-25T09:24:53.000Z"
-        },
-        {
-          "title": "Asa Tribe a doubt for Centurion Test",
-          "link": "https://www.cricinfo.com/ci/content/story/1568231.html?ex_cid=OTC-RSS",
-          "summary": "He missed England's Christmas eve training session because of illness",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-24T14:30:53.000Z"
-        },
-        {
-          "title": "Pope drafted into England Test squad as batting and wicketkeeping cover for South Africa tour",
-          "link": "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
-          "summary": "The former England vice-captain was due to fly home with the Lions before the management decided to keep him around",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/420800/420822.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-23T08:02:29.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-25T19:05:46.686Z",
+    "generatedAt": "2026-12-26T10:40:58.456Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 3h 19m"
     },
     "forecast": [
-      {
-        "date": "2026-12-25",
-        "day": "Fri",
-        "dayOfMonth": 25,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-26",
         "day": "Sat",
         "dayOfMonth": 26,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-27",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-28",
         "day": "Mon",
         "dayOfMonth": 28,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-29",
         "day": "Tue",
         "dayOfMonth": 29,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-30",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2027-01-01",
+        "day": "Fri",
+        "dayOfMonth": 1,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Mon 28, 09:00–12:00"
+        "etr": "Tue 29, 09:00–12:00"
       }
     ],
     "reliability": {
