@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-27T10:46:02.136Z",
-  "edition": "Updated 12:46 SAST — Sun, 27 Dec",
+  "generatedAt": "2026-12-27T18:16:31.610Z",
+  "edition": "Updated 20:16 SAST — Sun, 27 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Sparkassen Chess Trophy with 440 participants",
+          "link": "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
+          "summary": "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-27T18:10:00.000Z"
+        },
+        {
+          "title": "Carlsen Joins 6-Way Lead In Open; Lagno Leads Women On Birthday",
+          "link": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2",
+          "summary": "Rapid World Champion Magnus Carlsen is among six players sharing the lead with seven points after nine rounds in the 2026 FIDE World Rapid Championship on Sunday. GM Praggnanandhaa Rameshbabu, also in that group,…",
+          "image": null,
+          "source": "Chess.com",
+          "publishedAt": "2026-12-27T16:52:12.000Z"
+        },
+        {
+          "title": "World Rapid Championship - Live!",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+          "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-27T11:50:00.000Z"
+        },
         {
           "title": "ChessBase Christmas Puzzles 2",
           "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-27T08:00:00.000Z"
-        },
-        {
-          "title": "World Rapid Open: Sarana sole leader with perfect score",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
-          "summary": "Alexey Sarana emerged as the sole leader after five rounds of play at the World Rapid Championship in Istanbul. The Serbian grandmaster defeated Arjun Erigaisi and Fabiano Caruana in successive rounds to end the day on…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-27T01:05:00.000Z"
-        },
-        {
-          "title": "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
-          "summary": "Four players share the lead after the first day of the Women's World Rapid Championship in Istanbul. Top seed Tan Zhongyi (pictured) is joined by Nana Dzagnidze, Song Yuxin and Mariam Mkrtchyan on a perfect 4/4.…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-26T23:55:00.000Z"
-        },
-        {
-          "title": "Learning strategy from Boris Spassky",
-          "link": "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
-          "summary": "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play.…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-26T07:45:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Cuba approves homegrown Alzheimer’s drug",
-          "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-          "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T10:14:17.000Z"
-        },
-        {
-          "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-          "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-          "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T09:41:08.000Z"
-        },
-        {
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-27T09:18:03.000Z"
+          "publishedAt": "2026-12-27T17:51:10.000Z"
         },
         {
-          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-          "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-          "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+          "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-27T09:15:20.000Z"
+          "publishedAt": "2026-12-27T17:00:00.000Z"
         },
         {
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+          "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+          "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-27T09:13:58.000Z"
+          "publishedAt": "2026-12-27T16:40:24.000Z"
+        },
+        {
+          "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+          "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-27T16:36:01.000Z"
+        },
+        {
+          "title": "Gaza’s displaced children share their wishes for 2027",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+          "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-27T16:31:03.000Z"
         }
       ]
     },
@@ -98,6 +98,14 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Glasgow give Franco festive cheer",
+          "link": "https://www.sarugbymag.co.za/glasgow-give-franco-festive-cheer/",
+          "summary": "Franco Smith’s Glasgow Warriors edged Sean Everitt’s Edinburgh in Saturday’s URC Scottish derby at Hive Stadium. The post Glasgow give Franco festive cheer appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Glasgow-Warriors-try-27-Dec-2026-e1798392341549.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-27T17:32:26.000Z"
+        },
         {
           "title": "Kloppies amped for Wilco showdown",
           "link": "https://www.sarugbymag.co.za/kloppies-amped-for-wilco-showdown/",
@@ -129,14 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ryno-Pieterse-Kintetsu-Liners-e1798305577322.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-26T17:21:31.000Z"
-        },
-        {
-          "title": "Springboks: Rassie Erasmus spreads unifying message as thousands of fans join him on annual Christmas Day walk",
-          "link": "https://www.planetrugby.com/news/springboks-rassie-erasmus-spreads-unifying-message-as-thousands-of-fans-join-him-on-annual-christmas-day-walk",
-          "summary": "More than three thousand Springboks supporters were in attendance as Rassie Erasmus held his third annual Christmas walk in Cape Town on Friday.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/26130733/Rassie-Erasmus-Christmas-walk-2026-pic-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-26T14:15:56.000Z"
         }
       ]
     },
@@ -145,12 +145,28 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "South Africa's seamers fire back with four-wicket salvo",
-          "link": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
-          "summary": "England rocked by new-ball burst to be 106 for 4 at lunch on the second day",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427312.jpg",
+          "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
+          "link": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+          "summary": "South Africa captain was hampered during latter stages of unbeaten innings on second evening",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427219.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-27T10:23:53.000Z"
+          "publishedAt": "2026-12-27T17:32:59.000Z"
+        },
+        {
+          "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
+          "link": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+          "summary": "David Bedingham helps steer South Africa through to close two down",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427326.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-27T16:59:22.000Z"
+        },
+        {
+          "title": "Markram issues apology after accidentally hitting fan with bat",
+          "link": "https://www.cricinfo.com/ci/content/story/1568558.html?ex_cid=OTC-RSS",
+          "summary": "Batter throws bat after dismissal, which lands in crowd, striking an England spectator on the arm",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426841.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-27T16:29:43.000Z"
         },
         {
           "title": "Shafali Verma, Richa Ghosh power India to 1-0",
@@ -167,22 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427230.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-26T16:29:25.000Z"
-        },
-        {
-          "title": "England make start strong despite Temba Bavuma 84",
-          "link": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
-          "summary": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427237.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-26T16:18:39.000Z"
-        },
-        {
-          "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
-          "link": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
-          "summary": "Mandhana said India wanted to prepare for Champions Trophy and opted to chase against South Africa",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427242.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-26T16:07:21.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-27T10:46:02.204Z",
+    "generatedAt": "2026-12-27T18:16:31.667Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 14m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
