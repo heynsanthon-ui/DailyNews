@@ -1,18 +1,42 @@
 {
-  "generatedAt": "2026-12-26T22:30:34.945Z",
-  "edition": "Morning Edition — Sun, 27 Dec",
+  "generatedAt": "2026-12-27T10:46:02.136Z",
+  "edition": "Updated 12:46 SAST — Sun, 27 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Rapid Championship - Live!",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-          "summary": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their…",
+          "title": "ChessBase Christmas Puzzles 2",
+          "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
+          "summary": "The second instalment, provided by Werner Keym. Again it is about unusual move and unexpected manoeuvres. Like in this position. Can you figure out what White must play in order to deliver mate in three moves?…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-26T11:50:00.000Z"
+          "publishedAt": "2026-12-27T10:30:00.000Z"
+        },
+        {
+          "title": "World Schools Team Championship 2026 in Istanbul",
+          "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-in-istanbul",
+          "summary": "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-27T08:00:00.000Z"
+        },
+        {
+          "title": "World Rapid Open: Sarana sole leader with perfect score",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+          "summary": "Alexey Sarana emerged as the sole leader after five rounds of play at the World Rapid Championship in Istanbul. The Serbian grandmaster defeated Arjun Erigaisi and Fabiano Caruana in successive rounds to end the day on…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-27T01:05:00.000Z"
+        },
+        {
+          "title": "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
+          "summary": "Four players share the lead after the first day of the Women's World Rapid Championship in Istanbul. Top seed Tan Zhongyi (pictured) is joined by Nana Dzagnidze, Song Yuxin and Mariam Mkrtchyan on a perfect 4/4.…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-26T23:55:00.000Z"
         },
         {
           "title": "Learning strategy from Boris Spassky",
@@ -21,30 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-26T07:45:00.000Z"
-        },
-        {
-          "title": "Chess calendar 2027",
-          "link": "https://en.chessbase.com/post/chess-calendar-2027",
-          "summary": "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-25T20:15:00.000Z"
-        },
-        {
-          "title": "ChessBase Christmas Puzzles 1",
-          "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
-          "summary": "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted problems Werner Keym has given us to…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-25T12:00:00.000Z"
-        },
-        {
-          "title": "Calabria - the cradle of modern chess",
-          "link": "https://en.chessbase.com/post/calabria-cradle-of-modern-chess",
-          "summary": "The roots of modern chess lie in Calabria. Many may be unaware of this, but when they hear the name Greco, who was born in Cosenza, the story begins to make sense. Greco, however, had a predecessor who also hailed from…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-25T08:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Halal butchery in France faces online Islamophobic attacks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-          "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+          "title": "Cuba approves homegrown Alzheimer’s drug",
+          "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+          "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T21:44:53.000Z"
+          "publishedAt": "2026-12-27T10:14:17.000Z"
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+          "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+          "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+          "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-27T09:41:08.000Z"
+        },
+        {
+          "title": "Beirut flights to resume after street protests stopped air travel",
+          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-26T21:38:10.000Z"
+          "publishedAt": "2026-12-27T09:18:03.000Z"
         },
         {
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T21:37:24.000Z"
+          "publishedAt": "2026-12-27T09:15:20.000Z"
         },
         {
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-          "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T21:25:48.000Z"
-        },
-        {
-          "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-          "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-26T21:21:51.000Z"
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-27T09:13:58.000Z"
         }
       ]
     },
@@ -98,6 +98,30 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "Kloppies amped for Wilco showdown",
+          "link": "https://www.sarugbymag.co.za/kloppies-amped-for-wilco-showdown/",
+          "summary": "Francois Klopper is eager to put lessons from Wilco Louw to the test when the Bulls tackle the Stormers in next Sunday's URC north-south derby at Cape Town Stadium. The post Kloppies amped for Wilco showdown appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2345989-e1798345984384.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-27T04:35:00.000Z"
+        },
+        {
+          "title": "Dragons break Cardiff curse",
+          "link": "https://www.sarugbymag.co.za/dragons-break-cardiff-curse/",
+          "summary": "The Dragons ended a 22-match losing streak against Cardiff, while the Ospreys put the Scarlets to the sword in the URC on Saturday. The post Dragons break Cardiff curse appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Dragons-Cardiff-26-Dec-2026-e1798349081141.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-27T04:13:17.000Z"
+        },
+        {
+          "title": "Watch: Best rugby shithousery of 2026",
+          "link": "https://www.sarugbymag.co.za/watch-best-rugby-shithousery-2026/",
+          "summary": "Classic responses, cheeky gamesmanship and big wind-ups that got pulses racing this year. The post Watch: Best rugby shithousery of 2026 appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Best-rugby-shithousery-2026-e1798048302961.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-27T04:00:42.000Z"
+        },
         {
           "title": "Ioane, Pieterse punished by Japanese club",
           "link": "https://www.sarugbymag.co.za/ioane-pieterse-punished-by-japanese-club/",
@@ -113,30 +137,6 @@
           "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/26130733/Rassie-Erasmus-Christmas-walk-2026-pic-120x120.jpg",
           "source": "Planet Rugby",
           "publishedAt": "2026-12-26T14:15:56.000Z"
-        },
-        {
-          "title": "Watch: Siyaya, Davids redefine speedster style",
-          "link": "https://www.sarugbymag.co.za/watch-siyaya-davids-redefine-speedster-style/",
-          "summary": "Former internationals Andy Goode and Jim Hamilton cite Lleyton Davids and Zekhethelo Siyaya as stars of the new mould of outside backs taking the game by storm. The post Watch: Siyaya, Davids redefine speedster style…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/SiyayaDavids.jpeg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-26T11:24:48.000Z"
-        },
-        {
-          "title": "Cash: Lions have SA’s best junior system",
-          "link": "https://www.sarugbymag.co.za/cash-lions-have-sas-best-junior-system/",
-          "summary": "Head coach Ivan van Rooyen has hailed the Lions’ junior development system and believes “five or six” more youngsters are ready to make the step up to senior rugby. The post Cash: Lions have SA’s best junior system…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ethan-Adams-5-December-2026-Alche-Greeff-Gallo-Images-e1796480521229.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-26T06:44:15.000Z"
-        },
-        {
-          "title": "Watch: Bizarre rugby moments of 2026",
-          "link": "https://www.sarugbymag.co.za/watch-bizarre-rugby-moments-of-2026/",
-          "summary": "Cheslin Kolbe’s collision with a cameraman features in this compilation of the year’s WTF rugby incidents. The post Watch: Bizarre rugby moments of 2026 appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/06/Cameraman-collides-Cheslin-Kolbe.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-26T04:00:59.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "South Africa's seamers fire back with four-wicket salvo",
+          "link": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+          "summary": "England rocked by new-ball burst to be 106 for 4 at lunch on the second day",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427312.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-27T10:23:53.000Z"
+        },
         {
           "title": "Shafali Verma, Richa Ghosh power India to 1-0",
           "link": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427242.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-26T16:07:21.000Z"
-        },
-        {
-          "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
-          "link": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
-          "summary": "Jamie Smith returned in place of Asa Tribe in England's only change to winning XI",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427140.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-26T08:25:22.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-26T22:30:35.018Z",
+    "generatedAt": "2026-12-27T10:46:02.204Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 3h 14m"
     },
     "forecast": [
-      {
-        "date": "2026-12-26",
-        "day": "Sat",
-        "dayOfMonth": 26,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-27",
         "day": "Sun",
         "dayOfMonth": 27,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-28",
@@ -1689,17 +1681,17 @@
         "date": "2026-12-29",
         "day": "Tue",
         "dayOfMonth": 29,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2026-12-30",
         "day": "Wed",
         "dayOfMonth": 30,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2026-12-31",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2027-01-02",
+        "day": "Sat",
+        "dayOfMonth": 2,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Tue 29, 09:00–12:00"
+        "etr": "Wed 30, 09:00–12:00"
       }
     ],
     "reliability": {
