@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-28T12:35:51.685Z",
-  "edition": "Updated 14:35 SAST — Mon, 28 Dec",
+  "generatedAt": "2026-12-28T23:04:07.103Z",
+  "edition": "Morning Edition — Tue, 29 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "World Schools Team Championship: Kurchatov and Wisdom to play for the world title",
+          "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-finalists",
+          "summary": "Wisdom School of Uzbekistan and Kurchatov School of Russia will contest the final of the FIDE ISCF World Schools Team Championship in Istanbul. Wisdom defeated Gymnasium No. 50 of Minsk 3–1 in a blitz tiebreak, while…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-28T22:40:00.000Z"
+        },
+        {
+          "title": "ChessBase in Istanbul (1+2): Cats, temples, chess players",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-2",
+          "summary": "ChessBase has sent a team to Istanbul. Naturally, we did not want to miss the World Rapid and Blitz Championships. Join Arne Kaehler for a look behind the scenes and hear what the players have to say. There will be…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-28T21:35:00.000Z"
+        },
         {
           "title": "World Rapid Championship - Live!",
           "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
@@ -15,36 +31,20 @@
           "publishedAt": "2026-12-28T11:50:00.000Z"
         },
         {
+          "title": "ChessBase in Istanbul - My best move!",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
+          "summary": "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-28T08:55:00.000Z"
+        },
+        {
           "title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
           "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
           "summary": "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-28T08:40:00.000Z"
-        },
-        {
-          "title": "Women's World Rapid: A perfect birthday for Kateryna Lagno",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
-          "summary": "Kateryna Lagno celebrated her 37th birthday by winning four games in a row to take the sole lead at the Women's World Rapid Championship in Istanbul. Lagno defeated erstwhile leader Nana Dzagnidze in round eight and now…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-28T06:00:00.000Z"
-        },
-        {
-          "title": "ChessBase in Istanbul - My best move!",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
-          "summary": "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-27T23:55:00.000Z"
-        },
-        {
-          "title": "Sparkassen Chess Trophy with 440 participants",
-          "link": "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
-          "summary": "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-27T18:10:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-28T12:28:29.000Z"
-        },
-        {
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-          "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-28T12:07:00.000Z"
-        },
-        {
-          "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-          "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-          "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+          "title": "Why did Trump strike Cuba now?",
+          "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T11:53:44.000Z"
+          "publishedAt": "2026-12-28T22:34:25.000Z"
         },
         {
-          "title": "World reacts to US military attack on Cuba",
-          "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-          "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+          "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T11:43:04.000Z"
+          "publishedAt": "2026-12-28T21:59:32.000Z"
         },
         {
-          "title": "Who is Radomir Saicic, Serbia’s new president?",
-          "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-          "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+          "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+          "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+          "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-28T11:40:55.000Z"
+          "publishedAt": "2026-12-28T21:57:04.000Z"
+        },
+        {
+          "title": "World reacts to US strikes on Cuba",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+          "summary": "Protests have erupted around the world following US strikes on Cuba.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T21:54:37.000Z"
+        },
+        {
+          "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+          "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+          "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-28T20:42:01.000Z"
         }
       ]
     },
@@ -104,7 +104,31 @@
           "summary": "Cape Town is ready to welcome Cheslin Kolbe home, but Sunday's URC clash in the Mother City might reveal which version of its favourite son has returned, writes DEVIN HERMANUS. The post Will the slim Chessie stand up?…",
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2617449-e1798457758717.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-28T12:27:48.000Z"
+          "publishedAt": "2026-12-28T16:44:48.000Z"
+        },
+        {
+          "title": "Watch: Sharks’ year-round hunger to score",
+          "link": "https://www.sarugbymag.co.za/watch-sharks-year-round-hunger-score/",
+          "summary": "Relive the Sharks' best tries of 2026, from André Esterhuizen, Edwill van der Merwe and Manu Tshituka to rising talents Jaco Williams, Jurenzo Julius and Zekhethelo Siyaya. The post Watch: Sharks’ year-round hunger to…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/09/TL_2625074-e1790435175443.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-28T16:42:58.000Z"
+        },
+        {
+          "title": "South African quits Prem club with immediate effect and ex-England player’s future undecided in France",
+          "link": "https://www.planetrugby.com/news/south-african-quits-prem-club-with-immediate-effect-and-ex-england-players-future-undecided-in-france",
+          "summary": "In our latest transfers and rumours round-up, we take a look at a South African who has quit the Prem for Japan and what the future holds for an undecided ex-England international in France.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/28161606/Rugby-transfers-Harlequins-Simon-Kerrod-and-Montpelliers-Billy-Vunipola-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-28T16:41:27.000Z"
+        },
+        {
+          "title": "Watson: Scrap the hip-drop law",
+          "link": "https://www.sarugbymag.co.za/watson-scrap-hip-drop-law/",
+          "summary": "Former England wing Anthony Watson argues the current interpretation of safe tackling leaves defenders with few options when trying to bring ball-carriers to ground. The post Watson: Scrap the hip-drop law appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Louis-Bielle-Biarrey-hip-drop-tackle-Kurt-Lee-Arendse-29-November-2026-Steve-Bardens-Getty-Images-e1796118545455.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-28T13:35:11.000Z"
         },
         {
           "title": "Sharks have Hyron’s back",
@@ -113,30 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/Hyron-Andrews-13-February-2024-Steve-Haag-Gallo-Images-e1792661117613.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-28T11:46:16.000Z"
-        },
-        {
-          "title": "Saffas Abroad: Nortjé stands tall in Japan",
-          "link": "https://www.sarugbymag.co.za/saffas-abroad-nortje-stands-tall-in-japan/",
-          "summary": "Bok lock Ruan Nortjé scored a try as South Africa’s foreign legion impressed in Japan, France and England this past weekend. The post Saffas Abroad: Nortjé stands tall in Japan appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Ruan-Nortje-Kubota_Spears-e1798453668127.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-28T10:26:06.000Z"
-        },
-        {
-          "title": "Lewis Moody’s spine-tingling haka response and the 11-man miracle that stunned the Springboks",
-          "link": "https://www.planetrugby.com/news/best-rugby-2026-moments",
-          "summary": "2026 will go down as one of the most event-filled years in international rugby history. Here's seven moments that took our breath away.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/27155631/Lewis-Moody-facing-All-Blacks-haka-and-France-stars-Theo-Attissogbe-and-Antoine-Dupont-Alamy-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-28T09:06:48.000Z"
-        },
-        {
-          "title": "When Rassie forced Beirne’s hand",
-          "link": "https://www.sarugbymag.co.za/rassie-forced-beirnes-hand/",
-          "summary": "Ireland star Tadhg Beirne has recalled the Rassie Erasmus demand that ultimately decided his future at Munster. The post When Rassie forced Beirne’s hand appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/629301650-e1798447630369.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-28T08:50:00.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
-          "title": "Bedingham century drives South Africa into commanding position",
+          "title": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
           "link": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
-          "summary": "Unbeaten century stand with captain Bavuma leaves England needing a fightback",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427383.jpg",
+          "summary": "England bowlers made to toil with more in store on fourth morning, as record run-chase beckons",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427397.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-28T10:38:10.000Z"
+          "publishedAt": "2026-12-28T16:08:21.000Z"
+        },
+        {
+          "title": "Miller returns to full-strength South Africa squad for England ODIs",
+          "link": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
+          "summary": "Dewald Brevis has been left out on form while Lhuan-dre Pretorius is out with a thumb fracture",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/367400/367428.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-28T13:05:13.000Z"
         },
         {
           "title": "Markram issues apology after accidentally hitting fan with bat",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427326.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-27T16:59:22.000Z"
-        },
-        {
-          "title": "Shafali Verma, Richa Ghosh power India to 1-0",
-          "link": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
-          "summary": "Earlier, Renuka Singh picked up two wickets to help restrict South Africa to 157 for 9",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427247.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-26T19:50:26.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-28T12:35:51.741Z",
+    "generatedAt": "2026-12-28T23:04:07.150Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 1h 24m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
