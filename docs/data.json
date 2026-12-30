@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-29T20:31:12.767Z",
-  "edition": "Updated 22:31 SAST — Tue, 29 Dec",
+  "generatedAt": "2026-12-30T11:23:03.896Z",
+  "edition": "Updated 13:23 SAST — Wed, 30 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "Chess rules in practice: Learning from common mistakes – Part 1",
-          "link": "https://en.chessbase.com/post/chess-rules-in-practice-part-1",
-          "summary": "When breaches of the rules occur during the World Chess Championship match between Javokhir Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look. Gerhard Bertagnolli is one of the best-known chess…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-29T19:30:00.000Z"
-        },
-        {
           "title": "World Blitz Championship - Live!",
           "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
           "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-29T11:50:00.000Z"
+          "publishedAt": "2026-12-30T11:50:00.000Z"
         },
         {
-          "title": "ChessBase Christmas Puzzles 3",
-          "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-6",
-          "summary": "Our Christmas Puzzle Week continues, with a selection of studies taken from the British CHESS Magazine. You can solve them on the diagrams, with an engine defending – and refuting any incorrect lines you might enter.…",
+          "title": "Kasparov and Topalov headline KCF",
+          "link": "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
+          "summary": "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak,…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-29T11:45:00.000Z"
+          "publishedAt": "2026-12-30T11:45:00.000Z"
         },
         {
-          "title": "Pranav Venkatesh crowned world rapid champion at 20",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
-          "summary": "Pranav Venkatesh became the first Indian player since Viswanathan Anand to win the World Rapid Championship. The 20-year-old grandmaster scored three consecutive victories to finish outright first on 10/13 points in…",
+          "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
+          "summary": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-29T11:05:00.000Z"
+          "publishedAt": "2026-12-30T11:10:00.000Z"
         },
         {
-          "title": "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
-          "summary": "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she…",
+          "title": "World Blitz Open: Niemann leads ahead of Gurel and Xiong",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-4",
+          "summary": "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10½ points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-29T06:15:00.000Z"
+          "publishedAt": "2026-12-30T06:25:00.000Z"
+        },
+        {
+          "title": "ChessBase in Istanbul (3) – The first champions emerge",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-3",
+          "summary": "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-29T23:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+          "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+          "summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-30T10:53:25.000Z"
+        },
+        {
+          "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+          "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+          "summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-30T10:49:17.000Z"
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-29T19:53:33.000Z"
+          "publishedAt": "2026-12-30T10:47:35.000Z"
         },
         {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+          "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-29T19:26:38.000Z"
+          "publishedAt": "2026-12-30T10:28:38.000Z"
         },
         {
-          "title": "UN Security Council members spar over US strike on Cuba, international law",
-          "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "summary": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+          "title": "Amsterdam protesters condemn US military strikes on Cuba",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+          "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-29T19:15:05.000Z"
-        },
-        {
-          "title": "Israel joining UNICEF board despite killing over 20,000 children",
-          "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-          "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-29T19:13:28.000Z"
-        },
-        {
-          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-          "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-29T18:52:52.000Z"
+          "publishedAt": "2026-12-30T10:15:46.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Laker wary as Riley relishes Bulls baptism",
-          "link": "https://www.sarugbymag.co.za/laker-wary-riley-relishes-bulls-baptism/",
-          "summary": "Assistant coach Norman Laker expects a different Bulls side from the one the Stormers beat twice last season, while utility forward Riley Norton gears up for his first north-south derby. The post Laker wary as Riley…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2536397-e1798554812391.jpg",
+          "title": "Wounded Lions seek ‘collective response’",
+          "link": "https://www.sarugbymag.co.za/wounded-lions-seek-collective-response/",
+          "summary": "Assistant coach Ricardo Loubscher says the Lions \"have to be better\" in Saturday’s URC derby against the Sharks at Kings Park. The post Wounded Lions seek ‘collective response’ appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lions-training-29-Dec-2026-e1798625560464.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-29T14:34:27.000Z"
+          "publishedAt": "2026-12-30T10:13:05.000Z"
         },
         {
-          "title": "Stormers ‘big name’ back for derby",
-          "link": "https://www.sarugbymag.co.za/stormers-big-name-back-derby/",
-          "summary": "One of Cape Town's favourite sons will return from injury when the Stormers host the Bulls in Sunday's blockbuster URC north-south showdown. The post Stormers ‘big name’ back for derby appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/CheslinKolbefanevent-e1798548257715.jpg",
+          "title": "‘Setback’ delays André the Giant’s return",
+          "link": "https://www.sarugbymag.co.za/setback-delays-andre-the-giants-return/",
+          "summary": "Sharks coach JP Pietersen has explained why André Esterhuizen will not face the Lions in Saturday’s URC derby at Kings Park. The post ‘Setback’ delays André the Giant’s return appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Andre-Esterhuizen-12-December-2026-Steve-Haag-Gallo-Images-e1798623844890.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-29T13:13:53.000Z"
+          "publishedAt": "2026-12-30T09:44:57.000Z"
         },
         {
-          "title": "Sacha shares big news",
-          "link": "https://www.sarugbymag.co.za/sacha-shares-big-news/",
-          "summary": "Sacha Feinberg-Mngomezulu took to social media on Tuesday to end weeks of speculation about his personal life. The post Sacha shares big news appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sacha-Feinberg-Mngomezulu-Sarah-Langa-e1798547838311.jpg",
+          "title": "Sharks start Bok props, Hooker wings it",
+          "link": "https://www.sarugbymag.co.za/sharks-start-bok-props-hooker-wings-it/",
+          "summary": "Ox Nché and Thomas du Toit start in the Sharks’ front row for Saturday’s URC clash against the Lions at Kings Park, while Ethan Hooker shifts to the left wing. The post Sharks start Bok props, Hooker wings it appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Thomas-du-Toit-Ox-Nche-29-December-2026-Steve-Haag-Gallo-Images-e1798615447604.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-29T12:38:31.000Z"
+          "publishedAt": "2026-12-30T07:32:35.000Z"
         },
         {
-          "title": "Springbok’s Top 14 switch at ‘dead end’, help for ex-All Black at Racing and Irish forward’s Welsh loan",
-          "link": "https://www.planetrugby.com/news/springboks-top-14-switch-at-dead-end-help-for-ex-all-black-at-racing-and-irish-forwards-welsh-loan",
-          "summary": "In our latest transfers and rumours round-up, a rumoured Top 14 move from URC for a Springbok double Rugby World Cup winner has reached a dead end.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/29103604/Rugby-transfers-Springboks-RG-Snyman-Toulouses-David-Mele-and-Leinsters-Alex-Soroka-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2026-12-29T10:47:53.000Z"
+          "title": "Stormers, Bulls chase 100th win",
+          "link": "https://www.sarugbymag.co.za/stormers-bulls-chase-100th-win/",
+          "summary": "The Stormers and Bulls are locked on 99 north-south derby wins apiece heading into Sunday’s URC clash in Cape Town. The post Stormers, Bulls chase 100th win appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sebastian-de-Klerk-Sacha-Feinberg-Mngomezulu-3-January-2026-Grant-Pitcher-Gallo-Images-e1798610821299.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-30T06:12:04.000Z"
         },
         {
-          "title": "Jean-Luc sees light at end of tunnel",
-          "link": "https://www.sarugbymag.co.za/jean-luc-sees-light-at-end-of-tunnel/",
-          "summary": "Concussion-hit Springbok loose forward Jean-Luc du Preez’s almost year-long absence from the game could be nearing an end. The post Jean-Luc sees light at end of tunnel appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Jean-Luc-du-Preez-Bordeaux-e1798536407807.jpg",
+          "title": "World Rugby disciplinary process ‘fails the law’",
+          "link": "https://www.sarugbymag.co.za/world-rugby-disciplinary-process-fails-the-law/",
+          "summary": "South African lawyer Bertus Preller has published a 39-page legal analysis questioning the lawfulness of World Rugby’s Match Official Abuse Sanction Process. The post World Rugby disciplinary process ‘fails the law’…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Rassie-Erasmus-17-November-2026-Tom-OHanlon-Gallo-Images-e1794932611471.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-29T09:31:24.000Z"
+          "publishedAt": "2026-12-30T04:58:14.000Z"
         }
       ]
     },
@@ -145,12 +145,20 @@
       "title": "Proteas",
       "articles": [
         {
+          "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
+          "link": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+          "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426816.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-30T11:07:42.000Z"
+        },
+        {
           "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
           "link": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
           "summary": "Forceful allround display lands first win of white-ball leg against India",
           "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427485.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-29T20:08:00.000Z"
+          "publishedAt": "2026-12-30T06:02:16.000Z"
         },
         {
           "title": "James Rew added to England's Test squad for Cape Town",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427478.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-29T15:08:41.000Z"
-        },
-        {
-          "title": "Fleming 'annoyed' by nature of England's hefty defeat at Centurion",
-          "link": "https://www.cricinfo.com/ci/content/story/1568791.html?ex_cid=OTC-RSS",
-          "summary": "Coach says he'll speak to Jordan Cox about manner of his dismissal, edging Anrich Nortje to slip while trying to hit him back over his head",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427479.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-29T14:48:49.000Z"
         }
       ]
     }
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-29T20:31:12.826Z",
+    "generatedAt": "2026-12-30T11:23:03.949Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 2h 37m"
     },
     "forecast": [
-      {
-        "date": "2026-12-29",
-        "day": "Tue",
-        "dayOfMonth": 29,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-30",
         "day": "Wed",
         "dayOfMonth": 30,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2026-12-31",
@@ -1689,17 +1681,17 @@
         "date": "2027-01-01",
         "day": "Fri",
         "dayOfMonth": 1,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2027-01-02",
         "day": "Sat",
         "dayOfMonth": 2,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2027-01-03",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2027-01-05",
+        "day": "Tue",
+        "dayOfMonth": 5,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Fri 1, 09:00–12:00"
+        "etr": "Sat 2, 09:00–12:00"
       }
     ],
     "reliability": {
