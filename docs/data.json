@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:23:03.896Z",
-  "edition": "Updated 13:23 SAST — Wed, 30 Dec",
+  "generatedAt": "2026-12-30T19:57:26.832Z",
+  "edition": "Updated 21:57 SAST — Wed, 30 Dec",
   "sections": [
     {
       "id": "chess",
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-          "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-          "summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
+          "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+          "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T10:53:25.000Z"
+          "publishedAt": "2026-12-30T19:32:35.000Z"
         },
         {
-          "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-          "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-          "summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+          "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T10:49:17.000Z"
+          "publishedAt": "2026-12-30T19:21:54.000Z"
         },
         {
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+          "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-30T19:21:53.000Z"
+        },
+        {
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-30T10:47:35.000Z"
+          "publishedAt": "2026-12-30T19:17:46.000Z"
         },
         {
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-          "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-          "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-30T10:28:38.000Z"
-        },
-        {
-          "title": "Amsterdam protesters condemn US military strikes on Cuba",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-          "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+          "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+          "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+          "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T10:15:46.000Z"
+          "publishedAt": "2026-12-30T19:08:05.000Z"
         }
       ]
     },
@@ -98,6 +98,30 @@
       "id": "rugby",
       "title": "Springboks",
       "articles": [
+        {
+          "title": "50,000-plus crowd for north-south derby",
+          "link": "https://www.sarugbymag.co.za/50000-plus-crowd-for-north-south-derby/",
+          "summary": "Match-day tickets for Sunday's north-south URC derby between the Stormers and Bulls are sold out. The post 50,000-plus crowd for north-south derby appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/Stormers-fans-crowd-3-January-2026-Grant-Pitcher-Gallo-Images-e1785645444377.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-30T15:25:08.000Z"
+        },
+        {
+          "title": "Sharks team: Springboks duo named to start against Lions but Andre Esterhuizen suffers injury setback",
+          "link": "https://www.planetrugby.com/news/sharks-team-springboks-duo-named-to-start-against-lions-but-andre-esterhuizen-suffers-injury-setback",
+          "summary": "The Sharks have been boosted by the return of some Springboks to their starting line-up for Saturday's URC derby with the Lions in Durban.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/30123242/Thomas-du-Toit-and-Andre-Esterhuizen-photo-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2026-12-30T13:03:57.000Z"
+        },
+        {
+          "title": "JP backs Bok heavies to bring it",
+          "link": "https://www.sarugbymag.co.za/jp-backs-bok-heavies-to-bring-it/",
+          "summary": "Sharks coach JP Pietersen expects Ox Nché and Thomas du Toit to dominate up front from the outset against the Lions in Durban on Saturday. The post JP backs Bok heavies to bring it appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2670103-e1798630795847.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-30T11:43:12.000Z"
+        },
         {
           "title": "Wounded Lions seek ‘collective response’",
           "link": "https://www.sarugbymag.co.za/wounded-lions-seek-collective-response/",
@@ -113,30 +137,6 @@
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Andre-Esterhuizen-12-December-2026-Steve-Haag-Gallo-Images-e1798623844890.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2026-12-30T09:44:57.000Z"
-        },
-        {
-          "title": "Sharks start Bok props, Hooker wings it",
-          "link": "https://www.sarugbymag.co.za/sharks-start-bok-props-hooker-wings-it/",
-          "summary": "Ox Nché and Thomas du Toit start in the Sharks’ front row for Saturday’s URC clash against the Lions at Kings Park, while Ethan Hooker shifts to the left wing. The post Sharks start Bok props, Hooker wings it appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Thomas-du-Toit-Ox-Nche-29-December-2026-Steve-Haag-Gallo-Images-e1798615447604.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T07:32:35.000Z"
-        },
-        {
-          "title": "Stormers, Bulls chase 100th win",
-          "link": "https://www.sarugbymag.co.za/stormers-bulls-chase-100th-win/",
-          "summary": "The Stormers and Bulls are locked on 99 north-south derby wins apiece heading into Sunday’s URC clash in Cape Town. The post Stormers, Bulls chase 100th win appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Sebastian-de-Klerk-Sacha-Feinberg-Mngomezulu-3-January-2026-Grant-Pitcher-Gallo-Images-e1798610821299.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T06:12:04.000Z"
-        },
-        {
-          "title": "World Rugby disciplinary process ‘fails the law’",
-          "link": "https://www.sarugbymag.co.za/world-rugby-disciplinary-process-fails-the-law/",
-          "summary": "South African lawyer Bertus Preller has published a 39-page legal analysis questioning the lawfulness of World Rugby’s Match Official Abuse Sanction Process. The post World Rugby disciplinary process ‘fails the law’…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/11/Rassie-Erasmus-17-November-2026-Tom-OHanlon-Gallo-Images-e1794932611471.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T04:58:14.000Z"
         }
       ]
     },
@@ -144,6 +144,30 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+          "link": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+          "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427526.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-30T19:24:27.000Z"
+        },
+        {
+          "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+          "link": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
+          "summary": "Temba Bavuma moved to second, Kagiso Rabada to fourth, and Gus Atkinson to fourth among Test batters, bowlers and allrounders, respectively",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/423700/423753.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-30T12:57:38.000Z"
+        },
+        {
+          "title": "Root may return to No.3 as England seek to shore up faltering batting",
+          "link": "https://www.cricinfo.com/ci/content/story/1568870.html?ex_cid=OTC-RSS",
+          "summary": "Coach Fleming says promotion is an option, with series up for grabs at Cape Town next week",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427314.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-30T12:04:20.000Z"
+        },
         {
           "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
           "link": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
@@ -159,30 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427485.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-30T06:02:16.000Z"
-        },
-        {
-          "title": "James Rew added to England's Test squad for Cape Town",
-          "link": "https://www.cricinfo.com/ci/content/story/1568802.html?ex_cid=OTC-RSS",
-          "summary": "England add another replacement to their squad after Tribe underwent eye surgery on Christmas Eve",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/418300/418383.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-29T17:25:32.000Z"
-        },
-        {
-          "title": "Unchanged India bowl with an eye on series win",
-          "link": "https://www.cricinfo.com/ci/content/story/1568794.html?ex_cid=OTC-RSS",
-          "summary": "South Africa handed Yasmeen Khan a debut, while also bringing in Sune Luus and Seshnie Naidu",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427245.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-29T16:01:24.000Z"
-        },
-        {
-          "title": "Bavuma: 'We asked for character and attitude, and we got it'",
-          "link": "https://www.cricinfo.com/ci/content/story/1568792.html?ex_cid=OTC-RSS",
-          "summary": "South Africa captain proud of team's response after 191-run victory in second Test",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427478.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-29T15:08:41.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-30T11:23:03.949Z",
+    "generatedAt": "2026-12-30T19:57:26.871Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 2h 37m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
