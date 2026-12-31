@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-31T11:41:46.618Z",
-  "edition": "Updated 13:41 SAST — Thu, 31 Dec",
+  "generatedAt": "2026-12-31T20:16:59.389Z",
+  "edition": "Updated 22:16 SAST — Thu, 31 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
+          "link": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
+          "summary": "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England’s Bodhana Sivanandan took silver at the FIDE…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-31T17:00:00.000Z"
+        },
+        {
+          "title": "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
+          "summary": "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-31T16:00:00.000Z"
+        },
+        {
+          "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+          "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-31T12:10:00.000Z"
+        },
         {
           "title": "ChessBase Christmas Puzzles 4",
           "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
@@ -15,36 +39,12 @@
           "publishedAt": "2026-12-31T12:00:00.000Z"
         },
         {
-          "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-          "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-31T06:30:00.000Z"
-        },
-        {
           "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
           "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
           "summary": "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3–1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured…",
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-30T21:40:00.000Z"
-        },
-        {
-          "title": "Kasparov and Topalov headline KCF",
-          "link": "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
-          "summary": "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak,…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-30T11:55:00.000Z"
-        },
-        {
-          "title": "World Blitz Championship - Live!",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-          "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-30T11:50:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-          "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-          "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-31T11:28:13.000Z"
-        },
-        {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-31T11:25:36.000Z"
+          "publishedAt": "2026-12-31T20:15:31.000Z"
         },
         {
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-31T11:19:18.000Z"
-        },
-        {
-          "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-          "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-          "summary": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+          "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-31T11:18:21.000Z"
+          "publishedAt": "2026-12-31T19:53:38.000Z"
         },
         {
-          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-          "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
-          "source": "BBC News",
-          "publishedAt": "2026-12-31T11:08:35.000Z"
+          "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+          "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+          "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-31T19:42:42.000Z"
+        },
+        {
+          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+          "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-31T19:25:01.000Z"
+        },
+        {
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2026-12-31T19:24:50.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Ackers: You can’t ask for a bigger challenge",
-          "link": "https://www.sarugbymag.co.za/ackers-you-cant-ask-for-a-bigger-challenge/",
-          "summary": "Bulls coach Johan Ackermann has explained his team selection and 6-2 bench split for Sunday’s sold-out north-south URC derby against the Stormers. The post Ackers: You can’t ask for a bigger challenge appeared first on…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Elrigh-Louw-24-October-2026-Anton-Geyser-Gallo-Images-e1798703195291.jpg",
+          "title": "Pollard’s return ‘not the best news’",
+          "link": "https://www.sarugbymag.co.za/pollards-return-not-best-news/",
+          "summary": "Boss John Dobson has singled out Bulls flyhalf Handré Pollard's experience, game management and composure as major threats to the Stormers on Sunday. The post Pollard’s return ‘not the best news’ appeared first on SA…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2501929-e1798736507943.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-31T11:05:16.000Z"
+          "publishedAt": "2026-12-31T17:50:05.000Z"
         },
         {
-          "title": "Bulls load up on Boks for landmark derby",
-          "link": "https://www.sarugbymag.co.za/bulls-load-up-on-boks-for-landmark-derby/",
-          "summary": "Bulls coach Johan Ackermann has recalled Handré Pollard and Elrigh Louw to his starting XV for Sunday’s sold-out north-south URC derby against the Stormers in Cape Town. The post Bulls load up on Boks for landmark derby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Handre-Pollard-30-December-2026-Anton-Geyser-Gallo-Images-e1798702017521.jpg",
+          "title": "Stormers support under-fire Sacha",
+          "link": "https://www.sarugbymag.co.za/stormers-support-fire-sacha/",
+          "summary": "The Stormers camp have rallied around Sacha Feinberg-Mngomezulu after the Springbok star was recently targeted by online abuse. The post Stormers support under-fire Sacha appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2667787-e1798733183792.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-31T11:00:53.000Z"
+          "publishedAt": "2026-12-31T16:35:43.000Z"
         },
         {
-          "title": "Stormers team: Cheslin Kolbe STARTS sold-out derby in double celebration against Bulls",
-          "link": "https://www.planetrugby.com/news/stormers-team-cheslin-kolbe-starts-against-bulls",
-          "summary": "Springboks superstar Cheslin Kolbe will make his Stormers comeback when they face the Bulls in the United Rugby Championship.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/31101440/Cheslin-Kolbe-and-Connor-Evans-for-Stormers-Alamy-120x120.jpg",
+          "title": "Dobbo not worried about Chessie",
+          "link": "https://www.sarugbymag.co.za/dobbo-not-worried-chessie/",
+          "summary": "John Dobson is confident Cheslin Kolbe's lay-off will not hold him back against the Bulls, while Stormers skipper Ruhan Nel has been impressed by the Springbok star's hunger. The post Dobbo not worried about Chessie…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/CheslinKolbeattraining-1-e1798727871877.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-31T14:08:53.000Z"
+        },
+        {
+          "title": "Bulls team: Handre Pollard returns as seven Springboks in starting side to face Stormers",
+          "link": "https://www.planetrugby.com/news/bulls-team-handre-pollard-one-of-seven-springboks-in-starting-team-v-stormers",
+          "summary": "Springboks fly-half Handre Pollard has been recalled to the Bulls' starting XV that will face the Stormers in the United Rugby Championship on Sunday.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/31133127/Handre-Pollard-and-Elrigh-Louw-for-Bulls-Alamy-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-31T10:20:11.000Z"
+          "publishedAt": "2026-12-31T13:39:27.000Z"
         },
         {
-          "title": "King Kolbe the jewel in Stormers 23",
-          "link": "https://www.sarugbymag.co.za/king-kolbe-jewel-stormers-23/",
-          "summary": "Cheslin Kolbe will make his comeback and 50th Stormers appearance as part of a Bok-powered side to battle the Bulls in Sunday’s north-south derby at Cape Town Stadium. The post King Kolbe the jewel in Stormers 23…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/CheslinKolbeattraining-e1798701756925.jpg",
+          "title": "Stormers suffer lock blow",
+          "link": "https://www.sarugbymag.co.za/stormers-suffer-lock-blow-2/",
+          "summary": "A serious injury to an influential member of the Stormers’ second row has left the Cape Town-based club on a \"razor's edge\", according to director of rugby John Dobson. The post Stormers suffer lock blow appeared first…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2643633-e1798720698654.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-31T09:38:56.000Z"
-        },
-        {
-          "title": "JP hails ‘phenomenal’ Hartzenberg",
-          "link": "https://www.sarugbymag.co.za/jp-hails-phenomenal-hartzenberg/",
-          "summary": "Sharks coach JP Pietersen has delivered a glowing endorsement of Suleiman Hartzenberg, praising the centre’s impact and influence since joining the Durban-based club. The post JP hails ‘phenomenal’ Hartzenberg appeared…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660891-e1798709562577.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-31T09:35:08.000Z"
+          "publishedAt": "2026-12-31T13:10:58.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+          "link": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+          "summary": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2026-12-31T14:39:52.000Z"
+        },
         {
           "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
           "link": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426816.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-30T11:07:42.000Z"
-        },
-        {
-          "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
-          "link": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
-          "summary": "Forceful allround display lands first win of white-ball leg against India",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427485.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-30T06:02:16.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-31T11:41:46.657Z",
+    "generatedAt": "2026-12-31T20:16:59.441Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 2h 18m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
