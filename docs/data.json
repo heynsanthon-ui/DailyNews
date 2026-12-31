@@ -1,18 +1,34 @@
 {
-  "generatedAt": "2026-12-30T19:57:26.832Z",
-  "edition": "Updated 21:57 SAST — Wed, 30 Dec",
+  "generatedAt": "2026-12-31T11:41:46.618Z",
+  "edition": "Updated 13:41 SAST — Thu, 31 Dec",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
         {
-          "title": "World Blitz Championship - Live!",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-          "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss…",
+          "title": "ChessBase Christmas Puzzles 4",
+          "link": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
+          "summary": "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out – and see…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-30T11:50:00.000Z"
+          "publishedAt": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+          "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-31T06:30:00.000Z"
+        },
+        {
+          "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
+          "link": "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
+          "summary": "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3–1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2026-12-30T21:40:00.000Z"
         },
         {
           "title": "Kasparov and Topalov headline KCF",
@@ -20,31 +36,15 @@
           "summary": "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak,…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-30T11:45:00.000Z"
+          "publishedAt": "2026-12-30T11:55:00.000Z"
         },
         {
-          "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
-          "summary": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions…",
+          "title": "World Blitz Championship - Live!",
+          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+          "summary": "The World Blitz Championships are taking place on 29-30 December in Istanbul, Türkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss…",
           "image": null,
           "source": "ChessBase",
-          "publishedAt": "2026-12-30T11:10:00.000Z"
-        },
-        {
-          "title": "World Blitz Open: Niemann leads ahead of Gurel and Xiong",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-4",
-          "summary": "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10½ points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-30T06:25:00.000Z"
-        },
-        {
-          "title": "ChessBase in Istanbul (3) – The first champions emerge",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-3",
-          "summary": "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-29T23:00:00.000Z"
+          "publishedAt": "2026-12-30T11:50:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-          "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+          "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+          "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+          "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T19:32:35.000Z"
+          "publishedAt": "2026-12-31T11:28:13.000Z"
         },
         {
-          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-          "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T19:21:54.000Z"
-        },
-        {
-          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-          "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-          "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T19:21:53.000Z"
-        },
-        {
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
           "source": "BBC News",
-          "publishedAt": "2026-12-30T19:17:46.000Z"
+          "publishedAt": "2026-12-31T11:25:36.000Z"
         },
         {
-          "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-          "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-          "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-31T11:19:18.000Z"
+        },
+        {
+          "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+          "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+          "summary": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-30T19:08:05.000Z"
+          "publishedAt": "2026-12-31T11:18:21.000Z"
+        },
+        {
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+          "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
+          "source": "BBC News",
+          "publishedAt": "2026-12-31T11:08:35.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "50,000-plus crowd for north-south derby",
-          "link": "https://www.sarugbymag.co.za/50000-plus-crowd-for-north-south-derby/",
-          "summary": "Match-day tickets for Sunday's north-south URC derby between the Stormers and Bulls are sold out. The post 50,000-plus crowd for north-south derby appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/08/Stormers-fans-crowd-3-January-2026-Grant-Pitcher-Gallo-Images-e1785645444377.jpg",
+          "title": "Ackers: You can’t ask for a bigger challenge",
+          "link": "https://www.sarugbymag.co.za/ackers-you-cant-ask-for-a-bigger-challenge/",
+          "summary": "Bulls coach Johan Ackermann has explained his team selection and 6-2 bench split for Sunday’s sold-out north-south URC derby against the Stormers. The post Ackers: You can’t ask for a bigger challenge appeared first on…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Elrigh-Louw-24-October-2026-Anton-Geyser-Gallo-Images-e1798703195291.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T15:25:08.000Z"
+          "publishedAt": "2026-12-31T11:05:16.000Z"
         },
         {
-          "title": "Sharks team: Springboks duo named to start against Lions but Andre Esterhuizen suffers injury setback",
-          "link": "https://www.planetrugby.com/news/sharks-team-springboks-duo-named-to-start-against-lions-but-andre-esterhuizen-suffers-injury-setback",
-          "summary": "The Sharks have been boosted by the return of some Springboks to their starting line-up for Saturday's URC derby with the Lions in Durban.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/30123242/Thomas-du-Toit-and-Andre-Esterhuizen-photo-120x120.jpg",
+          "title": "Bulls load up on Boks for landmark derby",
+          "link": "https://www.sarugbymag.co.za/bulls-load-up-on-boks-for-landmark-derby/",
+          "summary": "Bulls coach Johan Ackermann has recalled Handré Pollard and Elrigh Louw to his starting XV for Sunday’s sold-out north-south URC derby against the Stormers in Cape Town. The post Bulls load up on Boks for landmark derby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Handre-Pollard-30-December-2026-Anton-Geyser-Gallo-Images-e1798702017521.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2026-12-31T11:00:53.000Z"
+        },
+        {
+          "title": "Stormers team: Cheslin Kolbe STARTS sold-out derby in double celebration against Bulls",
+          "link": "https://www.planetrugby.com/news/stormers-team-cheslin-kolbe-starts-against-bulls",
+          "summary": "Springboks superstar Cheslin Kolbe will make his Stormers comeback when they face the Bulls in the United Rugby Championship.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/31101440/Cheslin-Kolbe-and-Connor-Evans-for-Stormers-Alamy-120x120.jpg",
           "source": "Planet Rugby",
-          "publishedAt": "2026-12-30T13:03:57.000Z"
+          "publishedAt": "2026-12-31T10:20:11.000Z"
         },
         {
-          "title": "JP backs Bok heavies to bring it",
-          "link": "https://www.sarugbymag.co.za/jp-backs-bok-heavies-to-bring-it/",
-          "summary": "Sharks coach JP Pietersen expects Ox Nché and Thomas du Toit to dominate up front from the outset against the Lions in Durban on Saturday. The post JP backs Bok heavies to bring it appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2670103-e1798630795847.jpg",
+          "title": "King Kolbe the jewel in Stormers 23",
+          "link": "https://www.sarugbymag.co.za/king-kolbe-jewel-stormers-23/",
+          "summary": "Cheslin Kolbe will make his comeback and 50th Stormers appearance as part of a Bok-powered side to battle the Bulls in Sunday’s north-south derby at Cape Town Stadium. The post King Kolbe the jewel in Stormers 23…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/CheslinKolbeattraining-e1798701756925.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T11:43:12.000Z"
+          "publishedAt": "2026-12-31T09:38:56.000Z"
         },
         {
-          "title": "Wounded Lions seek ‘collective response’",
-          "link": "https://www.sarugbymag.co.za/wounded-lions-seek-collective-response/",
-          "summary": "Assistant coach Ricardo Loubscher says the Lions \"have to be better\" in Saturday’s URC derby against the Sharks at Kings Park. The post Wounded Lions seek ‘collective response’ appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lions-training-29-Dec-2026-e1798625560464.jpg",
+          "title": "JP hails ‘phenomenal’ Hartzenberg",
+          "link": "https://www.sarugbymag.co.za/jp-hails-phenomenal-hartzenberg/",
+          "summary": "Sharks coach JP Pietersen has delivered a glowing endorsement of Suleiman Hartzenberg, praising the centre’s impact and influence since joining the Durban-based club. The post JP hails ‘phenomenal’ Hartzenberg appeared…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/TL_2660891-e1798709562577.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T10:13:05.000Z"
-        },
-        {
-          "title": "‘Setback’ delays André the Giant’s return",
-          "link": "https://www.sarugbymag.co.za/setback-delays-andre-the-giants-return/",
-          "summary": "Sharks coach JP Pietersen has explained why André Esterhuizen will not face the Lions in Saturday’s URC derby at Kings Park. The post ‘Setback’ delays André the Giant’s return appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Andre-Esterhuizen-12-December-2026-Steve-Haag-Gallo-Images-e1798623844890.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2026-12-30T09:44:57.000Z"
+          "publishedAt": "2026-12-31T09:35:08.000Z"
         }
       ]
     },
@@ -150,7 +150,7 @@
           "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
           "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427526.jpg",
           "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-30T19:24:27.000Z"
+          "publishedAt": "2026-12-31T08:55:13.000Z"
         },
         {
           "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2026-12-30T19:57:26.871Z",
+    "generatedAt": "2026-12-31T11:41:46.657Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 2h 18m"
     },
     "forecast": [
-      {
-        "date": "2026-12-30",
-        "day": "Wed",
-        "dayOfMonth": 30,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2026-12-31",
         "day": "Thu",
         "dayOfMonth": 31,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2027-01-01",
@@ -1689,17 +1681,17 @@
         "date": "2027-01-02",
         "day": "Sat",
         "dayOfMonth": 2,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2027-01-03",
         "day": "Sun",
         "dayOfMonth": 3,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2027-01-04",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2027-01-06",
+        "day": "Wed",
+        "dayOfMonth": 6,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Sat 2, 09:00–12:00"
+        "etr": "Sun 3, 09:00–12:00"
       }
     ],
     "reliability": {
@@ -1753,7 +1753,7 @@
           "scheduledHours": 4
         },
         {
-          "month": "Sep",
+          "month": "Oct",
           "unplannedHours": 8,
           "scheduledHours": 2
         },
@@ -1763,7 +1763,7 @@
           "scheduledHours": 5
         },
         {
-          "month": "Nov",
+          "month": "Dec",
           "unplannedHours": 6,
           "scheduledHours": 3
         },
