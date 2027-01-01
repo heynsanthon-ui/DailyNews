@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2027-01-01T11:55:33.174Z",
-  "edition": "Updated 13:55 SAST — Fri, 01 Jan",
+  "generatedAt": "2027-01-01T20:35:46.347Z",
+  "edition": "Updated 22:35 SAST — Fri, 01 Jan",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\"",
+          "link": "https://en.chessbase.com/post/ramesh-interview-turkish-team",
+          "summary": "From 1 January 2027, GM R.B. Ramesh is the head coach of the Turkish national team. The coach who has worked with Praggnanandhaa, Vaishali, Aravindh, Karthikeyan and so many others has signed a two-year contract with…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2027-01-01T20:00:00.000Z"
+        },
+        {
+          "title": "Christmas Puzzles Solutions",
+          "link": "https://en.chessbase.com/post/christmas-puzzles-solutions-7",
+          "summary": "As promised here are the solutions to all thirteen rather unusual puzzles we presented to you over the Christmas week. How many were you able to solve? Today we provide full analysis and engine support, so you can check…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2027-01-01T15:27:39.000Z"
+        },
         {
           "title": "ChessBase in Istanbul (5) – The final day!",
           "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-5",
@@ -29,22 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-31T17:00:00.000Z"
-        },
-        {
-          "title": "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
-          "summary": "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-31T16:00:00.000Z"
-        },
-        {
-          "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
-          "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-          "summary": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-31T12:10:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-          "source": "BBC News",
-          "publishedAt": "2027-01-01T11:53:42.000Z"
-        },
-        {
-          "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-          "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-          "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T11:15:34.000Z"
-        },
-        {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-01T11:03:29.000Z"
+          "publishedAt": "2027-01-01T20:09:27.000Z"
         },
         {
-          "title": "Ukraine reports six civilians killed during new year truce with Russia",
-          "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-          "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+          "title": "Thousands take part in Dutch new year dive into sea",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+          "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T10:43:59.000Z"
+          "publishedAt": "2027-01-01T20:00:43.000Z"
         },
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+          "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+          "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-01T19:59:05.000Z"
+        },
+        {
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+          "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-01T10:41:37.000Z"
+          "publishedAt": "2027-01-01T19:52:32.000Z"
+        },
+        {
+          "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+          "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-01T19:23:44.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "JP Pietersen reveals why Ox Nche and Thomas du Toit’s return will be ‘huge’ for Sharks against Lions",
-          "link": "https://www.planetrugby.com/news/jp-pietersen-reveals-why-ox-nche-and-thomas-du-toits-return-will-be-huge-for-sharks-against-lions",
-          "summary": "Sharks boss JP Pietersen is backing Springboks front-row duo Ox Nche and Thomas du Toit to give his team an edge in the scrums in Saturday's clash with the Lions in Durban.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01094842/Thomas-du-Toit-and-Ox-Nche-image-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2027-01-01T09:57:16.000Z"
-        },
-        {
-          "title": "Siya Kolisi ‘a high level of risk’ as Springboks captain’s absence addressed by Stormers boss",
-          "link": "https://www.planetrugby.com/news/siya-kolisi-a-high-level-of-risk-as-springboks-captains-absence-addressed-by-stormers-boss",
-          "summary": "An update has been provided after Siya Kolisi was surprisingly absent from the Stormers' 23 for this weekend's huge clash against the Bulls.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01090615/Siya-Kolisi-and-John-Dobson-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2027-01-01T09:12:35.000Z"
-        },
-        {
-          "title": "Springboks legend’s Rugby World Cup ‘hope’ and the ‘surprise’ it could bring for rising stars and fading heroes",
-          "link": "https://www.planetrugby.com/news/springboks-legends-rugby-world-cup-hope",
-          "summary": "Rugby World Cup year is upon us and the race is very much hotting up as players look to secure their place on the plane.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2026/12/31124434/Springboks-RWC-2023-celebration-and-Naas-Botha-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2027-01-01T07:57:49.000Z"
-        },
-        {
-          "title": "Bulls forced into late change",
-          "link": "https://www.sarugbymag.co.za/bulls-forced-into-late-change/",
-          "summary": "The Bulls have made an injury-enforced change to their match 23 for Sunday's north-south URC derby against the Stormers. The post Bulls forced into late change appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/10/2271898032-e1791887876906.jpg",
+          "title": "Superbru: Sharks, Stormers start 2027 with wins",
+          "link": "https://www.sarugbymag.co.za/superbru-sharks-stormers-start-2027-with-wins/",
+          "summary": "The Sharks and Stormers will kick off the new year with victories at Kings Park and Cape Town Stadium respectively, according to the SA Rugby magazine team. The post Superbru: Sharks, Stormers start 2027 with wins…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Sacha-Feinberg-Mngomezulu-3-January-2026-Grant-Pitcher-Gallo-Images-e1798819176791.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-01T07:00:02.000Z"
+          "publishedAt": "2027-01-01T16:01:22.000Z"
         },
         {
-          "title": "‘Pressure’s on us, not the Bulls’",
-          "link": "https://www.sarugbymag.co.za/pressures-us-not-bulls/",
-          "summary": "Director of rugby John Dobson has placed the burden on his Stormers side for Sunday's north-south derby at Cape Town Stadium, where the Bulls arrive \"with nothing to lose\". The post ‘Pressure’s on us, not the Bulls’…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2636216-e1798768295706.jpg",
+          "title": "Springboks: Sharks star makes bold revelation about his Test ambitions",
+          "link": "https://www.planetrugby.com/news/springboks-sharks-star-makes-bold-revelation-about-his-test-ambitions",
+          "summary": "Sharks star Jurenzo Julius has opened up on his ambitions of representing the Springboks at Test level one day and is working hard towards reaching that goal.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01135408/Jurenzo-Julius-photograph-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2027-01-01T14:16:10.000Z"
+        },
+        {
+          "title": "Akker: I pushed myself too hard",
+          "link": "https://www.sarugbymag.co.za/akker-pushed-hard/",
+          "summary": "Bulls hooker Akker van der Merwe says it was “quite difficult psychologically” to overcome a series of injury setbacks in 2026. The post Akker: I pushed myself too hard appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Akker-van-der-Merwe-5-December-2026-Alche-Greeff-Gallo-Images-e1798808490986.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-01T04:05:26.000Z"
+          "publishedAt": "2027-01-01T13:02:59.000Z"
+        },
+        {
+          "title": "Siya helping Siba outrun the big boys",
+          "link": "https://www.sarugbymag.co.za/siya-helping-siba-outrun-big-boys/",
+          "summary": "Lions flanker Siba Mahashe is proud to be compared to Siya Kolisi, and to have spent time with the Springbok icon, whom he can call on as he makes his way in the sport. The post Siya helping Siba outrun the big boys…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2667540-e1798807148634.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2027-01-01T12:45:38.000Z"
+        },
+        {
+          "title": "All Blacks equal Springboks tally in French publication’s team of the year as Jordie Barrett accolade disputed",
+          "link": "https://www.planetrugby.com/news/all-blacks-equal-springboks-tally-in-midi-olympique-team-of-the-year",
+          "summary": "Midi Olympique have named their team of the year after another thrilling year of international rugby.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01115847/Jordie-Barrett-and-Malcolm-Marx-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2027-01-01T12:08:05.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "South Africa aiming to peak at right time again in Test summer finale",
+          "link": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
+          "summary": "Settled hosts pondering spin options for \"iconic\" series decider at Newlands",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427563.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2027-01-01T15:33:14.000Z"
+        },
         {
           "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
           "link": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427314.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-30T12:04:20.000Z"
-        },
-        {
-          "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
-          "link": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
-          "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426816.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-30T11:07:42.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2027-01-01T11:55:33.241Z",
+    "generatedAt": "2027-01-01T20:35:46.416Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 2h 4m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
