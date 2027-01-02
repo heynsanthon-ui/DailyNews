@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2027-01-01T20:35:46.347Z",
-  "edition": "Updated 22:35 SAST — Fri, 01 Jan",
+  "generatedAt": "2027-01-02T10:56:12.203Z",
+  "edition": "Updated 12:56 SAST — Sat, 02 Jan",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "Fischer on the five greatest players",
+          "link": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+          "summary": "Bobby Fischer ranks the five grandmasters who tested him most. In this 21-minute, first-person video, recorded in 2005, he describes the reason for his choice of the strongest players, and how they challenged his…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2027-01-02T09:00:00.000Z"
+        },
         {
           "title": "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\"",
           "link": "https://en.chessbase.com/post/ramesh-interview-turkish-team",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2026-12-31T23:50:00.000Z"
-        },
-        {
-          "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
-          "link": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
-          "summary": "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England’s Bodhana Sivanandan took silver at the FIDE…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-31T17:00:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "title": "Why have the US and Israel launched fresh strikes on Iran?",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "summary": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to…",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc8e/live/2d7b87a0-0699-11f2-b95c-3b742ce37f43.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-01T20:09:27.000Z"
+          "publishedAt": "2027-01-02T10:52:36.000Z"
         },
         {
-          "title": "Thousands take part in Dutch new year dive into sea",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-          "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+          "title": "As US, Israel resume strikes on Iran, what happens next?",
+          "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+          "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T20:00:43.000Z"
+          "publishedAt": "2027-01-02T10:00:45.000Z"
         },
         {
-          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-          "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-          "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+          "title": "Colombia’s president says strike on drug trafficking group kills 31",
+          "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+          "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T19:59:05.000Z"
+          "publishedAt": "2027-01-02T09:48:13.000Z"
         },
         {
-          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-          "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+          "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+          "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+          "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T09:43:48.000Z"
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-01T19:52:32.000Z"
-        },
-        {
-          "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-          "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-01T19:23:44.000Z"
+          "publishedAt": "2027-01-02T09:33:32.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
+          "title": "Watch: Stormers bullish for ‘special’ W",
+          "link": "https://www.sarugbymag.co.za/watch-stormers-bullish-special-w/",
+          "summary": "Deon Fourie and Haashim Pead join coaches Rito Hlungwani and Dawie Snyman in discussing the history of the north-south derby ahead of Sunday's clash in Cape Town. The post Watch: Stormers bullish for ‘special’ W…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_1881052-e1798871767295.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2027-01-02T06:38:50.000Z"
+        },
+        {
+          "title": "Dobbo shows European rivals his hand",
+          "link": "https://www.sarugbymag.co.za/dobbo-shows-european-rivals-hand/",
+          "summary": "Stormers boss John Dobson has given insight into his lineup for next week's Investec Champions Cup round-three clash with Gloucester in England. The post Dobbo shows European rivals his hand appeared first on SA Rugby…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Andre-Hugo-Venter-at-Stormers-training.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2027-01-02T04:05:27.000Z"
+        },
+        {
+          "title": "Three Boks front top XV for 2026",
+          "link": "https://www.sarugbymag.co.za/three-boks-front-top-xv-2026/",
+          "summary": "Three Springboks have been named in a global lineup of players who stood out over the course of last year. The post Three Boks front top XV for 2026 appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2617228-e1798868513100.jpg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2027-01-02T04:02:48.000Z"
+        },
+        {
+          "title": "Yaqeen the future, but ‘we can’t move Sacha’",
+          "link": "https://www.sarugbymag.co.za/yaqeen-future-cant-move-sacha/",
+          "summary": "Playing flyhalf is one of Sacha Feinberg-Mngomezulu's terms for staying at the Stormers, but he will wear No 15 on Sunday because that is what the team needs. The post Yaqeen the future, but ‘we can’t move Sacha’…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Sacha-Feinberg-Mngomezulu-and-Yaqeen-Ahmed-e1798825296342.jpeg",
+          "source": "SA Rugby Mag",
+          "publishedAt": "2027-01-02T04:00:44.000Z"
+        },
+        {
           "title": "Superbru: Sharks, Stormers start 2027 with wins",
           "link": "https://www.sarugbymag.co.za/superbru-sharks-stormers-start-2027-with-wins/",
           "summary": "The Sharks and Stormers will kick off the new year with victories at Kings Park and Cape Town Stadium respectively, according to the SA Rugby magazine team. The post Superbru: Sharks, Stormers start 2027 with wins…",
           "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Sacha-Feinberg-Mngomezulu-3-January-2026-Grant-Pitcher-Gallo-Images-e1798819176791.jpg",
           "source": "SA Rugby Mag",
           "publishedAt": "2027-01-01T16:01:22.000Z"
-        },
-        {
-          "title": "Springboks: Sharks star makes bold revelation about his Test ambitions",
-          "link": "https://www.planetrugby.com/news/springboks-sharks-star-makes-bold-revelation-about-his-test-ambitions",
-          "summary": "Sharks star Jurenzo Julius has opened up on his ambitions of representing the Springboks at Test level one day and is working hard towards reaching that goal.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01135408/Jurenzo-Julius-photograph-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2027-01-01T14:16:10.000Z"
-        },
-        {
-          "title": "Akker: I pushed myself too hard",
-          "link": "https://www.sarugbymag.co.za/akker-pushed-hard/",
-          "summary": "Bulls hooker Akker van der Merwe says it was “quite difficult psychologically” to overcome a series of injury setbacks in 2026. The post Akker: I pushed myself too hard appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Akker-van-der-Merwe-5-December-2026-Alche-Greeff-Gallo-Images-e1798808490986.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-01T13:02:59.000Z"
-        },
-        {
-          "title": "Siya helping Siba outrun the big boys",
-          "link": "https://www.sarugbymag.co.za/siya-helping-siba-outrun-big-boys/",
-          "summary": "Lions flanker Siba Mahashe is proud to be compared to Siya Kolisi, and to have spent time with the Springbok icon, whom he can call on as he makes his way in the sport. The post Siya helping Siba outrun the big boys…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2667540-e1798807148634.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-01T12:45:38.000Z"
-        },
-        {
-          "title": "All Blacks equal Springboks tally in French publication’s team of the year as Jordie Barrett accolade disputed",
-          "link": "https://www.planetrugby.com/news/all-blacks-equal-springboks-tally-in-midi-olympique-team-of-the-year",
-          "summary": "Midi Olympique have named their team of the year after another thrilling year of international rugby.",
-          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/01115847/Jordie-Barrett-and-Malcolm-Marx-1-120x120.jpg",
-          "source": "Planet Rugby",
-          "publishedAt": "2027-01-01T12:08:05.000Z"
         }
       ]
     },
@@ -1655,27 +1655,19 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2027-01-01T20:35:46.416Z",
+    "generatedAt": "2027-01-02T10:56:12.249Z",
     "status": {
-      "level": "operational",
-      "label": "🟢 Grid Operational"
+      "level": "planned",
+      "label": "🟡 Planned Maintenance In 3h 4m"
     },
     "forecast": [
-      {
-        "date": "2027-01-01",
-        "day": "Fri",
-        "dayOfMonth": 1,
-        "hasOutage": true,
-        "window": "14:00–16:30",
-        "infrastructure": "Wapadrand Substation Upgrades"
-      },
       {
         "date": "2027-01-02",
         "day": "Sat",
         "dayOfMonth": 2,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "14:00–16:30",
+        "infrastructure": "Wapadrand Substation Upgrades"
       },
       {
         "date": "2027-01-03",
@@ -1689,17 +1681,17 @@
         "date": "2027-01-04",
         "day": "Mon",
         "dayOfMonth": 4,
-        "hasOutage": true,
-        "window": "09:00–12:00",
-        "infrastructure": "Die Wilgers Feeder Cable Replacement"
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       },
       {
         "date": "2027-01-05",
         "day": "Tue",
         "dayOfMonth": 5,
-        "hasOutage": false,
-        "window": null,
-        "infrastructure": null
+        "hasOutage": true,
+        "window": "09:00–12:00",
+        "infrastructure": "Die Wilgers Feeder Cable Replacement"
       },
       {
         "date": "2027-01-06",
@@ -1716,26 +1708,34 @@
         "hasOutage": false,
         "window": null,
         "infrastructure": null
+      },
+      {
+        "date": "2027-01-08",
+        "day": "Fri",
+        "dayOfMonth": 8,
+        "hasOutage": false,
+        "window": null,
+        "infrastructure": null
       }
     ],
     "maintenance": [
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "infrastructure": "Wapadrand Substation Upgrades",
         "status": "Scheduled",
         "etr": "Today, 14:00–16:30"
       },
       {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "infrastructure": "Garsfontein Rd Transformer Repair",
         "status": "In Progress",
         "etr": "~45 min remaining"
       },
       {
-        "date": "2027-01-04",
+        "date": "2027-01-05",
         "infrastructure": "Die Wilgers Feeder Cable Replacement",
         "status": "Scheduled",
-        "etr": "Mon 4, 09:00–12:00"
+        "etr": "Tue 5, 09:00–12:00"
       }
     ],
     "reliability": {
