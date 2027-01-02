@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2027-01-02T10:56:12.203Z",
-  "edition": "Updated 12:56 SAST — Sat, 02 Jan",
+  "generatedAt": "2027-01-02T18:46:51.812Z",
+  "edition": "Updated 20:46 SAST — Sat, 02 Jan",
   "sections": [
     {
       "id": "chess",
       "title": "Chess",
       "articles": [
+        {
+          "title": "FIDE ratings - January 2027",
+          "link": "https://en.chessbase.com/post/fide-ratings-january-2027",
+          "summary": "Magnus Carlsen remains the world's number one in the first FIDE rating list of 2027, just 12 points ahead of Fabiano Caruana and Hikaru Nakamura. London Chess Classic winner Nodirbek Abdusattorov has returned to the top…",
+          "image": null,
+          "source": "ChessBase",
+          "publishedAt": "2027-01-02T16:30:00.000Z"
+        },
         {
           "title": "Fischer on the five greatest players",
           "link": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
@@ -37,14 +45,6 @@
           "image": null,
           "source": "ChessBase",
           "publishedAt": "2027-01-01T06:00:00.000Z"
-        },
-        {
-          "title": "Astana to host the 2030 FIDE Chess Olympiad",
-          "link": "https://en.chessbase.com/post/astana-host-2030-fide-chess-olympiad",
-          "summary": "Astana has been selected to host the 2030 Chess Olympiad, alongside the Chess Olympiad for People with Disabilities and the FIDE Congress. Kazakhstan's bid received 113 votes in favour and 48 against at the…",
-          "image": null,
-          "source": "ChessBase",
-          "publishedAt": "2026-12-31T23:50:00.000Z"
         }
       ]
     },
@@ -53,44 +53,44 @@
       "title": "World & Politics",
       "articles": [
         {
-          "title": "Why have the US and Israel launched fresh strikes on Iran?",
-          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-          "summary": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to…",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc8e/live/2d7b87a0-0699-11f2-b95c-3b742ce37f43.jpg",
+          "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+          "link": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+          "summary": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+          "image": null,
+          "source": "Al Jazeera",
+          "publishedAt": "2027-01-02T18:05:07.000Z"
+        },
+        {
+          "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+          "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+          "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-02T10:52:36.000Z"
+          "publishedAt": "2027-01-02T17:56:26.000Z"
         },
         {
-          "title": "As US, Israel resume strikes on Iran, what happens next?",
-          "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-          "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+          "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+          "link": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+          "summary": "Iran has not confirmed the death.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T10:00:45.000Z"
+          "publishedAt": "2027-01-02T17:55:42.000Z"
         },
         {
-          "title": "Colombia’s president says strike on drug trafficking group kills 31",
-          "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-          "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+          "title": "What the new Congress means for Donald Trump",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+          "summary": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
           "image": null,
           "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T09:48:13.000Z"
-        },
-        {
-          "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
-          "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
-          "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
-          "image": null,
-          "source": "Al Jazeera",
-          "publishedAt": "2027-01-02T09:43:48.000Z"
+          "publishedAt": "2027-01-02T17:49:02.000Z"
         },
         {
           "title": "What we know about US and Israel's latest strikes on Iran",
           "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "summary": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
           "source": "BBC News",
-          "publishedAt": "2027-01-02T09:33:32.000Z"
+          "publishedAt": "2027-01-02T17:48:09.000Z"
         }
       ]
     },
@@ -99,44 +99,44 @@
       "title": "Springboks",
       "articles": [
         {
-          "title": "Watch: Stormers bullish for ‘special’ W",
-          "link": "https://www.sarugbymag.co.za/watch-stormers-bullish-special-w/",
-          "summary": "Deon Fourie and Haashim Pead join coaches Rito Hlungwani and Dawie Snyman in discussing the history of the north-south derby ahead of Sunday's clash in Cape Town. The post Watch: Stormers bullish for ‘special’ W…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_1881052-e1798871767295.jpg",
+          "title": "Cash: Scrum a game-changer",
+          "link": "https://www.sarugbymag.co.za/cash-scrum-game-changer/",
+          "summary": "Lions coach Ivan van Rooyen admits Sharks props Ox Nché and Thomas du Toit “had one up on us” at Kings Park on Saturday. The post Cash: Scrum a game-changer appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Ox-Nche-Sharks-scrum-2-January-2027-Steve-Haag-Gallo-Images-e1798913225804.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-02T06:38:50.000Z"
+          "publishedAt": "2027-01-02T18:16:25.000Z"
         },
         {
-          "title": "Dobbo shows European rivals his hand",
-          "link": "https://www.sarugbymag.co.za/dobbo-shows-european-rivals-hand/",
-          "summary": "Stormers boss John Dobson has given insight into his lineup for next week's Investec Champions Cup round-three clash with Gloucester in England. The post Dobbo shows European rivals his hand appeared first on SA Rugby…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Andre-Hugo-Venter-at-Stormers-training.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-02T04:05:27.000Z"
+          "title": "Sharks player ratings: Springboks stars ‘bully’ the Lions while ‘talented’ back continues fine form",
+          "link": "https://www.planetrugby.com/news/sharks-player-ratings-springboks-stars-bully-the-lions-while-talented-back-continues-fine-form",
+          "summary": "Sharks player ratings following their URC victory over the Lions in the South African derby.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/02174350/Ox-Nche-and-Jurenzo-Julius-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2027-01-02T17:58:06.000Z"
         },
         {
-          "title": "Three Boks front top XV for 2026",
-          "link": "https://www.sarugbymag.co.za/three-boks-front-top-xv-2026/",
-          "summary": "Three Springboks have been named in a global lineup of players who stood out over the course of last year. The post Three Boks front top XV for 2026 appeared first on SA Rugby magazine.",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2617228-e1798868513100.jpg",
-          "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-02T04:02:48.000Z"
+          "title": "Sharks v Lions: Springboks blast Durbanites into gear and rampage past struggling tourists",
+          "link": "https://www.planetrugby.com/news/sharks-v-lions-springboks-blast-durbanites-into-gear-and-rampage-past-struggling-tourists",
+          "summary": "Five takeaways from the Sharks' 38-21 victory over the Lions in Durban.",
+          "image": "https://d3gbf3ykm8gp5c.cloudfront.net/content/uploads/2027/01/02173620/Sharks-and-Springboks-prop-Ox-Nche-and-an-inset-of-Lions-scrum-half-Nico-Steyn-1-120x120.jpg",
+          "source": "Planet Rugby",
+          "publishedAt": "2027-01-02T17:41:17.000Z"
         },
         {
-          "title": "Yaqeen the future, but ‘we can’t move Sacha’",
-          "link": "https://www.sarugbymag.co.za/yaqeen-future-cant-move-sacha/",
-          "summary": "Playing flyhalf is one of Sacha Feinberg-Mngomezulu's terms for staying at the Stormers, but he will wear No 15 on Sunday because that is what the team needs. The post Yaqeen the future, but ‘we can’t move Sacha’…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Sacha-Feinberg-Mngomezulu-and-Yaqeen-Ahmed-e1798825296342.jpeg",
+          "title": "Sharks hold off Lions fightback",
+          "link": "https://www.sarugbymag.co.za/sharks-hold-off-lions-fightback/",
+          "summary": "The Sharks scored six tries to beat the Lions in Saturday’s URC derby in front of more than 20,000 fans at Kings Park. The post Sharks hold off Lions fightback appeared first on SA Rugby magazine.",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2670650-e1798909741286.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-02T04:00:44.000Z"
+          "publishedAt": "2027-01-02T17:09:11.000Z"
         },
         {
-          "title": "Superbru: Sharks, Stormers start 2027 with wins",
-          "link": "https://www.sarugbymag.co.za/superbru-sharks-stormers-start-2027-with-wins/",
-          "summary": "The Sharks and Stormers will kick off the new year with victories at Kings Park and Cape Town Stadium respectively, according to the SA Rugby magazine team. The post Superbru: Sharks, Stormers start 2027 with wins…",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/Sacha-Feinberg-Mngomezulu-3-January-2026-Grant-Pitcher-Gallo-Images-e1798819176791.jpg",
+          "title": "What’s Ackers hiding among the Herd?",
+          "link": "https://www.sarugbymag.co.za/whats-ackers-hiding-among-herd/",
+          "summary": "The Stormers have had plenty to say ahead of the first north-south derby of the season, while the Bulls have kept their cards close to their chest, writes Devin Hermanus. The post What’s Ackers hiding among the Herd?…",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2027/01/TL_2670534-e1798898960377.jpg",
           "source": "SA Rugby Mag",
-          "publishedAt": "2027-01-01T16:01:22.000Z"
+          "publishedAt": "2027-01-02T14:21:59.000Z"
         }
       ]
     },
@@ -144,6 +144,14 @@
       "id": "cricket",
       "title": "Proteas",
       "articles": [
+        {
+          "title": "A showdown to savour as South Africa seek to complete their latest comeback",
+          "link": "https://www.cricinfo.com/ci/content/story/1570073.html?ex_cid=OTC-RSS",
+          "summary": "England face significant test of mettle after losing their way at the midpoint of the Centurion Test",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/427400/427476.jpg",
+          "source": "ESPNcricinfo",
+          "publishedAt": "2027-01-02T16:41:52.000Z"
+        },
         {
           "title": "South Africa aiming to peak at right time again in Test summer finale",
           "link": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
@@ -175,14 +183,6 @@
           "image": "http://p.imgci.com/db/PICTURES/CMS/423700/423753.jpg",
           "source": "ESPNcricinfo",
           "publishedAt": "2026-12-30T12:57:38.000Z"
-        },
-        {
-          "title": "Root may return to No.3 as England seek to shore up faltering batting",
-          "link": "https://www.cricinfo.com/ci/content/story/1568870.html?ex_cid=OTC-RSS",
-          "summary": "Coach Fleming says promotion is an option, with series up for grabs at Cape Town next week",
-          "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427314.jpg",
-          "source": "ESPNcricinfo",
-          "publishedAt": "2026-12-30T12:04:20.000Z"
         }
       ]
     }
@@ -1655,10 +1655,10 @@
     "suburb": "Die Wilgers",
     "municipality": "City of Tshwane",
     "source": "City of Tshwane Service Interruptions Portal",
-    "generatedAt": "2027-01-02T10:56:12.249Z",
+    "generatedAt": "2027-01-02T18:46:51.881Z",
     "status": {
-      "level": "planned",
-      "label": "🟡 Planned Maintenance In 3h 4m"
+      "level": "operational",
+      "label": "🟢 Grid Operational"
     },
     "forecast": [
       {
